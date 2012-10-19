@@ -4,7 +4,7 @@ This method is for accessing course listings or an individual course. It is curr
 
 # Authentication
 
-**ACCESS_DENY**: Method is not available.
+**ACCESS_DENY:** Method is not available.
 
 # Arguments
 
