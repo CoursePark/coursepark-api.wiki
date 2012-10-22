@@ -22,4 +22,8 @@ This method is for accessing course listings or an individual course. It is curr
 
 # Example Response
 
+```
+To be provided.
+```
+
 # Error Codes
