@@ -1,0 +1,41 @@
+# Description
+
+This method is for creating an event for learning events.
+
+# Method & URL
+
+`POST` `https://secure.coursepark.com/api/course/{courseId}/group/{groupId}`
+
+# Authentication
+
+**ACCESS_LOGIN_REQUIRED:** Method requires a logged in user.
+
+# Arguments
+
+**startDate** (_Required_, `datetime`)
+> The starting date and time for the event in the following format: `MM-DD-YYYY HH:MM:SS`.
+
+**endDate** (_Required_, `datetime`)
+> The end date and time for the event in the following format: `MM-DD-YYYY HH:MM:SS`.
+
+**facilitator** (_Optional_, `text`)
+> The facilitator for the event.
+
+**location** (_Optional_, `text`)
+> The text location of the event.
+
+**room** (_Optional_, `text`)
+> The room number for the event.
+
+**url** (_Optional_, `text`)
+> The url for the event.
+
+**notes** (_Optional_, `text`)
+> Some additional notes for the event.
+
+**institute** (_Optional_, `text`)
+> The institute for the even.
+
+# Example Response
+
+# Error Codes
