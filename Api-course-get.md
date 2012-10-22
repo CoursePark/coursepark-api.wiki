@@ -2,6 +2,10 @@
 
 This method is for accessing course listings or an individual course. It is currently under development and is not available.
 
+# URL
+
+https://secure.coursepark.com/api/course
+
 # Authentication
 
 **ACCESS_DENY:** Method is not available.
