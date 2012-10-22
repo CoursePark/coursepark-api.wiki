@@ -41,4 +41,32 @@ This method is for creating a course (includes quizzes and learning events).
 
 # Example Response
 
+```json
+{
+	"status": {
+		"code": 200,
+		"message": "Ok",
+		"type": "ok",
+		"details": null
+	},
+	"data": {
+		"id": 3,
+		"sourceLearningNetworkId": 1,
+		"title": "Sample Title",
+		"description": "Sample Description",
+		"type": "online",
+		"synopsis": "Synopsis here",
+		"duration": 5
+		"cost": 19.99
+		"language": {
+			"shortname": "fr",
+			"name": "French"
+		},
+		"supportEmail": "me@example.com",
+		"creationStatus": 1,
+		"source": "campus"
+	}
+}
+```
+
 # Error Codes
