@@ -2,13 +2,13 @@
 
 This method is for creating a course (includes quizzes and learning events).
 
-# Authentication
-
-**ACCESS_LOGIN_REQUIRED:** Method requires a logged in user.
-
 # URL
 
 https://secure.coursepark.com/api/course
+
+# Authentication
+
+**ACCESS_LOGIN_REQUIRED:** Method requires a logged in user.
 
 # Arguments
 
