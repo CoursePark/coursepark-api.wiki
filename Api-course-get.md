@@ -2,18 +2,16 @@
 
 This method is for accessing course listings or an individual course. It is currently under development and is not available.
 
-# URL
+# Method & URL
 
-https://secure.coursepark.com/api/course
+`GET` `https://secure.coursepark.com/api/course`
+`GET` `https://secure.coursepark.com/api/course/{courseId}`
 
 # Authentication
 
 **ACCESS_DENY:** Method is not available.
 
 # Arguments
-
-**id** (_Optional_, `int`)
-> A course ID.
 
 **learningNetwork** (_Optional_, `int`)
 > A Learning Network ID.
