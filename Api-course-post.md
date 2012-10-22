@@ -9,31 +9,31 @@ This method is for accessing course listings or an individual course. It is curr
 # Arguments
 
 **sourceLearningNetworkId** (_Required_)
-The source Learning Network ID.
+> The source Learning Network ID.
 
 **title** (_Required_, `text`)
-The title for the given course.
+> The title for the given course.
 
 **description** (_Required_, `text`)
-The description for the given course.
+> The description for the given course.
 
 **type** (_Required_, default="online")
-The type of course this is.
+> The type of course this is.
 
 **synopsis** (_Optional_, `text`)
-The synopsis for the given course.
+> The synopsis for the given course.
 
 **duration** (_Optional_, `text`)
-The duration for the given course.
+> The duration for the given course.
 
 **cost** (_Optional_, `decimal`)
-The cost of the given course. If left `null`, the course is considered free.
+> The cost of the given course. If left `null`, the course is considered free.
 
 **language** (_Required_, default="en", `text`)
-Available options are `en` and `fr`.
+> Available options are `en` and `fr`.
 
 **source** (_Required_, default="user_upload", `text`)
-The source for where the course is coming from.
+> The source for where the course is coming from.
 
 # Example Response
 
