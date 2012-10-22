@@ -38,7 +38,7 @@ This method is for creating an event for learning events.
 
 # Example Response
 
-```
+```json
 {
 	"status": {
 		"code": 200,
