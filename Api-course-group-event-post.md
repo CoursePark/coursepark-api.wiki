@@ -50,7 +50,7 @@ This method is for creating an event for learning events.
 		"id": 1,
 		"groupId": 1,
 		"startDate": "2012-12-12 08:45:00",
-		"endDate": "2012-12-12 09:45:00"
+		"endDate": "2012-12-12 09:45:00",
 		"facilitator": "new facilitator",
 		"location": "new location",
 		"room": "new room",
