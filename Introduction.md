@@ -1,1 +1,1 @@
-Introduction will go here.
+The CoursePark API is REST driven and provides simple interfaces for most CoursePark functionality. We provide responses in `XML` or `JSON`.
