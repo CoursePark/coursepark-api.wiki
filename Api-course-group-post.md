@@ -26,4 +26,22 @@ This method is for creating a group for learning events.
 
 # Example Response
 
+```json
+{
+	"status": {
+		"code": 200,
+		"message": "Ok",
+		"type": "ok",
+		"details": null
+	},
+	"data": {
+		"id": 2,
+		"name": "new group name 2",
+		"description": "new group description 2",
+		"type": "webinars",
+		"numSeats": 5
+	}
+}
+```
+
 # Error Codes
