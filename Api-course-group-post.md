@@ -1,6 +1,6 @@
 # Description
 
-This method is for creating a course (includes quizzes and learning events).
+This method is for creating a group for learning events.
 
 # Method & URL
 
