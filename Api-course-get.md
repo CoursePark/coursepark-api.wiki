@@ -8,8 +8,14 @@ This method is for accessing course listings or an individual course. It is curr
 
 # Arguments
 
-**id**
-Your API application key. See here for more details.
+**id** (_Optional_, `int`)
+> A course ID.
+
+**learningNetwork** (_Optional_, `int`)
+> A Learning Network ID.
+
+**source** (_Optional_, `text`)
+> A source to filter by.
 
 # Example Response
 
