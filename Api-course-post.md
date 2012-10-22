@@ -56,8 +56,8 @@ This method is for creating a course (includes quizzes and learning events).
 		"description": "Sample Description",
 		"type": "online",
 		"synopsis": "Synopsis here",
-		"duration": 5
-		"cost": 19.99
+		"duration": 5,
+		"cost": 19.99,
 		"language": {
 			"shortname": "fr",
 			"name": "French"
