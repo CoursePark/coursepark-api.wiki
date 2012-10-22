@@ -6,7 +6,7 @@ This method is for accessing course listings or an individual course. It is curr
 
 `GET` `https://secure.coursepark.com/api/course`
 
-`GET` `https://secure.coursepark.com/api/course/{courseId}`
+`GET` `https://secure.coursepark.com/api/course/:courseId`
 
 # Authentication
 
