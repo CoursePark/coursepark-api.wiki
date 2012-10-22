@@ -6,6 +6,10 @@ This method is for creating a course (includes quizzes and learning events).
 
 **ACCESS_LOGIN_REQUIRED:** Method requires a logged in user.
 
+# URL
+
+https://secure.coursepark.com/api/course
+
 # Arguments
 
 **sourceLearningNetworkId** (_Required_)
