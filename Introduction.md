@@ -5,16 +5,16 @@ Our current API is under development and is subject to change without notice.
 ## Calling The API
 
 ### Definitions
-* `{Resource}`: A resource name, must map to the class name.
-* `{Format}`: A format type, if provided must be one of json or xml
-* `{Method}`: Must be one of get, post, delete or put
-* `{Id}`: Any integer representing an unique id for a resource
+* `{resource}`: A resource name, must map to the class name.
+* `{format}`: A format type, if provided must be one of json or xml
+* `{method}`: Must be one of get, post, delete or put
+* `{id}`: Any integer representing an unique id for a resource
 
 ### URIs
-There are several ways to make a call through the API; the most basic way is `/api/{Resource}`. You can also attach an id using this format `/api/{Resource}/{Id}` which is the same as calling `/api/{Resource}?id={Id}`. Because support for `DELETE` and `PUT` is limited in some cases you can also use `/api/{Method}/{Resource}` and `/api/{Method}/{Resource}/{Id}` to make requests using `POST` (the only exception to using `POST` is when `{Method}` is `get` then it will be treated as a `GET` request). Another way to set the method is to use the `_method` parameter as a POST variable. For example: `/api/{Resource}/{Id}?_method=delete`. `{Method}` must be one of `get, post, delete or put`.
+There are several ways to make a call through the API; the most basic way is `/api/{resource}`. You can also attach an id using this format `/api/{resource}/{id}` which is the same as calling `/api/{resource}?id={id}`. Because support for `DELETE` and `PUT` is limited in some cases you can also use `/api/{method}/{resource}` and `/api/{method}/{resource}/{id}` to make requests using `POST` (the only exception to using `POST` is when `{method}` is `get` then it will be treated as a `GET` request). Another way to set the method is to use the `_method` parameter as a POST variable. For example: `/api/{resource}/{id}?_method=delete`. `{method}` must be one of `get, post, delete or put`.
 
 ### Response Format
-It is possible to set the response format by prepending a format specifier to the resource like so `/api/{Resource}.{Format}`. The default format is to return a `JSON` object, which is what will be returned if no format is provided. The only valid response formats that are available are `json` and `xml`. The `xml` format should be avoided and has limited support.
+It is possible to set the response format by prepending a format specifier to the resource like so `/api/{resource}.{format}`. The default format is to return a `JSON` object, which is what will be returned if no format is provided. The only valid response formats that are available are `json` and `xml`. The `xml` format should be avoided and has limited support.
 
 ### Example URIs
 * `/api/delete/MyResource/1`
