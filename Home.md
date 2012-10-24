@@ -2,9 +2,9 @@
 * [[Calling the API]]
 * [[Authentication]]
 * API Resources
-    * Course ([[GET|Api-course-get]], [[POST|Api-course-post]], [[PUT|Api-course-put]])
-        * Group ([[POST|Api-course-group-post]])
-            * Event ([[POST|Api-course-group-event-post]])
+    * Course ([[GET|Api-course-get]], [[POST|Api-course-post]], [[PUT|Api-course-put]], [[DELETE|Api-course-delete]])
+        * Group ([[POST|Api-course-group-post]], [[PUT|Api-course-group-put]])
+            * Event ([[POST|Api-course-group-event-post]], [[PUT|Api-course-group-event-put]])
     * LearningNetwork
     * User
         * Course
