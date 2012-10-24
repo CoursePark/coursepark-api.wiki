@@ -1,6 +1,7 @@
 * [[Introduction]]
 * [[Calling the API]]
 * [[Authentication]]
+* [[Validation]]
 * API Resources
     * Course ([[GET|Api-course-get]], [[POST|Api-course-post]], [[PUT|Api-course-put]], [[DELETE|Api-course-delete]])
         * Group ([[POST|Api-course-group-post]], [[PUT|Api-course-group-put]])
