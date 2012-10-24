@@ -16,6 +16,9 @@ There are several ways to make a call through the API; the most basic way is `/a
 ### Response Format
 It is possible to set the response format by prepending a format specifier to the resource like so `/api/{resource}.{format}`. The default format is to return a `JSON` object, which is what will be returned if no format is provided. The only valid response formats that are available are `json` and `xml`. The `xml` format should be avoided and has limited support.
 
+### Nested Resources
+The uri for a nested resource is in the format `/api/{resource1}/{id}/{resource2}` or `/api/{resource1}/{id}/{resource2}/{id}`. Resources can be nested as deep as needed, for example /api/{resource1}/{resource2}/{resource3}/{id}. All other properties from the basic UIR apply to nested resource URIs.
+
 ### Example URIs
 * `/api/delete/MyResource/1`
 * `/api/get/MyResource/1`
