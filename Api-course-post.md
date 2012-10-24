@@ -21,7 +21,7 @@ This method is for creating a course (includes quizzes and learning events).
 **description** (_Required_, `text`)
 > The description for the given course.
 
-**type** (_Required_, default="online")
+**type** (_Required_, default="online", `text`)
 > The type of course this is.
 
 **synopsis** (_Optional_, `text`)
