@@ -1,4 +1,5 @@
 * [[Introduction]]
+* [[Calling the API]]
 * [[Authentication]]
 * API Resources
     * Course ([[GET|Api-course-get]], [[POST|Api-course-post]], [[PUT|Api-course-put]])
