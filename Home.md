@@ -6,4 +6,6 @@
             * Event ([[POST|Api-course-group-event-post]])
     * LearningNetwork
     * User
+        * Course
+            * Report ([[POST|Api-user-course-report-post]])
     * UserSingleSignOn ([[POST|Api-usersinglesignon-post]])
