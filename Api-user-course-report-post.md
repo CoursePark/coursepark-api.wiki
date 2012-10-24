@@ -65,21 +65,25 @@ This method is for creating course reports for a given user.
 		"details": null
 	},
 	"data": {
-		"id": 3,
-		"sourceLearningNetworkId": 1,
-		"title": "Sample Title",
-		"description": "Sample Description",
-		"type": "online",
-		"synopsis": "Synopsis here",
-		"duration": 5,
-		"cost": 19.99,
-		"language": {
-			"shortname": "fr",
-			"name": "French"
-		},
-		"supportEmail": "me@example.com",
-		"creationStatus": 1,
-		"source": "campus"
+		"id": 4,
+		"userId": 2,
+		"courseId": 1,
+		"attempt": 2,
+		"status": "Completed",
+		"score": "99",
+		"organization": "organization desc",
+		"description": "description desc",
+		"bookmarkUrl": "http://www.google.com",
+		"courseType": "quiz",
+		"created": "2012-10-24 16:21:46",
+		"modified": "2012-10-24 16:21:46",
+		"startDate": "2012-11-02 09:00:00",
+		"endDate": "2012-11-02 10:00:00",
+		"totalTime": "01:17:16",
+		"groupId": 1,
+		"bestAttempt": 1,
+		"completionAgreement": 1,
+		"useOldCourseRevisionSince": "2012-10-16 15:00:50"
 	}
 }
 ```
