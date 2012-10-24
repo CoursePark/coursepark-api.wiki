@@ -33,6 +33,27 @@ This method is for creating course reports for a given user.
 **courseType** (_Optional_, default="online", `text`)
 > The type of course the report is for. Options are `online`, `quiz` and `external`.
 
+**startDate** (_Optional_, `datetime`)
+> The date the user started the given course. Accepted format is `MM-DD-YYYY HH:MM:SS`.
+
+**endDate** (_Optional_, `datetime`)
+> The date the user finished the current attempt for the course. Accepted format is `MM-DD-YYYY HH:MM:SS`.
+
+**totalTime** (_Optional_, `text`)
+> The total time spent in the course for this report.
+
+**bestAttempt** (_Optional_, default="false", `boolean`)
+> Is `true` when this attempt is the best attempt for the current user for the current course. `false` otherwise.
+
+**completionAgreement** (_Optional_, default="false", `boolean`)
+> The completion agreement for the report.
+
+**useOldCourseRevisionSince** (_Optional_, `datetime`)
+> Use the old course revision since given date. Accepted format is `MM-DD-YYYY HH:MM:SS`.
+
+**groupId** (_Optional_, `int`)
+> If this is a learning event, it will need a `groupId`.
+
 # Example Response
 
 ```json
