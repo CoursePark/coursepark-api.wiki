@@ -1,0 +1,45 @@
+# Description
+
+This method is for updating a given course (includes quizzes and learning events).
+
+# Method & URL
+
+`PUT` `https://secure.coursepark.com/api/course/:courseId`
+
+# Authentication
+
+**ACCESS_LOGIN_REQUIRED:** Method requires a logged in user.
+
+# Arguments
+
+**title** (_Optional_, `text`)
+> The title for the given course.
+
+**description** (_Optional_, `text`)
+> The course description.
+
+**synopsis** (_Optional_, `text`)
+> The course synopsis.
+
+**duration** (_Optional_, `text`)
+> The estimate duration to complete the given course.
+
+**ceuTime** (_Optional_, `text`)
+> The CEU time for the course.
+
+**cost** (_Optional_, `decimal`)
+> The cost for the course. Set to 0 for a free course.
+
+**searchable** (_Optional_, `boolean`)
+> Set to `true` if you want the given course to appear in the CourseMarket and CoursePark search. `false` otherwise.
+
+**language** (_Optional_, `text`)
+> Available options are `en` and `fr`.
+
+# Example Response
+
+```json
+
+```
+
+# Error Codes
