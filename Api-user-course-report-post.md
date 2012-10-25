@@ -12,7 +12,7 @@ This method is for creating course reports for a given user.
 
 # Arguments
 
-**attempt** (_Required_, default="1", `int`)
+**attempt** (_Required_, default="1", `integer`)
 > The attempt number for the given report.
 
 **status** (_Required_, default="Not Attempted", `text`)
@@ -51,7 +51,7 @@ This method is for creating course reports for a given user.
 **useOldCourseRevisionSince** (_Optional_, `datetime`)
 > Use the old course revision since given date. Accepted format is `MM-DD-YYYY HH:MM:SS`.
 
-**groupId** (_Optional_, `int`)
+**groupId** (_Optional_, `integer`)
 > If this is a learning event, it will need a `groupId`.
 
 # Example Response
