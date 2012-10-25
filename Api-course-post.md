@@ -12,7 +12,7 @@ This method is for creating a course (includes quizzes and learning events).
 
 # Arguments
 
-**sourceLearningNetworkId** (_Required_, `int`)
+**sourceLearningNetworkId** (_Required_, `integer`)
 > The source Learning Network ID.
 
 **title** (_Required_, `text`)
