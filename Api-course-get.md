@@ -14,7 +14,7 @@ This method is for accessing course listings or an individual course. It is curr
 
 # Arguments
 
-**learningNetwork** (_Optional_, `int`)
+**learningNetwork** (_Optional_, `integer`)
 > A Learning Network ID.
 
 **source** (_Optional_, `text`)
