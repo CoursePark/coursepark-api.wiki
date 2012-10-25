@@ -21,7 +21,7 @@ This method is for updating a given course (includes quizzes and learning events
 **synopsis** (_Optional_, `text`)
 > The course synopsis.
 
-**duration** (_Optional_, `text`)
+**duration** (_Optional_, `integer`)
 > The estimate duration to complete the given course.
 
 **ceuTime** (_Optional_, `text`)
