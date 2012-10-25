@@ -39,7 +39,33 @@ This method is for updating a given course (includes quizzes and learning events
 # Example Response
 
 ```json
-
+{
+	"status": {
+		"code": 200,
+		"message": "Ok",
+		"type": "ok",
+		"details": null
+	},
+	"data": {
+		"id": 1,
+		"sourceLearningNetworkId": 1,
+		"title": "Updated Title",
+		"description": "Updated Description",
+		"type": "online",
+		"synopsis": "Updated Synopsis",
+		"duration": "3",
+		"cost": 19.99,
+		"language": {
+			"shortname": "en",
+			"name": "English"
+		}
+		"supportEmail": "support@sameple.com",
+		"creationStatus": 1,
+		"source": "campus",
+		"ceuTime": "ceuTime 3",
+		"searchable": false
+	}
+}
 ```
 
 # Error Codes
