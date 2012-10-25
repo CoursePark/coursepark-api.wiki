@@ -21,7 +21,7 @@ This method is for creating a group for learning events.
 **type** (_Required_, default="event",`text`)
 > The type of event this is. Available options are `event`, `classroom_courses`, `webinars`, `conferences` and `other_courses`.
 
-**numSeats** (_Optional_, `int`)
+**numSeats** (_Optional_, `integer`)
 > The number of seats initially available for the event.
 
 # Example Response
