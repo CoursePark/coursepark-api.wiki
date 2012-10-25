@@ -58,7 +58,7 @@ This method is for updating a given course (includes quizzes and learning events
 		"language": {
 			"shortname": "en",
 			"name": "English"
-		}
+		},
 		"supportEmail": "support@sameple.com",
 		"creationStatus": 1,
 		"source": "campus",
