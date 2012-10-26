@@ -1,6 +1,6 @@
 # Description
 
-This method is for accessing course listings or an individual course. It is currently under development and is not available.
+This method is for accessing course listings or an individual course. It is currently **under development** and is not available.
 
 # Method & URL
 
