@@ -12,10 +12,10 @@ This method is for creating an event for learning events.
 
 # Arguments
 
-**startDate** (_Optional_, `datetime`)
+**startDate** (_Required_, `datetime`)
 > The starting date and time for the event in the following format: `MM-DD-YYYY HH:MM:SS`.
 
-**endDate** (_Optional_, `datetime`)
+**endDate** (_Required_, `datetime`)
 > The end date and time for the event in the following format: `MM-DD-YYYY HH:MM:SS`.
 
 **facilitator** (_Optional_, `text`)
@@ -51,12 +51,12 @@ This method is for creating an event for learning events.
 		"groupId": 1,
 		"startDate": "2012-12-12 08:45:00",
 		"endDate": "2012-12-12 09:45:00",
-		"facilitator": "updated facilitator",
-		"location": "updated location",
-		"room": "updated room",
-		"url": "http://www.google.com/updated",
-		"notes": "updated notes",
-		"institute": "updated institute"
+		"facilitator": "new facilitator",
+		"location": "new location",
+		"room": "new room",
+		"url": "http://www.google.com",
+		"notes": "new notes",
+		"institute": "new institute"
 	}
 }
 ```
