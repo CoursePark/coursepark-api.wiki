@@ -9,6 +9,6 @@
     * LearningNetwork
         * Course ([[POST|Api-learningnetwork-course-post]])
     * User
-        * Course
+        * Course ([[POST|Api-user-course-post]])
             * Report ([[POST|Api-user-course-report-post]])
     * UserSingleSignOn ([[POST|Api-usersinglesignon-post]])
