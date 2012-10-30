@@ -12,9 +12,6 @@ This method is for creating course reports for a given user.
 
 # Arguments
 
-**attempt** (_Required_, default="1", `integer`)
-> The attempt number for the given report.
-
 **status** (_Required_, default="Not Attempted", `text`)
 > The current status for the user in the given course. Options are `Not Attempted`, `Aborted`, `Completed`, `Started` and `Not Passed`.
 
@@ -41,9 +38,6 @@ This method is for creating course reports for a given user.
 
 **totalTime** (_Optional_, `text`)
 > The total time spent in the course for this report.
-
-**bestAttempt** (_Optional_, default="false", `boolean`)
-> Is `true` when this attempt is the best attempt for the current user for the current course. `false` otherwise.
 
 **completionAgreement** (_Optional_, default="false", `boolean`)
 > The completion agreement for the report.
@@ -81,7 +75,6 @@ This method is for creating course reports for a given user.
 		"endDate": "2012-11-02 10:00:00",
 		"totalTime": "01:17:16",
 		"groupId": 1,
-		"bestAttempt": 1,
 		"completionAgreement": 1,
 		"useOldCourseRevisionSince": "2012-10-16 15:00:50"
 	}
