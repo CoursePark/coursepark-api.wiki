@@ -13,4 +13,5 @@
             * Report ([[POST|Api-user-course-report-post]])
         * LearningNetwork
             * Course ([[POST|Api-user-learningnetwork-course-post]], [[DELETE|Api-user-learningnetwork-course-delete]])
+                * Group ([[DELETE|Api-user-learningnetwork-course-group-delete]])
     * UserSingleSignOn ([[POST|Api-usersinglesignon-post]])
