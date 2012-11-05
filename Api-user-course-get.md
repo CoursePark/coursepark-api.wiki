@@ -54,7 +54,7 @@ This method is for accessing a given user's list of enrolled/created/completed c
 			"id": 31,
 			"title": "Test Bundle Individual Course 031",
 			"description": "Test Bundle Individual Course Description 031",
-			"type": online,
+			"type": "online",
 			"sourceLearningNetwork": {
 					"id": 1,
 					"title": "LN 001"
