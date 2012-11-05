@@ -9,7 +9,7 @@
     * LearningNetwork
         * Course ([[POST|Api-learningnetwork-course-post]])
     * User
-        * Course ([[POST|Api-user-course-post]])
+        * Course ([[GET|Api-user-course-get]])
             * Report ([[POST|Api-user-course-report-post]])
         * LearningNetwork
             * Course ([[POST|Api-user-learningnetwork-course-post]], [[DELETE|Api-user-learningnetwork-course-delete]])
