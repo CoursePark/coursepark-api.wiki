@@ -65,7 +65,8 @@ This method is for accessing a given user's list of enrolled/created/completed c
 			"defaultSubscription": null, 
 			"role": "assignee",
 			"bundledOnly": 1,
-			"thumbFullPath": "/uploads/images/courses/32/thumb_31.jpg"
+			"thumbFullPath": "/uploads/images/courses/32/thumb_31.jpg",
+			"learningNetworkCourseBundledOnly": 1
 		},
 		{
 			"id": 3,
@@ -82,7 +83,8 @@ This method is for accessing a given user's list of enrolled/created/completed c
 			"defaultSubscription": 1,
 			"role": "assignee",
 			"bundledOnly": null,
-			"thumbFullPath": "/uploads/images/courses/32/thumb_3.jpg"
+			"thumbFullPath": "/uploads/images/courses/32/thumb_3.jpg",
+			"learningNetworkCourseBundledOnly": 1
 		},
 		{
 			"id": 4,
@@ -99,7 +101,8 @@ This method is for accessing a given user's list of enrolled/created/completed c
 			"defaultSubscription": 1,
 			"role": "creator",
 			"bundledOnly": null, 
-			"thumbFullPath": "/images/standards/courses/32.png"
+			"thumbFullPath": "/images/standards/courses/32.png",
+			"learningNetworkCourseBundledOnly": 1
 		}
 	]
 }
