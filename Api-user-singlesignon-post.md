@@ -50,10 +50,13 @@ If user has already authorized the App (or is a non-existing CP user), they will
 	"data": {
 		"userId": 1,
 		"email": "newguy@example.com",
-		"interopId": 1235,
+		"firstname": "Gary",
+		"lastname": "Guy",
 		"app": "b55cc41f98689f80fa6f87a3207b2689",
+		"interopId": 1235,
+		"status": "authorized",
 		"onetimeLoginCode": "1a79a4d60de6718e8e5b326e338ae533",
-		"onetimeLoginUrl": "https://secure.coursepark.com/user/auth/login/onetimeLoginCode/1a79a4d60de6718e8e5b326e338ae533"
+		"onetimeLoginUrl": "https://secure.coursepark.com/user/auth/login/onetimeLoginCode/1a79a4d60de6718e8e5b326e338ae533",
 		"flagUserCreated": true,
 		"flagUserActivated": true
 	}
@@ -70,11 +73,11 @@ If an existing CP user, they will first have to authorize the third-party applic
 		"details": null
 	},
 	"data": {
-		"userId": 1,
+		"userId": 2,
 		"email": "existingguy@example.com",
 		"app": "b55cc41f98689f80fa6f87a3207b2689",
 		"interopId": 2225,
-		"status": "none"
+		"status": "none",
 		"flagUserCreated": true,
 		"flagUserActivated": true,
 		"authorizationUrl": "http://secure.coursepark.local/app/auth/request/key/b55cc41f98689f80fa6f87a3207b2689/email/existingguy%40example.com/interopId/2225/sig/e0801973336990ba6224b4daddf34360"
