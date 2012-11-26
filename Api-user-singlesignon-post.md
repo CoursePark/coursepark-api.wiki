@@ -80,7 +80,7 @@ If an existing CP user, they will first have to authorize the third-party applic
 		"status": "none",
 		"flagUserCreated": true,
 		"flagUserActivated": true,
-		"authorizationUrl": "http://secure.coursepark.local/app/auth/request/key/b55cc41f98689f80fa6f87a3207b2689/email/existingguy%40example.com/interopId/2225/sig/e0801973336990ba6224b4daddf34360"
+		"authorizationUrl": "https://secure.coursepark.com/app/auth/request/key/b55cc41f98689f80fa6f87a3207b2689/email/existingguy%40example.com/interopId/2225/sig/e0801973336990ba6224b4daddf34360"
 	}
 }
 ```
