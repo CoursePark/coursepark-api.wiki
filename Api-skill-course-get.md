@@ -5,11 +5,12 @@ This method is for accessing course listings or an individual course depending o
 # Method & URL
 
 `GET` `https://secure.coursepark.com/api/skill/course?skills=skill1,skill2,skill3`
+
 `GET` `https://secure.coursepark.com/api/skill/course?skills[]=skill1&skills[]=skill2&type=online&sortBy=weight&number=3`
 
 # Authentication
 
-**ACCESS_PUBLIC:** public method .
+**ACCESS_PUBLIC:** a public method.
 
 # Arguments
 
@@ -17,12 +18,12 @@ This method is for accessing course listings or an individual course depending o
 > A list of skills in a comma-separated or array format.
 
 **type** (_Optional_, `text`)
-> The type of course the report is for in a comma-separated or array format.  Options are `online`, `external`, `quiz`, `subscription` and `bundle`.
+> The type of course to be retrieved in a comma-separated or array format.  Options are `online`, `external`, `quiz`, `subscription` and `bundle`.
 
 **sortBy** (_Optional_, default='title', `text`)
-> Return set to be sorted by. Options are `online`, `quiz` and `external`.
+> Return set to be sorted by. Options are `title` and `weight`.
 
-**limit** (_Optional_, default=10, `integer`)
+**limit** (_Optional_, default=10 min=1 max=100, `integer`)
 > Number of return records.
 
 # Example Response
@@ -37,16 +38,16 @@ This method is for accessing course listings or an individual course depending o
 	},
 	"data": [
 		{
-			"id": 31,
-			"title": "Test Individual Course 031",
-			"description": "Test Individual Course Description 031",
+			"id": 1,
+			"title": "Test Individual Course 001",
+			"description": "Test Individual Course Description 001",
 			"type": "online",
 			"synopsis": "Test Individual Course Synopsis",
 			"duration": 3,
 			"cost": 29.99,
 			"language": {
-					"shortname": "en",
-					"name": "English"
+				"shortname": "en",
+				"name": "English"
 			},
 			"supportEmail": "support@coursepark.com",
 			"creationStatus": 1,
