@@ -38,7 +38,7 @@ This method is for accessing learning network listings by either learning networ
 
 # Example Response
 
-```
+```json
 {
 	"status": {
 		"code": 200,
