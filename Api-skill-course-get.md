@@ -28,7 +28,7 @@ This method is for accessing course listings or an individual course depending o
 
 # Example Response
 
-```
+```json
 {
 	"status": {
 		"code": 200,
