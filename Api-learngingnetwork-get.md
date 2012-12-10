@@ -21,16 +21,16 @@ This method is for accessing learning network listings by either learning networ
 # Arguments
 
 **id** (_Optional_, `text`)
-> A list of learning network IDs in a comma-separated or array format.
+> A learning network ID or a list of learning network IDs in a comma-separated or array format.
 
 **identifier** (_Optional_, `text`)
-> Learning Network Identifier OR integer Identifier ID. 
+> Learning network identifier OR identifier ID. 
 
 **name** (_Optional_, `text`)
-> Learning Network name to match against.
+> Learning network name.
 
 **query** (_Optional_, `text`)
-> Search keywords on learning network keywords column.
+> Learning network keywords.
 
 **include** (_Optional_, `text`)
 > To include additional info in the return, in an array or comma-separated-string format. Options are `numMembers` and `numCourses`.
