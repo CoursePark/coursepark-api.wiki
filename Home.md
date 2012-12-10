@@ -8,6 +8,8 @@
             * Event ([[POST|Api-course-group-event-post]], [[PUT|Api-course-group-event-put]])
     * LearningNetwork
         * Course ([[POST|Api-learningnetwork-course-post]])
+    * Skill
+        * Course ([[GET|Api-skill-course-get]])
     * User
         * Course ([[GET|Api-user-course-get]])
             * Report ([[POST|Api-user-course-report-post]])
