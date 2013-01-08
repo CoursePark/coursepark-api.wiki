@@ -10,7 +10,7 @@
         * Course ([[POST|Api-learningnetwork-course-post]])
     * Skill
         * Course ([[GET|Api-skill-course-get]])
-    * User
+    * User ([[GET|Api-user-get]], [[PUT|Api-user-put]])
         * Course ([[GET|Api-user-course-get]])
             * Report ([[POST|Api-user-course-report-post]])
         * LearningNetwork
