@@ -21,7 +21,7 @@ This method is for accessing a single user given an id or email address. The inf
 
 # Example Response
 
-If you *DO NOT* have permission to view additional details of the given user:
+If you **DO NOT** have permission to view additional details of the given user:
 ```json
 {
 	"status": {
@@ -52,7 +52,7 @@ If you *DO NOT* have permission to view additional details of the given user:
 }
 ```
 
-If you *DO* have permission to view additional details of the given user:
+If you **DO** have permission to view additional details of the given user:
 ```json
 {
 	"status": {
