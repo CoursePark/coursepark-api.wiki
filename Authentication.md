@@ -1,4 +1,4 @@
-Our API accepts two methods of authentication. One is by the usual CoursePark email/password and the second is by API key/secret.
+Our API accepts two methods of authentication. One is by the usual CoursePark email/password and the second is by API key/secret. Both authentication methods are done using Basic HTTP Auth.
 
 ### CoursePark Email & Password
 
