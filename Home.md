@@ -6,7 +6,7 @@
     * Course ([[GET|Api-course-get]], [[POST|Api-course-post]], [[PUT|Api-course-put]], [[DELETE|Api-course-delete]])
         * Group ([[POST|Api-course-group-post]], [[PUT|Api-course-group-put]], [[DELETE|Api-course-group-delete]])
             * Event ([[POST|Api-course-group-event-post]], [[PUT|Api-course-group-event-put]])
-    * LearningNetwork
+    * LearningNetwork ([[GET|Api-learngingnetwork-get]], [[PUT|Api-learngingnetwork-put]])
         * Course ([[POST|Api-learningnetwork-course-post]])
     * Skill
         * Course ([[GET|Api-skill-course-get]])
@@ -17,5 +17,4 @@
             * Course ([[POST|Api-user-learningnetwork-course-post]], [[DELETE|Api-user-learningnetwork-course-delete]])
                 * Group ([[DELETE|Api-user-learningnetwork-course-group-delete]])
         * SingleSignOn ([[POST|Api-user-singlesignon-post]])
-    * LearningNetwork ([[GET|Api-learngingnetwork-get]], [[PUT|Api-learngingnetwork-put]])
     * UserSingleSignOn ([[POST|Api-usersinglesignon-post]]) **DEPRECATED**
