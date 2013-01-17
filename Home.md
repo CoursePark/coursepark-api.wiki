@@ -13,7 +13,7 @@
     * User ([[GET|Api-user-get]], [[PUT|Api-user-put]])
         * Activity ([[GET|Api-user-activity-get]])
         * Course ([[GET|Api-user-course-get]])
-            * Report ([[POST|Api-user-course-report-post]])
+            * Report ([[GET|Api-user-course-report-get]], [[POST|Api-user-course-report-post]])
         * LearningNetwork ([[GET|Api-user-learningnetwork-get]])
             * Course ([[POST|Api-user-learningnetwork-course-post]], [[DELETE|Api-user-learningnetwork-course-delete]])
                 * Group ([[DELETE|Api-user-learningnetwork-course-group-delete]])
