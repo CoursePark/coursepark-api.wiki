@@ -36,6 +36,9 @@ This method is for updating a course (Learning Event) group event.
 **institute** (_Optional_, `text`)
 > The institute for the event.
 
+**timezone** (_Optional_, `text`)
+> The local timezone. For instance, 'America/St_Johns'.
+
 # Example Response
 
 ```json
@@ -49,8 +52,8 @@ This method is for updating a course (Learning Event) group event.
 	"data": {
 		"id": 1,
 		"groupId": 1,
-		"startDate": "2012-12-12 08:45:00",
-		"endDate": "2012-12-12 09:45:00",
+		"startDate": "2012-12-12T08:45:00Z",
+		"endDate": "2012-12-12T09:45:00Z",
 		"facilitator": "updated facilitator",
 		"location": "updated location",
 		"room": "updated room",
