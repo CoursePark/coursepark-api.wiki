@@ -59,7 +59,7 @@ This method is for accessing a given user's list of enrolled/created/completed c
 					"id": 1,
 					"title": "LN 001"
 			},
-			"created": "2011-01-16 06:00:00",
+			"created": "2011-01-16T06:00:00Z",
 			"creationStatus": 1,
 			"hasThumb": 1,
 			"defaultSubscription": null, 
@@ -77,7 +77,7 @@ This method is for accessing a given user's list of enrolled/created/completed c
 				"id": 1,
 				"title": "LN 001"
 			},
-			"created": "2011-01-13 06:00:00",
+			"created": "2011-01-13T06:00:00Z",
 			"creationStatus": 1,
 			"hasThumb": 1,
 			"defaultSubscription": 1,
@@ -95,7 +95,7 @@ This method is for accessing a given user's list of enrolled/created/completed c
 				"id": 2,
 				"title": "LN 002",
 			},
-			"created": "2011-01-14 06:00:00",
+			"created": "2011-01-14T06:00:00Z",
 			"creationStatus": 0,
 			"hasThumb": null,
 			"defaultSubscription": 1,
