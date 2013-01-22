@@ -48,6 +48,8 @@ This method is for creating course reports for a given user.
 **groupId** (_Optional_, `integer`)
 > If this is a learning event, it will need a `groupId`.
 
+**timezone** (_Optional_, `text`)
+> The local timezone. For instance, 'America/St_Johns'.
 # Example Response
 
 ```json
@@ -69,14 +71,14 @@ This method is for creating course reports for a given user.
 		"description": "description desc",
 		"bookmarkUrl": "http://www.google.com",
 		"courseType": "quiz",
-		"created": "2012-10-24 16:21:46",
-		"modified": "2012-10-24 16:21:46",
+		"created": "2012-10-24T16:21:46Z",
+		"modified": "2012-10-24T16:21:46Z",
 		"startDate": "2012-11-02 09:00:00",
 		"endDate": "2012-11-02 10:00:00",
 		"totalTime": "01:17:16",
 		"groupId": 1,
 		"completionAgreement": 1,
-		"useOldCourseRevisionSince": "2012-10-16 15:00:50"
+		"useOldCourseRevisionSince": "2012-10-16T15:00:50Z"
 	}
 }
 ```
