@@ -50,6 +50,7 @@ This method is for creating course reports for a given user.
 
 **timezone** (_Optional_, `text`)
 > The local timezone. For instance, 'America/St_Johns'.
+
 # Example Response
 
 ```json
@@ -73,8 +74,8 @@ This method is for creating course reports for a given user.
 		"courseType": "quiz",
 		"created": "2012-10-24T16:21:46Z",
 		"modified": "2012-10-24T16:21:46Z",
-		"startDate": "2012-11-02 09:00:00",
-		"endDate": "2012-11-02 10:00:00",
+		"startDate": "2012-11-02T09:00:00Z",
+		"endDate": "2012-11-02T10:00:00Z",
 		"totalTime": "01:17:16",
 		"groupId": 1,
 		"completionAgreement": 1,
