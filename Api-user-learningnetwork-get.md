@@ -6,6 +6,7 @@ This method is to retrieve a list of Learning Networks the user is in.
 
 - `GET` `https://secure.coursepark.com/api/user/:userId/learning-network`
 - `GET` `https://secure.coursepark.com/api/user/:userId/learning-network?role[]=member&role[]=admin`
+- `GET` `https://secure.coursepark.com/api/user/:userId/learning-network?role=admin`
 - `GET` `https://secure.coursepark.com/api/user/:userId/learning-network?role=member,admin,invitee`
 
 # Authentication
