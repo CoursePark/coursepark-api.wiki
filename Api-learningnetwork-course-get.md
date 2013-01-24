@@ -13,6 +13,7 @@ This method is to retrieve a list of courses in a learning network.
 # Authentication
 
 **ACCESS_PUBLIC:** a public method.
+* Note: To retrieve a list of courses in a private learning network, it is required to log-in as a user, an app or a learning network that has the access right to the LN. 
 
 # Arguments
 
