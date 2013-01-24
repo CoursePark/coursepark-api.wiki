@@ -12,11 +12,11 @@ This method is for creating an event for learning events.
 
 # Arguments
 
-**startDate** (_Required_, `datetime`)
-> The starting date and time for the event in the following format: `MM-DD-YYYY HH:MM:SS`.
+**startDate** (_Required_, `datetime`, )
+> The starting date and time for the event in the following format: `ISO-8601`, `Unix Timestamp (seconds)` or `YYYY-MM-DD HH:MM:SS T`.
 
 **endDate** (_Required_, `datetime`)
-> The end date and time for the event in the following format: `MM-DD-YYYY HH:MM:SS`.
+> The end date and time for the event in the following format: `ISO-8601`, `Unix Timestamp (seconds)` or `YYYY-MM-DD HH:MM:SS T`.
 
 **facilitator** (_Optional_, `text`)
 > The facilitator for the event.
