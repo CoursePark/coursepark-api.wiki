@@ -31,10 +31,10 @@ This method is for creating course reports for a given user.
 > The type of course the report is for. Options are `online`, `quiz` and `external`.
 
 **startDate** (_Optional_, `datetime`)
-> The date the user started the given course. Accepted format is `MM-DD-YYYY HH:MM:SS`.
+> The date the user started the given course. Accepted format is `ISO-8601`, `Unix Timestamp (seconds)` or `YYYY-MM-DD HH:MM:SS T`.
 
 **endDate** (_Optional_, `datetime`)
-> The date the user finished the current attempt for the course. Accepted format is `MM-DD-YYYY HH:MM:SS`.
+> The date the user finished the current attempt for the course. Accepted format is `ISO-8601`, `Unix Timestamp (seconds)` or `YYYY-MM-DD HH:MM:SS T`.
 
 **totalTime** (_Optional_, `text`)
 > The total time spent in the course for this report.
@@ -43,7 +43,7 @@ This method is for creating course reports for a given user.
 > The completion agreement for the report.
 
 **useOldCourseRevisionSince** (_Optional_, `datetime`)
-> Use the old course revision since given date. Accepted format is `MM-DD-YYYY HH:MM:SS`.
+> Use the old course revision since given date. Accepted format is `ISO-8601`, `Unix Timestamp (seconds)` or `YYYY-MM-DD HH:MM:SS T`.
 
 **groupId** (_Optional_, `integer`)
 > If this is a learning event, it will need a `groupId`.
