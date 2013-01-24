@@ -13,10 +13,10 @@ This method is for updating a course (Learning Event) group event.
 # Arguments
 
 **startDate** (_Optional_, `datetime`)
-> The starting date and time for the given event. Should be in the following format: `MM-DD-YYYY HH:MM:SS`.
+> The starting date and time for the given event. Should be in the following format: `ISO-8601`, `Unix Timestamp (seconds)` or `YYYY-MM-DD HH:MM:SS T`.
 
 **endDate** (_Optional_, `datetime`)
-> The end date and time for the given event. Should be in the following format: `MM-DD-YYYY HH:MM:SS`.
+> The end date and time for the given event. Should be in the following format: `ISO-8601`, `Unix Timestamp (seconds)` or `YYYY-MM-DD HH:MM:SS T`.
 
 **facilitator** (_Optional_, `text`)
 > The facilitator for the event.
