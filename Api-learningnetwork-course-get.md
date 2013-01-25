@@ -48,7 +48,7 @@ This method is to retrieve a list of courses in a learning network.
 			"rating": 2.5,
 			"numRatings": 25,
 			"price": 9.99,
-			"thumbFullPath": "/uploads/images/courses/32/thumb_1.jpg"
+			"thumbFullPath": "http://www.coursepark.com/uploads/images/courses/32/courseImage.jpg"
 		},
 		{
 			"id": 6,
@@ -61,7 +61,7 @@ This method is to retrieve a list of courses in a learning network.
 			"rating": 5.0,
 			"numRatings": 125,
 			"price": 0,
-			"thumbFullPath": "/uploads/images/courses/32/thumb_6.jpg"
+			"thumbFullPath": "http://www.coursepark.com/images/standards/courses/32.png"
 		}
 	]
 }
