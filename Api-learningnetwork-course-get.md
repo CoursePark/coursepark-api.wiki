@@ -44,8 +44,8 @@ This method is to retrieve a list of courses in a learning network.
 			"title": "Course Title 1",
 			"description": "Course Description 1",
 			"sourceLearningNetwork": {
-					"id": 1,
-					"title": "LN 001"
+				"id": 1,
+				"title": "LN 001"
 			},
 			"rating": 2.5,
 			"numRatings": 25,
@@ -57,8 +57,8 @@ This method is to retrieve a list of courses in a learning network.
 			"title": "Course Title 6",
 			"description": "Course Description 6",
 			"sourceLearningNetwork": {
-					"id": 1,
-					"title": "LN 001"
+				"id": 1,
+				"title": "LN 001"
 			},
 			"rating": 5.0,
 			"numRatings": 125,
