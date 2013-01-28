@@ -16,7 +16,7 @@ This method is for accessing learning network listings by either learning networ
 
 # Authentication
 
-**ACCESS_PUBLIC:** a public method.
+**ACCESS_PUBLIC:** A public method. To access `description`, `welcomeMsg`, `numMembers` and `numCourses` you will need permission to view the Learning Network. Access using User authentication or App authentication (Apps have access to a user's created LNs).
 
 # Arguments
 
@@ -31,6 +31,9 @@ This method is for accessing learning network listings by either learning networ
 
 **query** (_Optional_, default=null, `text`)
 > Learning network keywords.
+
+**thumbSize** (_Optional_, default=null, `integer`)
+> If you want the thumbnail paths returned, you will have to specify the desired size. Accepted sizes are `16`, `32`, `64`, `96`, `100`, `128`, `180`, `200` and `256`.
 
 **include** (_Optional_, default=null, `text`)
 > To include additional info in the return, in an array or comma-separated-string format. Options are `numMembers` and `numCourses`.
@@ -53,6 +56,8 @@ This method is for accessing learning network listings by either learning networ
 			"identifier": "identifier 123",
 			"type": "online",
 			"description": "Private Learning Network Description",
+			"welcomeMsg": "Sample welcome message here.",
+			"visibility": "private",
 			"numMembers": 25,
 			"numCourses": 10
 		},
@@ -62,6 +67,8 @@ This method is for accessing learning network listings by either learning networ
 			"identifier": "identifier 456",
 			"type": "online",
 			"description": "Public Learning Network Description",
+			"welcomeMsg": "Sample welcome message here.",
+			"visibility": "public",
 			"numMembers": 5,
 			"numCourses": 1
 		}
