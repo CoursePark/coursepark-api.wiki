@@ -9,7 +9,7 @@ This method is for accessing a single user given an id or email address. The inf
 
 # Authentication
 
-**ACCESS_LOGIN_REQUIRED:** Method requires a logged in user.
+**ACCESS_LOGIN_REQUIRED:** Method requires User authentication or App authentication
 
 # Arguments
 
