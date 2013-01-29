@@ -56,7 +56,7 @@ This method is for accessing a given user's list of activities on CoursePark.
             "id": 133266,
             "phrase": "[[#followerUser|%followerUserName%]] is now following [[#followingUser|%followingUserName%]].",
             "created": {
-                "date": "2012-08-29 09:14:15",
+                "date": "2012-08-29T09:14:15Z",
                 "timezone_type": 3,
                 "timezone": "Canada/Newfoundland"
             },
@@ -82,7 +82,7 @@ This method is for accessing a given user's list of activities on CoursePark.
             "id": 84594,
             "phrase": "[[#user|%userName%]] posted on [[#post|the Board]].",
             "created": {
-                "date": "2012-06-20 13:53:57",
+                "date": "2012-06-20T13:53:57Z",
                 "timezone_type": 3,
                 "timezone": "Canada/Newfoundland"
             },
@@ -109,7 +109,7 @@ This method is for accessing a given user's list of activities on CoursePark.
             "id": 84329,
             "phrase": "[[#user|%userName%]] posted on [[#post|the Board]].",
             "created": {
-                "date": "2012-06-20 10:14:16",
+                "date": "2012-06-20T10:14:16Z",
                 "timezone_type": 3,
                 "timezone": "Canada/Newfoundland"
             },
@@ -136,7 +136,7 @@ This method is for accessing a given user's list of activities on CoursePark.
             "id": 74987,
             "phrase": "[[#followerUser|%followerUserName%]] is now following [[#followingUser|%followingUserName%]].",
             "created": {
-                "date": "2012-06-01 10:42:54",
+                "date": "2012-06-01T10:42:54Z",
                 "timezone_type": 3,
                 "timezone": "Canada/Newfoundland"
             },
@@ -162,7 +162,7 @@ This method is for accessing a given user's list of activities on CoursePark.
             "id": 74986,
             "phrase": "[[#followerUser|%followerUserName%]] is no longer following [[#followingUser|%followingUserName%]].",
             "created": {
-                "date": "2012-06-01 10:42:53",
+                "date": "2012-06-01T10:42:53Z",
                 "timezone_type": 3,
                 "timezone": "Canada/Newfoundland"
             },
@@ -188,7 +188,7 @@ This method is for accessing a given user's list of activities on CoursePark.
             "id": 61838,
             "phrase": "[[#user|%userName%]] joined [[#learningNetwork|%learningNetworkName%]].",
             "created": {
-                "date": "2012-05-07 08:47:42",
+                "date": "2012-05-07T08:47:42Z",
                 "timezone_type": 3,
                 "timezone": "Canada/Newfoundland"
             },
@@ -214,7 +214,7 @@ This method is for accessing a given user's list of activities on CoursePark.
             "id": 53891,
             "phrase": "[[#user|%userName%]] changed their profile photo.",
             "created": {
-                "date": "2012-04-18 10:13:30",
+                "date": "2012-04-18T10:13:30Z",
                 "timezone_type": 3,
                 "timezone": "Canada/Newfoundland"
             },
@@ -238,7 +238,7 @@ This method is for accessing a given user's list of activities on CoursePark.
             "id": 53888,
             "phrase": "[[#user|%userName%]] changed their profile photo.",
             "created": {
-                "date": "2012-04-18 10:10:27",
+                "date": "2012-04-18T10:10:27Z",
                 "timezone_type": 3,
                 "timezone": "Canada/Newfoundland"
             },
@@ -262,7 +262,7 @@ This method is for accessing a given user's list of activities on CoursePark.
             "id": 53884,
             "phrase": "[[#user|%userName%]] changed their profile photo.",
             "created": {
-                "date": "2012-04-18 10:05:49",
+                "date": "2012-04-18T10:05:49Z",
                 "timezone_type": 3,
                 "timezone": "Canada/Newfoundland"
             },
@@ -286,7 +286,7 @@ This method is for accessing a given user's list of activities on CoursePark.
             "id": 47839,
             "phrase": "[[#user|%commenterUserName%]] commented on [[#post|%receivingUserName%'s post]].",
             "created": {
-                "date": "2012-04-05 15:14:47",
+                "date": "2012-04-05T15:14:47Z",
                 "timezone_type": 3,
                 "timezone": "Canada/Newfoundland"
             },
@@ -314,7 +314,7 @@ This method is for accessing a given user's list of activities on CoursePark.
             "id": 47838,
             "phrase": "[[#user|%commenterUserName%]] commented on [[#post|%receivingUserName%'s post]].",
             "created": {
-                "date": "2012-04-05 15:11:41",
+                "date": "2012-04-05T15:11:41Z",
                 "timezone_type": 3,
                 "timezone": "Canada/Newfoundland"
             },
@@ -342,7 +342,7 @@ This method is for accessing a given user's list of activities on CoursePark.
             "id": 47623,
             "phrase": "[[#user|%commenterUserName%]] commented on [[#post|%receivingUserName%'s post]].",
             "created": {
-                "date": "2012-04-05 11:29:46",
+                "date": "2012-04-05T11:29:46Z",
                 "timezone_type": 3,
                 "timezone": "Canada/Newfoundland"
             },
@@ -370,7 +370,7 @@ This method is for accessing a given user's list of activities on CoursePark.
             "id": 47598,
             "phrase": "[[#followerUser|%followerUserName%]] is now following [[#followingUser|%followingUserName%]].",
             "created": {
-                "date": "2012-04-05 10:57:18",
+                "date": "2012-04-05T10:57:18Z",
                 "timezone_type": 3,
                 "timezone": "Canada/Newfoundland"
             },
@@ -396,7 +396,7 @@ This method is for accessing a given user's list of activities on CoursePark.
             "id": 47596,
             "phrase": "[[#followerUser|%followerUserName%]] is now following [[#followingUser|%followingUserName%]].",
             "created": {
-                "date": "2012-04-05 10:56:05",
+                "date": "2012-04-05T10:56:05Z",
                 "timezone_type": 3,
                 "timezone": "Canada/Newfoundland"
             },
@@ -422,7 +422,7 @@ This method is for accessing a given user's list of activities on CoursePark.
             "id": 47570,
             "phrase": "[[#user|%commenterUserName%]] commented on [[#post|%receivingUserName%'s post]].",
             "created": {
-                "date": "2012-04-05 10:39:17",
+                "date": "2012-04-05T10:39:17Z",
                 "timezone_type": 3,
                 "timezone": "Canada/Newfoundland"
             },
@@ -450,7 +450,7 @@ This method is for accessing a given user's list of activities on CoursePark.
             "id": 47568,
             "phrase": "[[#user|%userName%]] joined [[#learningNetwork|%learningNetworkName%]].",
             "created": {
-                "date": "2012-04-05 10:38:46",
+                "date": "2012-04-05T10:38:46Z",
                 "timezone_type": 3,
                 "timezone": "Canada/Newfoundland"
             },
@@ -476,7 +476,7 @@ This method is for accessing a given user's list of activities on CoursePark.
             "id": 47549,
             "phrase": "[[#followerUser|%followerUserName%]] is now following [[#followingUser|%followingUserName%]].",
             "created": {
-                "date": "2012-04-05 10:28:29",
+                "date": "2012-04-05T10:28:29Z",
                 "timezone_type": 3,
                 "timezone": "Canada/Newfoundland"
             },
@@ -502,7 +502,7 @@ This method is for accessing a given user's list of activities on CoursePark.
             "id": 46517,
             "phrase": "[[#user|%userName%]] launched the course [[#course|%courseName%]].",
             "created": {
-                "date": "2012-04-02 08:45:57",
+                "date": "2012-04-02T08:45:57Z",
                 "timezone_type": 3,
                 "timezone": "Canada/Newfoundland"
             },
@@ -528,7 +528,7 @@ This method is for accessing a given user's list of activities on CoursePark.
             "id": 16140,
             "phrase": "[[#user|%userName%]] changed their <strong>Professional Summary</strong> on their Learning Profile.",
             "created": {
-                "date": "2011-11-30 09:44:12",
+                "date": "2011-11-30T09:44:12Z",
                 "timezone_type": 3,
                 "timezone": "Canada/Newfoundland"
             },
