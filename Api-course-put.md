@@ -8,7 +8,7 @@ This method is for updating a given course (includes quizzes and learning events
 
 # Authentication
 
-**ACCESS_LOGIN_REQUIRED:** Access using User authentication or App authentication (Apps are set to admin).
+**ACCESS_LOGIN_REQUIRED:** Access using User authentication or App authentication (App `Admin` flag is set to true).
 
 # Arguments
 
