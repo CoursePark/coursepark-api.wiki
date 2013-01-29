@@ -8,7 +8,7 @@ This method is for creating a group for learning events.
 
 # Authentication
 
-**ACCESS_LOGIN_REQUIRED:** Method requires a logged in user.
+**ACCESS_LOGIN_REQUIRED:** Access using User authentication or App authentication (App `is_Admin` flag is set to true).
 
 # Arguments
 
