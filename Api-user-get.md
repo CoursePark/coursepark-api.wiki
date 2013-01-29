@@ -14,9 +14,6 @@ This method is for accessing a single user given an id or email address. The inf
 
 # Arguments
 
-**id** (_Optional_, `int`)
-> Get a single user by id.
-
 **email** (_Optional_, `text`)
 > Get a user by their email address.
 
