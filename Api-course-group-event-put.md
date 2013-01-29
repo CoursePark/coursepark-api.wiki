@@ -8,7 +8,7 @@ This method is for updating a course (Learning Event) group event.
 
 # Authentication
 
-**ACCESS_LOGIN_REQUIRED:** Method requires a logged in user.
+**ACCESS_LOGIN_REQUIRED:** Access using User authentication or App authentication (App `is_Admin` flag is set to true).
 
 # Arguments
 
