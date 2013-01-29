@@ -30,7 +30,7 @@ This method is for accessing a given user's list of activities on CoursePark.
             "id": 133267,
             "phrase": "[[#followerUser|%followerUserName%]] is now following [[#followingUser|%followingUserName%]].",
             "created": {
-                "date": "2012-08-29 09:14:40",
+                "date": "2012-08-29T09:14:40Z",
                 "timezone_type": 3,
                 "timezone": "Canada/Newfoundland"
             },
