@@ -54,10 +54,10 @@ This method is for accessing learning network listings by either learning networ
 			"id": 1,
 			"name": "Private Learning Network",
 			"identifier": "identifier 123",
-			"type": "online",
-			"description": "Private Learning Network Description",
-			"welcomeMsg": "Sample welcome message here.",
 			"visibility": "private",
+			"thumbFullPath": "http://coursepark.com/images/standards/trainingarea/16.png",
+			"welcomeMsg": "Sample welcome message here.",
+			"description": "Private Learning Network Description",
 			"numMembers": 25,
 			"numCourses": 10
 		},
@@ -65,10 +65,10 @@ This method is for accessing learning network listings by either learning networ
 			"id": 2,
 			"name": "Public Learning Network",
 			"identifier": "identifier 456",
-			"type": "online",
-			"description": "Public Learning Network Description",
-			"welcomeMsg": "Sample welcome message here.",
 			"visibility": "public",
+			"thumbFullPath": "http://coursepark.com/images/standards/trainingarea/16.png",
+			"welcomeMsg": "Sample welcome message here.",
+			"description": "Public Learning Network Description",
 			"numMembers": 5,
 			"numCourses": 1
 		}
