@@ -87,6 +87,12 @@ If you **DO** have permission to view additional details of the given user:
 			"skills": "Leading, Unit Testing",
 			"learningInterests": "UI Design, Release Management, Leadership",
 			"mentoringInterests": "Release Management",
+			"numFollowers": 21,
+			"numFollowing": 15,
+			"bio": "I am a retiree taking a part time job in a Theme Park where it is required to have a WHMIS certificate. It is for this reason I am taking this added learning course.",
+			"designations": "ACEC, NLACP",
+			"societies": "ACMA",
+			"awards": "5 Consecutive Years of Perfect Attendance at Stella Maris Academy",
 			"address": {
 				"country": {
 					"code": "CA",
