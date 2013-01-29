@@ -8,7 +8,7 @@ This method is for accessing a given user's list of activities on CoursePark.
 
 # Authentication
 
-**ACCESS_LOGIN_REQUIRED:** Method requires a logged in user.
+**ACCESS_LOGIN_REQUIRED:** Method requires a logged in user or App with authorization to user.
 
 # Arguments
 
