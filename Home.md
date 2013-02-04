@@ -1,5 +1,6 @@
 * [[Introduction]]
 * [[Calling the API]]
+    * [[Code Examples]]
 * [[Authentication]]
 * [[Validation]]
 * API Resources
