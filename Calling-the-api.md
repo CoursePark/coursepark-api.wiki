@@ -30,3 +30,6 @@ The uri for a nested resource is in the format `/api/{resource1}/{id}/{resource2
 * `/api/MyResource1/NestedResource/AnotherNestedResource`
 * `/api/MyResource1/1/NestedResource/AnotherNestedResource`
 * `/api/MyResource1/NestedResource/AnotherNestedResource/1`
+
+### Code Examples
+You can view some code examples of calling the api [here](https://github.com/CoursePark/coursepark-api/wiki/Code-examples).
