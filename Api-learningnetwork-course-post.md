@@ -36,6 +36,8 @@ This method can be used for adding a course to a given Learning Network.
 		"originLearningNetworkId": null
 	}
 }
+```
+```json
 {
 	"status": {
 		"code": 200,
@@ -58,6 +60,7 @@ This method can be used for adding a course to a given Learning Network.
 			"numSeats": 10,
 			"originLearningNetworkId": 1
 		}
+	]
 }
 ```
 
