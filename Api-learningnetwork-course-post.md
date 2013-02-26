@@ -12,7 +12,11 @@ This method can be used for adding a course to a given Learning Network.
 
 # Arguments
 
-No required or optional arguments.
+**learningNetworkIds** (_Optional_, `array`)
+> An array of learning network Ids that the course is going to be added to.
+
+**originLearningNetwork** (_Optional_, `integer`)
+> The origin learning network Id.
 
 # Example Response
 
@@ -29,7 +33,31 @@ No required or optional arguments.
 		"courseId": 2,
 		"learningNetworkId": 2,
 		"numSeats": 0,
+		"originLearningNetworkId": null
 	}
+}
+{
+	"status": {
+		"code": 200,
+		"message": "Ok",
+		"type": "ok",
+		"details": null
+	},
+	"data": [
+		{
+			"id": 1,
+			"courseId": 2,
+			"learningNetworkId": 2,
+			"numSeats": 0,
+			"originLearningNetworkId": 1
+		}
+		{
+			"id": 5,
+			"courseId": 2,
+			"learningNetworkId": 3,
+			"numSeats": 10,
+			"originLearningNetworkId": 1
+		}
 }
 ```
 
