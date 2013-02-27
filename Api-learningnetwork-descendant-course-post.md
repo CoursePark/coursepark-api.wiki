@@ -8,7 +8,7 @@ This method can be used for adding a course to a given Learning Network's descen
 
 # Authentication
 
-**ACCESS_LOGIN_REQUIRED:** Method requires a logged in user.
+**ACCESS_USER_REQUIRED:** Method requires a logged in user.
 
 # Arguments
 
