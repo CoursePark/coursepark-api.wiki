@@ -1,6 +1,6 @@
 # Description
 
-This method can be used for adding a course to a given Learning Network.
+This method can be used for adding a course to a given Learning Network. If you are an Admin of a parent Learning Network, you can use this method to add a course to your child Learning Networks.
 
 # Method & URL
 
