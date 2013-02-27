@@ -9,6 +9,8 @@
             * Event ([[POST|Api-course-group-event-post]], [[PUT|Api-course-group-event-put]])
     * LearningNetwork ([[GET|Api-learngingnetwork-get]], [[PUT|Api-learngingnetwork-put]])
         * Course ([[GET|Api-learningnetwork-course-get]], [[POST|Api-learningnetwork-course-post]], [[DELETE|Api-learningnetwork-course-delete]])
+        * Descendant
+            * Course ([[POST|Api-learningnetwork-descendant-course-post]], [[DELETE|Api-learningnetwork-descendant-course-delete]])
     * Skill
         * Course ([[GET|Api-skill-course-get]])
     * User ([[GET|Api-user-get]], [[PUT|Api-user-put]])
