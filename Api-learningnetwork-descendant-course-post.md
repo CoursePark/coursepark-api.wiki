@@ -31,7 +31,7 @@ No required or optional arguments.
 			"learningNetworkId": 5,
 			"numSeats": 0,
 			"originLearningNetworkId": 80
-		}
+		},
 		{
 			"id": 2,
 			"courseId": 1002,
