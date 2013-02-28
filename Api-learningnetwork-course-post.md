@@ -13,7 +13,7 @@ This method can be used for adding a course to a given Learning Network. If you 
 # Arguments
 
 **originLearningNetwork** (_Optional_, `integer`)
-> The origin learning network Id.
+> The parent Learning Network Id that added the course to the given Learning Network.
 
 # Example Response
 
