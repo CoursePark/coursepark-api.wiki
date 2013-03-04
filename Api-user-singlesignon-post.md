@@ -37,7 +37,7 @@ This method provides authorized third-party applications with single sign on.
 > The user will be redirected to this URL after the single-sign-on has completed. If authorization is required, they will first be directed to the authorization step and then after authorizing redirected to this URL.
 
 **language** (_Required_, default="en", `text`)
-> Available options are `en`, `fr`, 'es'.
+> Available options are `en`, `fr`, `es`.
 
 # Example Responses
 
