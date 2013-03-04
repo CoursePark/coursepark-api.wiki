@@ -18,6 +18,9 @@ This method provides authorized third-party applications with single sign on.
 **interopId** (_Required_, `text`)
 > The unique identifying ID for the given user in the third-part application. Accepts either an integer or text value (such as GUIDs).
 
+**language** (_Required_, default="en", `text`)
+> Available options are `en`, `fr`, `es`.
+
 **firstname** (_Optional_, `text`)
 > The first name for the given user. Required if user is not already in CoursePark.
 
@@ -35,9 +38,6 @@ This method provides authorized third-party applications with single sign on.
 
 **redirectUrl** (_Optional_, `text`)
 > The user will be redirected to this URL after the single-sign-on has completed. If authorization is required, they will first be directed to the authorization step and then after authorizing redirected to this URL.
-
-**language** (_Required_, default="en", `text`)
-> Available options are `en`, `fr`, `es`.
 
 # Example Responses
 
