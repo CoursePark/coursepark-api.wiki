@@ -36,6 +36,9 @@ This method provides authorized third-party applications with single sign on.
 **redirectUrl** (_Optional_, `text`)
 > The user will be redirected to this URL after the single-sign-on has completed. If authorization is required, they will first be directed to the authorization step and then after authorizing redirected to this URL.
 
+**language** (_Required_, default="en", `text`)
+> Available options are `en`, `fr`, 'es'.
+
 # Example Responses
 
 If user has already authorized the App (or is a non-existing CP user), they will get a onetimeLoginUrl that they should be redirected to.
@@ -80,7 +83,11 @@ If an existing CP user, they will first have to authorize the third-party applic
 		"status": "none",
 		"flagUserCreated": true,
 		"flagUserActivated": true,
-		"authorizationUrl": "https://secure.coursepark.com/app/auth/request/key/b55cc41f98689f80fa6f87a3207b2689/email/existingguy%40example.com/interopId/2225/sig/e0801973336990ba6224b4daddf34360"
+		"authorizationUrl": "https://secure.coursepark.com/app/auth/request/key/b55cc41f98689f80fa6f87a3207b2689/email/existingguy%40example.com/interopId/2225/sig/e0801973336990ba6224b4daddf34360",
+		"language": {
+			"shortname": "fr",
+			"name": "French"
+		},
 	}
 }
 ```
