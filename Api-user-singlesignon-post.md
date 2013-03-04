@@ -15,8 +15,8 @@ This method provides authorized third-party applications with single sign on.
 **email** (_Required_, `text`)
 > The email address for the user in CoursePark. If it doesn't already exist in CoursePark, it will be added.
 
-**interopId** (_Required_, `integer` or `string`)
-> The unique identifying ID for the given user in the third-part application. Accepts either an integer value or string value (for GUID)
+**interopId** (_Required_, `text`)
+> The unique identifying ID for the given user in the third-part application. Accepts either an integer or text value (such as GUIDs).
 
 **firstname** (_Optional_, `text`)
 > The first name for the given user. Required if user is not already in CoursePark.
