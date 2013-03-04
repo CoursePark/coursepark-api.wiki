@@ -61,7 +61,11 @@ If user has already authorized the App (or is a non-existing CP user), they will
 		"onetimeLoginCode": "1a79a4d60de6718e8e5b326e338ae533",
 		"onetimeLoginUrl": "https://secure.coursepark.com/user/auth/login/onetimeLoginCode/1a79a4d60de6718e8e5b326e338ae533",
 		"flagUserCreated": true,
-		"flagUserActivated": true
+		"flagUserActivated": true,
+		"language": {
+			"shortname": "en",
+			"name": "English"
+		}
 	}
 }
 ```
@@ -87,7 +91,7 @@ If an existing CP user, they will first have to authorize the third-party applic
 		"language": {
 			"shortname": "fr",
 			"name": "French"
-		},
+		}
 	}
 }
 ```
