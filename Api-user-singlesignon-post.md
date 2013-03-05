@@ -37,7 +37,7 @@ This method provides authorized third-party applications with single sign on.
 > The user will be redirected to this URL after the single-sign-on has completed. If authorization is required, they will first be directed to the authorization step and then after authorizing redirected to this URL.
 
 **language** (_Optional_, default="en", `text`)
-> Available options are `en`, `fr`, `es`.
+> Available languages are `en`, `fr`, `es`. If an invalid language is provided, the user will be set to `en`. We also accept variations of these language locales, such as `en_US`, `en_CA`, `fr_CA`, `es_AR`, etc.
 
 # Example Responses
 
