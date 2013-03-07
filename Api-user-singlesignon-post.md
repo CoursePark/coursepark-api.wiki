@@ -96,4 +96,26 @@ If an existing CP user, they will first have to authorize the third-party applic
 }
 ```
 
+# Example Code
+
+```php
+<?php
+$request = curl_init('https://secure.coursepark.com/api/user/single-sign-on');
+
+$username = '7608bff3edfbdd4be1598e5221beb425'; // must be your App Key
+$password = '8d362cba7dc87dd2b576be5e28859dac'; // must be your App Secret
+
+curl_setopt($request, CURLOPT_HTTPAUTH, CURLAUTH_BASIC);
+curl_setopt($request, CURLOPT_USERPWD, $username . ':' . $password);
+curl_setopt($request, CURLOPT_POST, 1);
+curl_setopt($request, CURLOPT_POSTFIELDS, array('email' => 'bradpurchase@gmail.com', 'interopId' => 1235));
+curl_setopt($request, CURLOPT_TIMEOUT, 5);
+curl_setopt($request, CURLOPT_RETURNTRANSFER, true);
+
+$jsonResponse = curl_exec($request);
+$arrayResponse = json_decode($jsonResponse, true);
+
+curl_close($request);
+```
+
 # Error Codes
