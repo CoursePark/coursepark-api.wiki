@@ -8,7 +8,7 @@ This method is for updating a single user given an id.
 
 # Authentication
 
-**ACCESS_LOGIN_REQUIRED:** Method requires User authentication or App authentication
+**ACCESS_USER_REQUIRED:** Method requires User authentication
 
 # Arguments
 
@@ -73,6 +73,28 @@ If you **DO** have permission to view additional details of the given user:
     },
     "data": true
 }
+```
+
+# Example Code
+
+```php
+<?php
+$request = curl_init('https://secure.coursepark.com/api/user/1234'); // for userId 1234
+
+$username = 'user@example.com'; // the user's email address
+$password = 'example_password'; // the user's password
+
+curl_setopt($request, CURLOPT_HTTPAUTH, CURLAUTH_BASIC);
+curl_setopt($request, CURLOPT_USERPWD, $username . ':' . $password);
+curl_setopt($request, CURLOPT_CUSTOMREQUEST, 'PUT');
+curl_setopt($request, CURLOPT_POSTFIELDS, array('jobTitle' => 'My New Title', 'companyName' => 'Bluedrop'));
+curl_setopt($request, CURLOPT_TIMEOUT, 5);
+curl_setopt($request, CURLOPT_RETURNTRANSFER, true);
+
+$jsonResponse = curl_exec($request);
+$arrayResponse = json_decode($jsonResponse, true);
+
+curl_close($request);
 ```
 
 # Error Codes
