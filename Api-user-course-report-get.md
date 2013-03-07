@@ -12,7 +12,7 @@ This method is to retrieve user report records.
 
 # Authentication
 
-**ACCESS_LOGIN_REQUIRED:** Method requires a logged in user.
+**ACCESS_USER_REQUIRED:** Method requires a logged in user.
 
 # Arguments
 
@@ -58,6 +58,27 @@ This method is to retrieve user report records.
 		}
 	]
 }
+```
+
+# Example Code
+
+```php
+<?php
+// provide userId and courseId in url
+$request = curl_init('https://secure.coursepark.com/api/user/1234/course/5678');
+
+$username = 'myuser'; // must be user email address
+$password = 'mypassword'; // must be user password
+
+curl_setopt($request, CURLOPT_HTTPAUTH, CURLAUTH_BASIC);
+curl_setopt($request, CURLOPT_USERPWD, $username . ':' . $password);
+curl_setopt($request, CURLOPT_TIMEOUT, 5);
+curl_setopt($request, CURLOPT_RETURNTRANSFER, true);
+
+$jsonResponse = curl_exec($request);
+$arrayResponse = json_decode($jsonResponse, true);
+
+curl_close($request);
 ```
 
 # Error Codes
