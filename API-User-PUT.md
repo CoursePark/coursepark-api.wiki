@@ -8,7 +8,7 @@ This method is for updating a single user given an id.
 
 # Authentication
 
-**ACCESS_USER_REQUIRED:** Method requires User authentication
+**ACCESS_LOGIN_REQUIRED:** Method requires User or App authentication.
 
 # Arguments
 
