@@ -12,7 +12,7 @@ This method is to retrieve user report records.
 
 # Authentication
 
-**ACCESS_USER_REQUIRED:** Method requires a logged in user.
+**ACCESS_LOGIN_REQUIRED:** Method requires a logged in user or app.
 
 # Arguments
 
