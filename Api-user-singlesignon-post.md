@@ -27,6 +27,9 @@ This method provides authorized third-party applications with single sign on.
 **learningNetworkId** (_Optional_, `text`)
 > The learning network ID or a list of learning network IDs in a comma-separated or array format that the user will be added to during the single sign on process.
 
+**learningNetworkIdentifier** (_Optional_, `text`)
+> The learning network identifier or a list of learning network Identifiers in a comma-separated or array format that the user will be added to during the single sign on process.
+
 **courseId** (_Optional_, `integer`)
 > The Course ID that the user will be enrolled into during the single sign on process.
 
