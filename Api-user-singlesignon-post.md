@@ -4,7 +4,7 @@ This method provides authorized third-party applications with single sign on.
 
 # Method & URL
 
-`POST` `http://www.coursepark.com/api/user/single-sign-on`
+`POST` `https://www.coursepark.com/api/user/single-sign-on`
 
 # Authentication
 
@@ -62,7 +62,7 @@ If user has already authorized the App (or is a non-existing CP user), they will
 		"interopId": 1235,
 		"status": "authorized",
 		"onetimeLoginCode": "1a79a4d60de6718e8e5b326e338ae533",
-		"onetimeLoginUrl": "http://www.coursepark.com/user/auth/login/onetimeLoginCode/1a79a4d60de6718e8e5b326e338ae533",
+		"onetimeLoginUrl": "https://www.coursepark.com/user/auth/login/onetimeLoginCode/1a79a4d60de6718e8e5b326e338ae533",
 		"flagUserCreated": true,
 		"flagUserActivated": true,
 		"language": {
@@ -90,7 +90,7 @@ If an existing CP user, they will first have to authorize the third-party applic
 		"status": "none",
 		"flagUserCreated": true,
 		"flagUserActivated": true,
-		"authorizationUrl": "http://www.coursepark.com/app/auth/request/key/b55cc41f98689f80fa6f87a3207b2689/email/existingguy%40example.com/interopId/2225/sig/e0801973336990ba6224b4daddf34360",
+		"authorizationUrl": "https://www.coursepark.com/app/auth/request/key/b55cc41f98689f80fa6f87a3207b2689/email/existingguy%40example.com/interopId/2225/sig/e0801973336990ba6224b4daddf34360",
 		"language": {
 			"shortname": "fr",
 			"name": "French"
@@ -103,7 +103,7 @@ If an existing CP user, they will first have to authorize the third-party applic
 
 ```php
 <?php
-$request = curl_init('http://www.coursepark.com/api/user/single-sign-on');
+$request = curl_init('https://www.coursepark.com/api/user/single-sign-on');
 
 $username = '7608bff3edfbdd4be1598e5221beb425'; // must be your App Key
 $password = '8d362cba7dc87dd2b576be5e28859dac'; // must be your App Secret
