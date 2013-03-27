@@ -4,7 +4,7 @@ This method is for deleting a learning network course.
 
 # Method & URL
 
-`DELETE` `http://www.coursepark.com/api/learningnetwork/:learningnetworkId/course/:courseId`
+`DELETE` `https://www.coursepark.com/api/learningnetwork/:learningnetworkId/course/:courseId`
 
 # Authentication
 
