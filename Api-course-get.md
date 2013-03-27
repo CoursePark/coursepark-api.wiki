@@ -4,9 +4,9 @@ This method is for accessing course listings or an individual course. It is curr
 
 # Method & URL
 
-`GET` `http://www.coursepark.com/api/course`
+`GET` `https://www.coursepark.com/api/course`
 
-`GET` `http://www.coursepark.com/api/course/:courseId`
+`GET` `https://www.coursepark.com/api/course/:courseId`
 
 # Authentication
 
