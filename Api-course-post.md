@@ -4,7 +4,7 @@ This method is for creating a course (includes quizzes and learning events).
 
 # Method & URL
 
-`POST` `https://secure.coursepark.com/api/course`
+`POST` `http://www.coursepark.com/api/course`
 
 # Authentication
 
