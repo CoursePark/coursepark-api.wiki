@@ -4,7 +4,7 @@ This method is for deleting a course (includes quizzes and learning events).
 
 # Method & URL
 
-`DELETE` `http://www.coursepark.com/api/course/:courseId`
+`DELETE` `https://www.coursepark.com/api/course/:courseId`
 
 # Authentication
 
