@@ -4,7 +4,7 @@ This method is for creating an event for learning events.
 
 # Method & URL
 
-`POST` `https://secure.coursepark.com/api/course/:courseId/group/:groupId`
+`POST` `http://www.coursepark.com/api/course/:courseId/group/:groupId`
 
 # Authentication
 
