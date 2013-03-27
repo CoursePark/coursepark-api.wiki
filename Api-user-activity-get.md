@@ -4,7 +4,7 @@ This method is for accessing a given user's most recent activity feed. It will i
 
 # Method & URL
 
-`GET` `http://www.coursepark.com/api/user/:userId/activity`
+`GET` `https://www.coursepark.com/api/user/:userId/activity`
 
 # Authentication
 
