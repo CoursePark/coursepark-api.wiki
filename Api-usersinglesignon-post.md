@@ -4,7 +4,7 @@ This method provides authorized third-party applications with single sign on.
 
 # Method & URL
 
-`POST` `https://secure.coursepark.com/api/user-single-sign-on`
+`POST` `https://www.coursepark.com/api/user-single-sign-on`
 
 # Authentication
 
