@@ -4,7 +4,7 @@ This method is for accessing a given user's list of enrolled/created/completed c
 
 # Method & URL
 
-`GET` `http://www.coursepark.com/api/user/:userId/course`
+`GET` `https://www.coursepark.com/api/user/:userId/course`
 
 # Authentication
 
