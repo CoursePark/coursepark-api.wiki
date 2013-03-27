@@ -4,7 +4,7 @@ This method is for accessing a given user's most recent activity feed. It will i
 
 # Method & URL
 
-`GET` `https://secure.coursepark.com/api/user/:userId/activity`
+`GET` `http://www.coursepark.com/api/user/:userId/activity`
 
 # Authentication
 
@@ -90,7 +90,7 @@ This method is for accessing a given user's most recent activity feed. It will i
             "learningNetwork": {
                 "id": 35,
                 "name": "CakePHP Sample Learning Network",
-                "thumbFullPath": "http://coursepark.local/images/standards/trainingarea/32.png"
+                "thumbFullPath": "http://coursepark.com/images/standards/trainingarea/32.png"
             }
         }
     ]
