@@ -62,7 +62,7 @@ This method is for accessing a given user's most recent activity feed. It will i
                 "id": 11,
                 "firstname": "Brad",
                 "lastname": "Purchase",
-                "thumbFullPath": "https://secure.gravatar.com/avatar/fcbd5ae24102bd6dc2dae815fe9e6d90?s=32&d=https://secure.coursepark.com/images/standards/profile/32.png&r=pg"
+                "thumbFullPath": "https://secure.gravatar.com/avatar/fcbd5ae24102bd6dc2dae815fe9e6d90?s=32&d=https://www.coursepark.com/images/standards/profile/32.png&r=pg"
             },
             "learningNetwork": {
                 "id": null,
@@ -85,7 +85,7 @@ This method is for accessing a given user's most recent activity feed. It will i
                 "id": 11,
                 "firstname": "Brad",
                 "lastname": "Purchase",
-                "thumbFullPath": "https://secure.gravatar.com/avatar/fcbd5ae24102bd6dc2dae815fe9e6d90?s=32&d=https://secure.coursepark.com/images/standards/profile/32.png&r=pg"
+                "thumbFullPath": "https://secure.gravatar.com/avatar/fcbd5ae24102bd6dc2dae815fe9e6d90?s=32&d=https://www.coursepark.com/images/standards/profile/32.png&r=pg"
             },
             "learningNetwork": {
                 "id": 35,
