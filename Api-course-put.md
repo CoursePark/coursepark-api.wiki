@@ -4,7 +4,7 @@ This method is for updating a given course (includes quizzes and learning events
 
 # Method & URL
 
-`PUT` `http://www.coursepark.com/api/course/:courseId`
+`PUT` `https://www.coursepark.com/api/course/:courseId`
 
 # Authentication
 
