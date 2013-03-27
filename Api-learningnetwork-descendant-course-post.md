@@ -4,7 +4,7 @@ This method can be used for adding a course to a given Learning Network's descen
 
 # Method & URL
 
-`POST` `http://www.coursepark.com/api/learning-network/:learningNetworkId/descendant/course/:courseId`
+`POST` `https://www.coursepark.com/api/learning-network/:learningNetworkId/descendant/course/:courseId`
 
 # Authentication
 
