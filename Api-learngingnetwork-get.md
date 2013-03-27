@@ -4,15 +4,15 @@ This method is for accessing learning network listings by either learning networ
 
 # Method & URL
 
-`GET` `https://secure.coursepark.com/api/learning-network/:learningnetworkId`
+`GET` `http://www.coursepark.com/api/learning-network/:learningnetworkId`
 
-`GET` `https://secure.coursepark.com/api/learning-network?id=1,2,3&include=numMembers,numCourses`
+`GET` `http://www.coursepark.com/api/learning-network?id=1,2,3&include=numMembers,numCourses`
 
-`GET` `https://secure.coursepark.com/api/learning-network?identifier=1`
+`GET` `http://www.coursepark.com/api/learning-network?identifier=1`
 
-`GET` `https://secure.coursepark.com/api/learning-network?name=Public%20Learning%20Network`
+`GET` `http://www.coursepark.com/api/learning-network?name=Public%20Learning%20Network`
 
-`GET` `https://secure.coursepark.com/api/learning-network?query=n0th1ng_t0_s33`
+`GET` `http://www.coursepark.com/api/learning-network?query=n0th1ng_t0_s33`
 
 # Authentication
 
