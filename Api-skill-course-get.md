@@ -4,9 +4,9 @@ This method is for accessing course listings or an individual course depending o
 
 # Method & URL
 
-`GET` `http://www.coursepark.com/api/skill/course?skills=skill1,skill2,skill3`
+`GET` `https://www.coursepark.com/api/skill/course?skills=skill1,skill2,skill3`
 
-`GET` `http://www.coursepark.com/api/skill/course?skills[]=skill1&skills[]=skill2&type=online&sortBy=weight&number=3`
+`GET` `https://www.coursepark.com/api/skill/course?skills[]=skill1&skills[]=skill2&type=online&sortBy=weight&number=3`
 
 # Authentication
 
