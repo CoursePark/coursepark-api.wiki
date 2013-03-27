@@ -4,7 +4,7 @@ This method is for deleting a given course from all of a given LN's descendants.
 
 # Method & URL
 
-`DELETE` `https://secure.coursepark.com/api/learningnetwork/:learningnetworkId/descendant/course/:courseId`
+`DELETE` `http://www.coursepark.com/api/learningnetwork/:learningnetworkId/descendant/course/:courseId`
 
 # Authentication
 
