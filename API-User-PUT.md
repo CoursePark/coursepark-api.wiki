@@ -4,7 +4,7 @@ This method is for updating a single user given an id.
 
 # Method & URL
 
-`PUT` `https://secure.coursepark.com/api/user/:userId`
+`PUT` `http://www.coursepark.com/api/user/:userId`
 
 # Authentication
 
@@ -79,7 +79,7 @@ If you **DO** have permission to view additional details of the given user:
 
 ```php
 <?php
-$request = curl_init('https://secure.coursepark.com/api/user/1234'); // for userId 1234
+$request = curl_init('http://www.coursepark.com/api/user/1234'); // for userId 1234
 
 $username = 'user@example.com'; // the user's email address
 $password = 'example_password'; // the user's password
