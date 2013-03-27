@@ -4,7 +4,7 @@ This method can be used for adding a course to a given Learning Network. If you 
 
 # Method & URL
 
-`POST` `http://www.coursepark.com/api/learning-network/:learningNetworkId/course/:courseId`
+`POST` `https://www.coursepark.com/api/learning-network/:learningNetworkId/course/:courseId`
 
 # Authentication
 
