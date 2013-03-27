@@ -4,7 +4,7 @@ This method is for creating course reports for a given user.
 
 # Method & URL
 
-`POST` `https://secure.coursepark.com/api/user/:userId/course/:courseId/report`
+`POST` `http://www.coursepark.com/api/user/:userId/course/:courseId/report`
 
 # Authentication
 
