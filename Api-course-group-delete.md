@@ -4,7 +4,7 @@ This method is for deleting a course (learning event) group.
 
 # Method & URL
 
-`DELETE` `http://www.coursepark.com/api/course/group/:groupId`
+`DELETE` `https://www.coursepark.com/api/course/group/:groupId`
 
 # Authentication
 
