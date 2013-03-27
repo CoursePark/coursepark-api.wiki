@@ -4,7 +4,7 @@ This method is used for un-enrolling a user from a given course (or learning eve
 
 # Method & URL
 
-`DELETE` `http://www.coursepark.com/api/user/:userId/learning-network/:learningNetworkId/course/:courseId`
+`DELETE` `https://www.coursepark.com/api/user/:userId/learning-network/:learningNetworkId/course/:courseId`
 
 # Authentication
 
@@ -33,7 +33,7 @@ No required or optional arguments.
 ```php
 <?php
 // provide userId, learningNetworkId and courseId in url
-$request = curl_init('http://www.coursepark.com/api/user/1234/learning-network/2345/course/3456');
+$request = curl_init('https://www.coursepark.com/api/user/1234/learning-network/2345/course/3456');
 
 $username = '7608bff3edfbdd4be1598e5221beb425'; // can be your App Key or user email address
 $password = '8d362cba7dc87dd2b576be5e28859dac'; // can by your App Secret or user password
