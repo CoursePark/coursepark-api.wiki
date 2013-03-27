@@ -4,11 +4,11 @@ This method is to retrieve user report records.
 
 # Method & URL
 
-`GET` `https://secure.coursepark.com/api/user/:userId/course/report`
+`GET` `http://www.coursepark.com/api/user/:userId/course/report`
 
-`GET` `https://secure.coursepark.com/api/user/:userId/course/:courseId`
+`GET` `http://www.coursepark.com/api/user/:userId/course/:courseId`
 
-`GET` `https://secure.coursepark.com/api/user/course/report/:reportId`
+`GET` `http://www.coursepark.com/api/user/course/report/:reportId`
 
 # Authentication
 
@@ -65,7 +65,7 @@ This method is to retrieve user report records.
 ```php
 <?php
 // provide userId and courseId in url
-$request = curl_init('https://secure.coursepark.com/api/user/1234/course/5678');
+$request = curl_init('http://www.coursepark.com/api/user/1234/course/5678');
 
 $username = 'myuser'; // must be user email address
 $password = 'mypassword'; // must be user password
