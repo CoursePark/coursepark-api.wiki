@@ -4,7 +4,7 @@ This method is for updating a course (Learning Event) group.
 
 # Method & URL
 
-`PUT` `https://secure.coursepark.com/api/course/group/:groupId`
+`PUT` `http://www.coursepark.com/api/course/group/:groupId`
 
 # Authentication
 
