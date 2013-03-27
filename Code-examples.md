@@ -5,7 +5,7 @@ We have provided some basic examples of calling the CoursePark API using `PHP` b
 ```php
 <?php
 $email = 'myuser@website.com';
-$request = curl_init('https://secure.coursepark.com/api/GET/user?email=' . $email);
+$request = curl_init('http://www.coursepark.com/api/GET/user?email=' . $email);
 
 $username = '7608bff3edfbdd4be1598e5221beb425'; // can be your App Key or user email address
 $password = '8d362cba7dc87dd2b576be5e28859dac'; // can by your App Secret or user password
@@ -24,7 +24,7 @@ curl_close($request);
 ### POST example - set a user's course status to Aborted
 ```php
 <?php
-$request = curl_init('https://secure.coursepark.com/api/user/1234/course/5678/report');
+$request = curl_init('http://www.coursepark.com/api/user/1234/course/5678/report');
 
 $username = '7608bff3edfbdd4be1598e5221beb425'; // can be your App Key or user email address
 $password = '8d362cba7dc87dd2b576be5e28859dac'; // can by your App Secret or user password
@@ -45,7 +45,7 @@ curl_close($request);
 ### PUT example - update the title and description of a course
 ```php
 <?php
-$request = curl_init('https://secure.coursepark.com/api/course/1234');
+$request = curl_init('http://www.coursepark.com/api/course/1234');
 
 $username = '7608bff3edfbdd4be1598e5221beb425'; // can be your App Key or user email address
 $password = '8d362cba7dc87dd2b576be5e28859dac'; // can by your App Secret or user password
@@ -66,7 +66,7 @@ curl_close($request);
 ### DELETE example - deleting a course
 ```php
 <?php
-$request = curl_init('https://secure.coursepark.com/api/course/1234');
+$request = curl_init('http://www.coursepark.com/api/course/1234');
 
 $username = '7608bff3edfbdd4be1598e5221beb425'; // can be your App Key or user email address
 $password = '8d362cba7dc87dd2b576be5e28859dac'; // can by your App Secret or user password
