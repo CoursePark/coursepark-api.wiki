@@ -4,7 +4,7 @@ This method is for updating a given learning network.
 
 # Method & URL
 
-`PUT` `http://www.coursepark.com/api/learning-network/:learningnetworkId`
+`PUT` `https://www.coursepark.com/api/learning-network/:learningnetworkId`
 
 # Authentication
 
