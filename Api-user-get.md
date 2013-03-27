@@ -4,9 +4,9 @@ This method is for accessing a single user given an id or email address. The inf
 
 # Method & URL
 
-`GET` `https://secure.coursepark.com/api/user/:userId`
+`GET` `http://www.coursepark.com/api/user/:userId`
 
-`GET` `https://secure.coursepark.com/api/user?email=user@example.com`
+`GET` `http://www.coursepark.com/api/user?email=user@example.com`
 
 # Authentication
 
