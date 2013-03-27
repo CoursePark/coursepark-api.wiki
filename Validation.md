@@ -4,7 +4,7 @@ In the event you provide invalid arguments to an API, we will return an error `4
 
 ## Example Call
 
-`POST http://www.coursepark.com/api/board-post`
+`POST https://www.coursepark.com/api/board-post`
 
 ```json
 {
