@@ -48,6 +48,9 @@ This method is for updating a single user given an id.
 **timezone** (_Optional_, `text`)
 > User's timezone id or name
 
+**publicProfile** (_Optional_, `boolean`)
+> Set user profile as public or private
+
 # Example Response
 
 If you **DO NOT** have permission to update the given user:
