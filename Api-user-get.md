@@ -34,6 +34,7 @@ If you **DO NOT** have permission to view additional details of the given user:
 			"email": "user@example.com",
 			"firstname": "Tim",
 			"lastname": "Cook",
+			"publicProfile": false,
 			"profilepic": {
 				"16": "https://secure.gravatar.com/avatar/2e0d5407ce8609047b8255c50405d7b1?s=16&d=https%3A%2F%2Fwww.coursepark.com%2Fimages%2Fstandards%2Fprofile%2F16.png&r=pg",
 				"32": "https://secure.gravatar.com/avatar/2e0d5407ce8609047b8255c50405d7b1?s=32&d=https%3A%2F%2Fwww.coursepark.com%2Fimages%2Fstandards%2Fprofile%2F32.png&r=pg",
@@ -65,6 +66,7 @@ If you **DO** have permission to view additional details of the given user:
 			"email": "user@example.com",
 			"firstname": "Tim",
 			"lastname": "Cook",
+			"publicProfile": true,
 			"profilepic": {
 				"16": "https://secure.gravatar.com/avatar/2e0d5407ce8609047b8255c50405d7b1?s=16&d=https%3A%2F%2Fwww.coursepark.com%2Fimages%2Fstandards%2Fprofile%2F16.png&r=pg",
 				"32": "https://secure.gravatar.com/avatar/2e0d5407ce8609047b8255c50405d7b1?s=32&d=https%3A%2F%2Fwww.coursepark.com%2Fimages%2Fstandards%2Fprofile%2F32.png&r=pg",
