@@ -24,7 +24,7 @@ This method is for joining a Learning Network and changing a user's role within 
 **watchingBoard** (_Optional_, `boolean`)
 > Set the user to watching or not watching the board within the Learning Network.
 
-**interopId** (_Optional_, text`)
+**interopId** (_Optional_, `text`)
 > The user's interop id in the Learning Network. Up to 50 characters.
 
 **welcomeNoShow** (_Optional_, `boolean`)
