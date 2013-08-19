@@ -19,7 +19,7 @@ This method is for joining a Learning Network and changing a user's role within 
 > The user Id.
 
 **role** (_Optional_, `text`)
-> The user's role in the Learning Network. Can be `member`, `admin` or `invitee`.
+> The user's role in the Learning Network. Can be `member`, `admin` or `invitee`. This is required if the user is currently has no role within the Learning Network.
 
 **watchingBoard** (_Optional_, `boolean`)
 > Set the user to watching or not watching the board within the Learning Network.
