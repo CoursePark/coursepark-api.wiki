@@ -16,6 +16,7 @@ This method is to update course completion status. Currently it is only availabl
 
 **status** (_Optional_, `text`)
 > Course completion status. Possible statuses are `Not Attempted`, `Completed`, `Started`, `Aborted`, and `Not Passed`.
+> Note: currently for the `new_courseBuilder` courses, the status is retrieved from TinCan.
 
 # Example Response
 
