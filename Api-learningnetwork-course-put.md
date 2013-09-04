@@ -37,7 +37,7 @@ This method is to update learning network course price. If you are an Admin of a
 		"learningNetworkId": 2,
 		"numSeats": 0,
 		"originLearningNetworkId": 80,
-		"learningNetworkCost": 19.99,
+		"price": 19.99,
 	}
 }
 ```
