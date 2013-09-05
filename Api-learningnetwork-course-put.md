@@ -18,7 +18,7 @@ This method is to update learning network course price. If you are an Admin of a
 > The learning network course Id. Note: you can directly pass in learningNetworkCourseId instead of indicating learningNetworkId and courseId in the URL.
 
 
-**learningNetworkCost** (_Optional_, `float`)
+**price** (_Optional_, `float`)
 > The price for the learning network course
 
 # Example Response
