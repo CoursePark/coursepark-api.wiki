@@ -30,8 +30,8 @@ This method is for creating a course (includes quizzes and learning events).
 **duration** (_Optional_, `text`)
 > The duration for the given course.
 
-**cost** (_Optional_, `decimal`)
-> The cost of the given course. If left `null`, the course is considered free.
+**price** (_Optional_, `decimal`)
+> The priceof the given course. If left `null`, the course is considered free.
 
 **language** (_Required_, default="en", `text`)
 > Available options are `en` and `fr`.
@@ -57,7 +57,7 @@ This method is for creating a course (includes quizzes and learning events).
 		"type": "online",
 		"synopsis": "Synopsis here",
 		"duration": 5,
-		"cost": 19.99,
+		"price": 19.99,
 		"language": {
 			"shortname": "fr",
 			"name": "French"
