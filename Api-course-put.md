@@ -27,8 +27,8 @@ This method is for updating a given course (includes quizzes and learning events
 **ceuTime** (_Optional_, `text`)
 > The CEU time for the course.
 
-**cost** (_Optional_, `decimal`)
-> The cost for the course. Set to 0 for a free course.
+**price** (_Optional_, `decimal`)
+> The price for the course. Set to 0 for a free course.
 
 **searchable** (_Optional_, `boolean`)
 > Set to `true` if you want the given course to appear in the CourseMarket and CoursePark search. `false` otherwise.
@@ -54,7 +54,7 @@ This method is for updating a given course (includes quizzes and learning events
 		"type": "online",
 		"synopsis": "Updated Synopsis",
 		"duration": "3",
-		"cost": 19.99,
+		"price": 19.99,
 		"language": {
 			"shortname": "en",
 			"name": "English"
