@@ -108,7 +108,7 @@ This method is for accessing a given user's list of enrolled/created/completed c
 			"thumbFullPath": "/images/standards/courses/32.png",
 			"learningNetworkCourseBundledOnly": 1,
 			"isExpired": 0,
-			"expiredDate": null
+			"expiredDate": "2911-01-14T06:00:00Z"
 		}
 	]
 }
