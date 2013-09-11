@@ -66,8 +66,10 @@ This method is for accessing a given user's list of enrolled/created/completed c
 			"role": "assignee",
 			"bundledOnly": 1,
 			"thumbFullPath": "/uploads/images/courses/32/thumb_31.jpg",
-			"learningNetworkCourseBundledOnly": 1
-		},
+			"learningNetworkCourseBundledOnly": 1,
+			"isExpired": 1,
+			"expiredDate": "2012-01-16T06:00:00Z"
+		}
 		{
 			"id": 3,
 			"title": "Test Course 003",
@@ -84,7 +86,9 @@ This method is for accessing a given user's list of enrolled/created/completed c
 			"role": "assignee",
 			"bundledOnly": null,
 			"thumbFullPath": "/uploads/images/courses/32/thumb_3.jpg",
-			"learningNetworkCourseBundledOnly": 1
+			"learningNetworkCourseBundledOnly": 1,
+			"isExpired": 0,
+			"expiredDate": null
 		},
 		{
 			"id": 4,
@@ -102,7 +106,9 @@ This method is for accessing a given user's list of enrolled/created/completed c
 			"role": "creator",
 			"bundledOnly": null, 
 			"thumbFullPath": "/images/standards/courses/32.png",
-			"learningNetworkCourseBundledOnly": 1
+			"learningNetworkCourseBundledOnly": 1,
+			"isExpired": 0,
+			"expiredDate": null
 		}
 	]
 }
