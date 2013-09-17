@@ -67,8 +67,8 @@ This method is for accessing a given user's list of enrolled/created/completed c
 			"bundledOnly": 1,
 			"thumbFullPath": "/uploads/images/courses/32/thumb_31.jpg",
 			"learningNetworkCourseBundledOnly": 1,
-			"isExpired": 1,
-			"expiredDate": "2012-01-16T06:00:00Z"
+			"expired": 1,
+			"expiryDate": "2012-01-16T06:00:00Z"
 		}
 		{
 			"id": 3,
@@ -87,8 +87,8 @@ This method is for accessing a given user's list of enrolled/created/completed c
 			"bundledOnly": null,
 			"thumbFullPath": "/uploads/images/courses/32/thumb_3.jpg",
 			"learningNetworkCourseBundledOnly": 1,
-			"isExpired": 0,
-			"expiredDate": null
+			"expired": 0,
+			"expiryDate": null
 		},
 		{
 			"id": 4,
@@ -107,8 +107,8 @@ This method is for accessing a given user's list of enrolled/created/completed c
 			"bundledOnly": null, 
 			"thumbFullPath": "/images/standards/courses/32.png",
 			"learningNetworkCourseBundledOnly": 1,
-			"isExpired": 0,
-			"expiredDate": "2911-01-14T06:00:00Z"
+			"expired": 0,
+			"expiryDate": "2911-01-14T06:00:00Z"
 		}
 	]
 }
