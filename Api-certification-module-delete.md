@@ -1,6 +1,6 @@
 # Description
 
-This method is for deleting a module with a certification.
+This method is for deleting a module within a certification.
 
 # Method & URL
 
