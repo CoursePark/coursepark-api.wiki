@@ -8,7 +8,7 @@ This method is for deleting a module within a certification.
 
 # Authentication
 
-**ACCESS_LOGIN_REQUIRED:** Method requires a logged in user.
+**ACCESS_USER_REQUIRED:** Method requires a logged in user.
 
 # Arguments
 
