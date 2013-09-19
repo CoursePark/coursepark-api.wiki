@@ -16,7 +16,7 @@ This method is for creating a module within a certification.
 > The name for the new moudle.
 
 **topics** (_Optional_, `array`)
-> The topics array i.e. $topics('name', 'seqNo', 'required', $courses) $courses('id', 'seqNo')
+> The topics array i.e. $topics('name', 'sequence', 'required', $courses) $courses('id', 'sequence')
 
 **description** (_Optional_, `text`)
 > The text description for the new moudle.
@@ -42,28 +42,28 @@ This method is for creating a module within a certification.
 	        {
 		    "id": 1,
 		    "name": "topic title 1",
-		    "seqNo" : 1,
+		    "sequence" : 1,
 		    "course" :
 	            {
 		        "id": 1,
 		        "title": "course title 1",
-		        "seqNo" : 1,
+		        "sequence" : 1,
 	            }
 	            {
 		        "id": 2,
 		        "title": "course title 2",
-		        "seqNo" : 2,
+		        "sequence" : 2,
 	            }
                 }
                 {
 		    "id": 2,
 		    "name": "topic title 2",
-		    "seqNo" : 2,
+		    "sequence" : 2,
 		    "course" :
 	            {
 		        "id": 3,
 		        "title": "course title 3",
-		        "seqNo" : 1,
+		        "sequence" : 1,
 	            }
                 }
 	}
