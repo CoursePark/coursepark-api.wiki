@@ -12,14 +12,11 @@ This method is for creating a module within a certification.
 
 # Arguments
 
-**learningNetworkId** (_Required_, `integer`)
-> The learningNetworkId for the certification.
-
 **name** (_Required_, `text`)
 > The name for the new moudle.
 
-**courses** (_Optional_, `array`)
-> The courses array for the module. i.e. courseId, courseName, seqNo, required
+**topics** (_Optional_, `array`)
+> The topics array i.e. $topics('name', 'seqNo', 'required', $courses) $courses('id', 'sequence')
 
 **description** (_Optional_, `text`)
 > The text description for the new moudle.
@@ -41,17 +38,34 @@ This method is for creating a module within a certification.
 		"description": "new module description",
 		"type": "completion",
 		"numTopicRequired": 5,
-		"courses" :  
+		"topic" :  
 	        {
-		    "courseId": 2,
-		    "courseName": "course 2 title",
-		    "seqNo" : 1
-	        }
-	        {
-		    "courseId": 3,
-		    "courseName": "course 3 title",
-		    "seqNo" : 2
-	        }
+		    "id": 1,
+		    "name": "topic title 1",
+		    "seqNo" : 1,
+		    "course" :
+	            {
+		        "id": 1,
+		        "title": "course title 1",
+		        "seqNo" : 1,
+	            }
+	            {
+		        "id": 2,
+		        "title": "course title 2",
+		        "seqNo" : 2,
+	            }
+                }
+                {
+		    "id": 2,
+		    "name": "topic title 2",
+		    "seqNo" : 2,
+		    "course" :
+	            {
+		        "id": 3,
+		        "title": "course title 3",
+		        "seqNo" : 1,
+	            }
+                }
 	}
 }
 ```
