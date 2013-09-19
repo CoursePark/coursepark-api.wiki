@@ -45,12 +45,12 @@ This method is for creating a module within a certification.
 	        {
 		    "courseId": 2,
 		    "courseName": "course 2 title",
-		    "seqNo" : 1,
+		    "seqNo" : 1
 	        }
 	        {
 		    "courseId": 3,
 		    "courseName": "course 3 title",
-		    "seqNo" : 2,
+		    "seqNo" : 2
 	        }
 	}
 }
