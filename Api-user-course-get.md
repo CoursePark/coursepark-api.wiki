@@ -56,8 +56,8 @@ This method is for accessing a given user's list of enrolled/created/completed c
 			"description": "Test Bundle Individual Course Description 031",
 			"type": "online",
 			"sourceLearningNetwork": {
-					"id": 1,
-					"title": "LN 001"
+				"id": 1,
+				"title": "LN 001"
 			},
 			"created": "2011-01-16T06:00:00Z",
 			"creationStatus": 1,
