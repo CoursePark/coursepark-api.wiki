@@ -37,7 +37,7 @@ This method is for creating a module within a certification.
 		"name": "new module name",
 		"description": "new module description",
 		"type": "completion",
-		"numTopicRequired": 5,
+		"numTopicRequired": 2,
 		"topic" :  
 	        {
 		    "id": 1,
