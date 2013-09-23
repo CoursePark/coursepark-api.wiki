@@ -12,7 +12,7 @@
         * Descendant
             * Course ([[POST|Api-learningnetwork-descendant-course-post]], [[DELETE|Api-learningnetwork-descendant-course-delete]])
         * User ([[PUT|Api-learningnetwork-user-put]])
-    * Certification([[PUT|Api-course-put]])
+    * Certification([[PUT|Api-certification-put]])
         * Module([[POST|Api-certification-module-post]], [[DELETE|Api-certification-module-delete]])
     * Skill
         * Course ([[GET|Api-skill-course-get]])
