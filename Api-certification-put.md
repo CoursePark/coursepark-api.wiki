@@ -16,7 +16,7 @@ This method is for updating a certification module orders or for enabling/disabl
 > The list of module IDs in order.
 
 **lockstep** (_Optional_, `boolean`)
-> True to enable and false to disable the lockstep function for the certification
+> `true` to enable and `false` to disable the lockstep function for the certification
 
 # Example Response
 
