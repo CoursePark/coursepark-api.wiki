@@ -56,11 +56,12 @@ This method is for creating a module within a certification.
                     {
 		        "id": 2,
 		        "name": "topic title 2",
-		        "course" :
-	                {
-		            "id": 3,
-		            "title": "course title 3",
-	                }
+		        "course" : [
+	                    {
+		                "id": 3,
+		                "title": "course title 3",
+	                    }
+	                ]
                     }
                ]
 	} 
