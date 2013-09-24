@@ -28,7 +28,6 @@ This method is for updating a certification module orders.
 	"data": {
 		"id": 1,
 		"name": "Certification Name",
-		"numModules": 2,
 		"modules": 
 		{
 			"id": 100,
