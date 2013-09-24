@@ -33,13 +33,11 @@ This method is for updating a certification module orders.
 			"id": 100,
 			"name": "First Module Name",
 			"description": "First Module Description",
-			"sequence": 1,
 		}
 		{
 			"id": 200,
 			"name": "Second Module Name",
 			"description": "Second Module Description",
-			"sequence": 2,
 		}
 	}
 }
