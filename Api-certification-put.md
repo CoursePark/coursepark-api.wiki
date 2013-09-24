@@ -12,8 +12,11 @@ This method is for updating a certification module orders.
 
 # Arguments
 
-**moduleOrder** (_Required_, `array`)
+**moduleOrder** (_Optional_, `array`)
 > The list of module IDs in order.
+
+**lockstep** (_Optional_, `boolean`)
+> To enable the lockstep function for the certification
 
 # Example Response
 
@@ -28,6 +31,7 @@ This method is for updating a certification module orders.
 	"data": {
 		"id": 1,
 		"name": "Certification Name",
+                "lockstep": 1,
 		"modules": [
 			{
 				"id": 100,
