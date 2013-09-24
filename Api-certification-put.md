@@ -1,6 +1,6 @@
 # Description
 
-This method is for updating a certification module orders.
+This method is for updating a certification module orders or for enabling/disabling the lockstep function.
 
 # Method & URL
 
@@ -16,7 +16,7 @@ This method is for updating a certification module orders.
 > The list of module IDs in order.
 
 **lockstep** (_Optional_, `boolean`)
-> To enable the lockstep function for the certification
+> True to enable and false to disable the lockstep function for the certification
 
 # Example Response
 
