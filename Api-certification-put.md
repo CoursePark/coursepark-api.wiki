@@ -12,7 +12,7 @@ This method is for updating a certification module orders.
 
 # Arguments
 
-**order** (_Required_, `array`)
+**moduleOrder** (_Required_, `array`)
 > The list of module IDs in order.
 
 # Example Response
