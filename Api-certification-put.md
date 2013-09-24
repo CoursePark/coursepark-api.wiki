@@ -28,17 +28,18 @@ This method is for updating a certification module orders.
 	"data": {
 		"id": 1,
 		"name": "Certification Name",
-		"modules": 
-		{
-			"id": 100,
-			"name": "First Module Name",
-			"description": "First Module Description"
-		},
-		{
-			"id": 200,
-			"name": "Second Module Name",
-			"description": "Second Module Description"
-		}
+		"modules": [
+			{
+				"id": 100,
+				"name": "First Module Name",
+				"description": "First Module Description"
+			},
+			{
+				"id": 200,
+				"name": "Second Module Name",
+				"description": "Second Module Description"
+			}
+		]
 	}
 }
 ```
