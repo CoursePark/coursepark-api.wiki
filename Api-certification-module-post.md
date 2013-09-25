@@ -38,28 +38,31 @@ This method is for creating a module within a certification.
 		"description": "new module description",
 		"type": "completion",
 		"numTopicRequired": 2,
-		"topic" : [ 
+		"topics" : [ 
 	            {
 		        "id": 1,
 		        "name": "topic title 1",
-		        "course" : [
+		        "courses" : [
 	                    {
 		                "id": 1,
-		                "title": "course title 1",
+		                "courseId": 111,
+		                "courseTitle": "course title 111",
 	                    }
 	                    {
 		                "id": 2,
-		                "title": "course title 2",
+		                "courseId": 222,
+		                "courseTitle": "course title 222",
 	                    }
                        ]
                     }
                     {
 		        "id": 2,
 		        "name": "topic title 2",
-		        "course" : [
+		        "courses" : [
 	                    {
 		                "id": 3,
-		                "title": "course title 3",
+		                "courseId": 333,
+		                "courseTitle": "course title 333",
 	                    }
 	                ]
                     }
