@@ -69,7 +69,7 @@ This method is for accessing a given user's list of enrolled/created/completed c
 			"learningNetworkCourseBundledOnly": 1,
 			"expired": 1,
 			"expiryDate": "2012-01-16T06:00:00Z"
-		}
+		},
 		{
 			"id": 3,
 			"title": "Test Course 003",
