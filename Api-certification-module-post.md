@@ -13,13 +13,13 @@ This method is for creating a module within a certification.
 # Arguments
 
 **name** (_Required_, `text`)
-> The name for the new moudle.
+> The name for the new module.
 
 **topics** (_Optional_, `array`)
 > The topics array. Provide items in the order you wish them to appear. i.e. $topics('name', 'required', $courses) $courses('id')
 
 **description** (_Optional_, `text`)
-> The text description for the new moudle.
+> The text description for the new module.
 
 # Example Response
 
