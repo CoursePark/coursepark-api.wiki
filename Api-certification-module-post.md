@@ -44,14 +44,12 @@ This method is for creating a module within a certification.
 		        "name": "topic title 1",
 		        "courses" : [
 	                    {
-		                "id": 1,
-		                "courseId": 111,
-		                "courseTitle": "course title 111",
+		                "id": 111,
+		                "title": "course title 111",
 	                    }
 	                    {
-		                "id": 2,
-		                "courseId": 222,
-		                "courseTitle": "course title 222",
+		                "id": 222,
+		                "title": "course title 222",
 	                    }
                        ]
                     }
@@ -60,9 +58,8 @@ This method is for creating a module within a certification.
 		        "name": "topic title 2",
 		        "courses" : [
 	                    {
-		                "id": 3,
-		                "courseId": 333,
-		                "courseTitle": "course title 333",
+		                "id": 333,
+		                "title": "course title 333",
 	                    }
 	                ]
                     }
