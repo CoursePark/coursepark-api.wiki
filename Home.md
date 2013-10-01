@@ -7,7 +7,7 @@
     * Course ([[GET|Api-course-get]], [[POST|Api-course-post]], [[PUT|Api-course-put]], [[DELETE|Api-course-delete]])
         * Group ([[POST|Api-course-group-post]], [[PUT|Api-course-group-put]], [[DELETE|Api-course-group-delete]])
             * Event ([[POST|Api-course-group-event-post]], [[PUT|Api-course-group-event-put]])
-     * Event
+    * Event
         * Location ([[GET|Api-event-location-get]], [[POST|Api-event-location-post]], [[PUT|Api-event-location-put]], [[DELETE|Api-event-location-delete]])
     * LearningNetwork ([[GET|Api-learningnetwork-get]], [[PUT|Api-learningnetwork-put]])
         * Course ([[GET|Api-learningnetwork-course-get]], [[POST|Api-learningnetwork-course-post]], [[DELETE|Api-learningnetwork-course-delete]], [[PUT|Api-learningnetwork-course-put]])
