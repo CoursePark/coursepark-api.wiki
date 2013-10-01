@@ -24,8 +24,8 @@ This method is for getting a list of users and their roles within the given Lear
 **resultsPerPage** (_Required_, default=10, max=100, `integer`)
 > The number of results per page.
 
-**sort** (_Required_, default=joined, `string`)
-> Sort the results by either `joined`, `role`, `firstname` or `lastname`.
+**sort** (_Required_, default=created, `string`)
+> Sort the results by either `created`, `role`, `firstname` or `lastname`.
 
 **order** (_Required_, default=desc, `string`)
 > Order the results in either `asc` or `desc` order.
