@@ -1,6 +1,6 @@
 # Description
 
-This method is for accessing course listings or an individual course. It is currently **under development** and is not available.
+This method is for accessing an event location or event location listings within a learning network.
 
 # Method & URL
 
@@ -14,7 +14,7 @@ This method is for accessing course listings or an individual course. It is curr
 
 # Arguments
 
-**id** (_Optional_, `integer`)
+**locationId** (_Optional_, `integer`)
 > An event location ID.
 
 **learningNetworkId** (_Optional_, `integer`)
