@@ -10,7 +10,7 @@ This method is for accessing an event location or event location listings within
 
 # Authentication
 
-**ACCESS_DENY:** Method requires a logged in user.
+**ACCESS_USER_REQUIRED:** Method requires a logged in user.
 
 # Arguments
 
