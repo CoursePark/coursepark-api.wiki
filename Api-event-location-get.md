@@ -46,7 +46,7 @@ This method is for accessing an event location or event location listings within
 	            {
 	                "id": 12,
 	                "firstname": "creator first name",
-	                "lastname": "creator lastname",
+	                "lastname": "creator last name",
 	            }
                 ]
 		"originLearningNetwork": [
