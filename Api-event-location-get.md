@@ -44,29 +44,29 @@ This method is for accessing an event location or event location listings within
 		"modified": "2012-12-26T16:11:45Z",
 		"creator": [
 	            {
-	               "id": 2,
-	               "firstname": "creator first name",
-	               "lastname": "creator lastname",
+	                "id": 12,
+	                "firstname": "creator first name",
+	                "lastname": "creator lastname",
 	            }
                 ]
 		"originLearningNetwork": [
 	            {
-	               "id": 2,
-	               "name": "Learning Network A",
+	                "id": 2,
+	                "name": "Learning Network A",
 	            }
                 ]
 		"country": [
 	            {
-	               "id": 39,
-	               "code": "CA",
-	               "name": "Canada",
+	                "id": 39,
+	                "code": "CA",
+	                "name": "Canada",
 	            }
                 ]
 		"stateProvince": [
 	            {
-	               "id": 5,
-	               "code": "NL",
-	               "name": "Newfoundland and Labrador",
+	                "id": 5,
+	                "code": "NL",
+	                "name": "Newfoundland and Labrador",
 	            }
                 ]
 	} 
