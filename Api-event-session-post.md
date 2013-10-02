@@ -22,7 +22,7 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 > The local timezone. For instance, 'America/St_Johns'.
 
 **classroom** (_Optional_, `text`)
-> The classroom number for the session.
+> The classroom for the session.
 
 # Example Response
 
