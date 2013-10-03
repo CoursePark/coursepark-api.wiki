@@ -12,6 +12,9 @@ This method is for getting a list of users and their roles within the given Lear
 
 # Arguments
 
+**query** (_Optional_, `text`)
+> Provide a search query that will be used to filter `firstname`, `lastname` and `email`.
+
 **role** (_Optional_, `text`)
 > The user's role in the Learning Network. Can be `member`, `admin` or `invitee`.
 
