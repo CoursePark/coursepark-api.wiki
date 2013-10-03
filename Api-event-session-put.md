@@ -36,7 +36,6 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 	},
 	"data": {
 		"id": 1,
-		"eventId": 1,
 		"startDate": "2012-12-12T08:45:00Z",
 		"endDate": "2012-12-12T09:45:00Z",
 		"timezone": "America/St_Johns",
