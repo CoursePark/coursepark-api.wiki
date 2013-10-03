@@ -24,6 +24,12 @@ This method is for updating a course (Learning Event) group.
 **numSeats** (_Optional_, `integer`)
 > The number of seats available.
 
+**instructorId** (_Optional_, `integer`)
+> The instructor id for the group.
+
+**locationId** (_Optional_, `integer`)
+> The location id for the group.
+
 # Example Response
 
 ```json
@@ -40,7 +46,9 @@ This method is for updating a course (Learning Event) group.
 		"name": "New updated name",
 		"description": "Updated group description",
 		"type": "webinars",
-		"numSeats": 5
+		"numSeats": 5,
+		"locationId": 1,
+		"instructorId": 1,
 	}
 }
 ```
