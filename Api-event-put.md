@@ -1,0 +1,51 @@
+# Description
+
+This method is for updating a Learning Event.
+
+# Method & URL
+
+`PUT` `https://www.coursepark.com/api/event/:eventId`
+
+# Authentication
+
+ACCESS_USER_REQUIRED: Method requires a logged in user.
+
+# Arguments
+
+**name** (_Optional_, `text`)
+> The name for the given group.
+
+**description** (_Optional_, `text`)
+> The description for the given group.
+
+**numSeats** (_Optional_, `integer`)
+> The number of seats available.
+
+**instructorId** (_Optional_, `integer`)
+> The instructor id for the group.
+
+**locationId** (_Optional_, `integer`)
+> The location id for the group.
+
+# Example Response
+
+```json
+{
+	"status": {
+		"code": 200,
+		"message": "Ok",
+		"type": "ok",
+		"details": null
+	},
+	"data": {
+		"id": 1,
+		"name": "New updated name",
+		"description": "Updated group description",
+		"numSeats": 5,
+		"locationId": 1,
+		"instructorId": 1,
+	}
+}
+```
+
+# Error Codes
