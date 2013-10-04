@@ -27,8 +27,8 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 **locationId** (_Optional_, `integer`)
 > The location id for the group.
 
-**contacts** (_Optional_, `array`)
-> A list of event admin user IDs.
+**contacts** (_Optional_, `text`)
+> A list of event admin user IDs in a comma-separated or array format.
 
 # Example Response
 
