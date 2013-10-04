@@ -27,6 +27,9 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 **locationId** (_Optional_, `integer`)
 > The location id for the group.
 
+**contacts** (_Optional_, `array`)
+> A list of event admin user IDs.
+
 # Example Response
 
 ```json
@@ -44,6 +47,18 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 		"numSeats": 5,
 		"locationId": 1,
 		"instructorId": 1,
+		"creator": [
+	            {
+	                "id": 1,
+	                "firstname": "event admin first name 2",
+	                "lastname": "event admin last name 1",
+	            }
+	            {
+	                "id": 2,
+	                "firstname": "event admin first name 2",
+	                "lastname": "event admin last name 2",
+	            }
+                ]
 	}
 }
 ```
