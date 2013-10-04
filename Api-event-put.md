@@ -50,7 +50,7 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 		"contacts": [
 	            {
 	                "id": 1,
-	                "firstname": "event admin first name 2",
+	                "firstname": "event admin first name 1",
 	                "lastname": "event admin last name 1",
 	            }
 	            {
