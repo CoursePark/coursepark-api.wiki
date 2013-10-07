@@ -16,7 +16,7 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 
 # Arguments
 
-**courseId** (required, `integer`)
+**courseId** (_Required_, `integer`)
 > The certification course id.
 
 **include** (_Optional_, default=null, `text`)
