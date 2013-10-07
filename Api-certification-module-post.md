@@ -4,7 +4,7 @@ This method is for creating a module within a certification.
 
 # Method & URL
 
-`POST` `https://www.coursepark.com/api/certification/:certificationId/module`
+`POST` `https://www.coursepark.com/api/certification/:certificationCourseId/module`
 
 # Authentication
 
