@@ -78,7 +78,7 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
                         }
                    ]
                 }
-
+        }
 }
 ```
 
