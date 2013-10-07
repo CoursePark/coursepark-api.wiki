@@ -33,9 +33,9 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 		"details": null
 	},
 	"data": {
-            "id": 1,
-            "title": "Course Title 1",
-            "description": "Course Description 1",
+            "id": 10001,
+            "title": "Certification Course Title 10001",
+            "description": "Certification Course Description 1",
             "published": true,
             "price": 9.99,
 	    "expiryEntrance": "2012-11-21T12:30:28Z",
