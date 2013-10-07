@@ -1,0 +1,85 @@
+# Description
+
+This method is to retrieve a certification.
+
+# Method & URL
+
+`GET` `https://www.coursepark.com/certification?courseId=10001`
+
+`GET` `https://www.coursepark.com/certification?courseId=10001&include=modules`
+
+`GET` https://www.coursepark.com/certification?courseId=10001&include[]=modules`
+
+# Authentication
+
+ACCESS_USER_REQUIRED: Method requires a logged in user.
+
+# Arguments
+
+**courseId** (required, `integer`)
+> The certification course id.
+
+**include** (_Optional_, default=null, `text`)
+> To include additional info in the return, in an array or comma-separated-string format. Currently, one option is `modules`.
+
+# Example Response
+
+```json
+{
+	"status": {
+		"code": 200,
+		"message": "Ok",
+		"type": "ok",
+		"details": null
+	},
+	"data": {
+            "id": 1,
+            "title": "Course Title 1",
+            "description": "Course Description 1",
+            "published": true,
+            "price": 9.99,
+	    "expiryEntrance": "2012-11-21T12:30:28Z",
+	    "expiryExit": "2013-11-21T12:30:28Z",
+	    "lockstep": true,
+            "modules": [
+                {
+                    "id": 30001,
+                    "name": "Certification Module A",
+                    "description": "Certification Module A Desc",
+                }
+                {
+                    "id": 30001,
+                    "name": "Certification Module A",
+                    "description": "Certification Module A Desc",
+                    "topics" : [ 
+                        {
+		            "id": 1,
+		            "name": "topic title 1",
+		            "courses" : [
+	                        {
+		                    "id": 111,
+		                    "title": "course title 111",
+	                        }
+	                        {
+		                    "id": 222,
+		                    "title": "course title 222",
+	                        }
+                           ]
+                        }
+                        {
+		            "id": 2,
+		            "name": "topic title 2",
+		            "courses" : [
+	                        {
+		                    "id": 333,
+		                    "title": "course title 333",
+	                        }
+	                    ]
+                        }
+                   ]
+                }
+
+}
+```
+
+# Error Codes
