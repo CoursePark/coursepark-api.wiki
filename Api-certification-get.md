@@ -48,9 +48,9 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
                     "description": "Certification Module A Desc",
                 }
                 {
-                    "id": 30001,
-                    "name": "Certification Module A",
-                    "description": "Certification Module A Desc",
+                    "id": 30002,
+                    "name": "Certification Module B",
+                    "description": "Certification Module B Desc",
                     "topics" : [ 
                         {
 		            "id": 1,
