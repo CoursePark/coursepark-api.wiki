@@ -4,7 +4,7 @@ This method is for updating a certification module orders or for enabling/disabl
 
 # Method & URL
 
-`PUT` `https://www.coursepark.com/api/certification/:certificationId`
+`PUT` `https://www.coursepark.com/api/certification/:certificationCourseId`
 
 # Authentication
 
@@ -30,7 +30,7 @@ This method is for updating a certification module orders or for enabling/disabl
 	},
 	"data": {
 		"id": 1,
-		"name": "Certification Name",
+		"name": "Certification Course Name",
                 "lockstep": 1,
 		"modules": [
 			{
