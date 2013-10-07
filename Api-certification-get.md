@@ -8,7 +8,7 @@ This method is to retrieve a certification.
 
 `GET` `https://www.coursepark.com/certification?courseId=10001&include=modules`
 
-`GET` https://www.coursepark.com/certification?courseId=10001&include[]=modules`
+`GET` `https://www.coursepark.com/certification?courseId=10001&include[]=modules`
 
 # Authentication
 
