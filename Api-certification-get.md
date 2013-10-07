@@ -4,11 +4,11 @@ This method is to retrieve a certification.
 
 # Method & URL
 
-`GET` `https://www.coursepark.com/certification?courseId=10001`
+`GET` `https://www.coursepark.com/certification/10001`
 
-`GET` `https://www.coursepark.com/certification?courseId=10001&include=modules`
+`GET` `https://www.coursepark.com/certification/10001?include=modules`
 
-`GET` `https://www.coursepark.com/certification?courseId=10001&include[]=modules`
+`GET` `https://www.coursepark.com/certification/10001?include[]=modules`
 
 # Authentication
 
