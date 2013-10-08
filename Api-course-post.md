@@ -66,7 +66,7 @@ This method is for creating a course (includes quizzes and learning events).
 			"name": "French"
 		},
 		"supportEmail": "me@example.com",
-		"creationStatus": 1,
+		"published": true,
 		"source": "campus"
 	}
 }
