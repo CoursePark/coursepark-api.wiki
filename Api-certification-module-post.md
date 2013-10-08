@@ -21,6 +21,12 @@ This method is for creating a module within a certification.
 **description** (_Optional_, `text`)
 > The text description for the new module.
 
+**lockstep** (_Optional_, `boolean`)
+> `true` to enable and `false` to disable the lockstep function for the certification set
+
+**numTopicsRequired ** (_Optional_, `integer`)
+> The number of topics required in this set.
+
 # Example Response
 
 ```json
