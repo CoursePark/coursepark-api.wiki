@@ -16,7 +16,7 @@ This method is for creating a module within a certification.
 > The name for the new module.
 
 **topics** (_Optional_, `array`)
-> The topics array. Provide items in the order you wish them to appear. i.e. $topics('name', 'required', $courses) $courses('id')
+> The topics array. Provide items in the order you wish them to appear. i.e. $topics('name', $courses) $courses('id')
 
 **description** (_Optional_, `text`)
 > The text description for the new module.
@@ -37,6 +37,7 @@ This method is for creating a module within a certification.
 		"name": "new module name",
 		"description": "new module description",
 		"type": "completion",
+                "lockstep": true,
 		"numTopicRequired": 2,
 		"topics" : [ 
 	            {
