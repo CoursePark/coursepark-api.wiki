@@ -24,7 +24,7 @@ This method is for creating a module within a certification.
 **lockstep** (_Optional_, `boolean`)
 > `true` to enable and `false` to disable the lockstep function for the certification set
 
-**numTopicsRequired ** (_Optional_, `integer`)
+**numTopicsRequired** (_Optional_, `integer`)
 > The number of topics required in this set.
 
 # Example Response
@@ -44,7 +44,7 @@ This method is for creating a module within a certification.
 		"description": "new module description",
 		"type": "completion",
                 "lockstep": true,
-		"numTopicRequired": 2,
+		"numTopicsRequired": 2,
 		"topics" : [ 
 	            {
 		        "id": 1,
