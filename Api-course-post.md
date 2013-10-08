@@ -39,6 +39,9 @@ This method is for creating a course (includes quizzes and learning events).
 **source** (_Required_, default="user_upload", `text`)
 > The source for where the course is coming from.
 
+**published** (_Required_, default=false, `boolean`)
+> If the course is published or not (`false` for draft mode, `true` for published).
+
 # Example Response
 
 ```json
