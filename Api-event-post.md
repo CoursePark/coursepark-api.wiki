@@ -45,9 +45,8 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 	},
 	"data": {
 		"id": 2,
-		"name": "new group name 2",
-		"description": "new group description 2",
-		"type": "webinars",
+		"name": "new event name 2",
+		"description": "new event description 2",
 		"numSeats": 5,
 		"locationId": 1,
 		"instructorId": 1,
