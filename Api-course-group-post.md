@@ -24,6 +24,12 @@ This method is for creating a group for learning events.
 **numSeats** (_Optional_, `integer`)
 > The number of seats initially available for the event.
 
+**instructorId** (_Optional_, `integer`)
+> The instructor id for the group.
+
+**locationId** (_Optional_, `integer`)
+> The location id for the group.
+
 # Example Response
 
 ```json
@@ -39,7 +45,9 @@ This method is for creating a group for learning events.
 		"name": "new group name 2",
 		"description": "new group description 2",
 		"type": "webinars",
-		"numSeats": 5
+		"numSeats": 5,
+		"locationId": 1,
+		"instructorId": 1,
 	}
 }
 ```
