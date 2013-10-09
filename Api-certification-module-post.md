@@ -15,17 +15,17 @@ This method is for creating a module within a certification.
 **name** (_Required_, `text`)
 > The name for the new module.
 
+**lockstep** (_Required_, default=false, `boolean`)
+> `true` to enable and `false` to disable the lockstep function for the certification set
+
+**numTopicsRequired** (_Required_, default=0, `integer`)
+> The number of topics required in this set.
+
 **topics** (_Optional_, `array`)
 > The topics array. Provide items in the order you wish them to appear. i.e. $topics('name', $courses) $courses('id')
 
 **description** (_Optional_, `text`)
 > The text description for the new module.
-
-**lockstep** (_Optional_, `boolean`)
-> `true` to enable and `false` to disable the lockstep function for the certification set
-
-**numTopicsRequired** (_Optional_, `integer`)
-> The number of topics required in this set.
 
 # Example Response
 
