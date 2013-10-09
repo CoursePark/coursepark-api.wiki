@@ -24,9 +24,6 @@ This method is for creating a module within a certification.
 **topics** (_Optional_, `array`)
 > The topics array. Provide items in the order you wish them to appear. i.e. $topics('name', $courses) $courses('id')
 
-**description** (_Optional_, `text`)
-> The text description for the new module.
-
 # Example Response
 
 ```json
