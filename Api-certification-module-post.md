@@ -38,7 +38,6 @@ This method is for creating a module within a certification.
 		"id": 2,
 		"certificationId": 11,
 		"name": "new module name",
-		"description": "new module description",
 		"type": "completion",
                 "lockstep": true,
 		"numTopicsRequired": 2,
