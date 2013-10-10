@@ -66,27 +66,27 @@ This method is for creating an event location for learning network.
 	            {
 	                "id": 12,
 	                "firstname": "creator first name",
-	                "lastname": "creator last name",
+	                "lastname": "creator last name"
 	            }
-                ]
+                ],
 		"learningNetwork": [
 	            {
 	                "id": 2,
-	                "name": "Learning Network A",
+	                "name": "Learning Network A"
 	            }
-                ]
+                ],
 		"country": [
 	            {
 	                "id": 39,
 	                "code": "CA",
-	                "name": "Canada",
+	                "name": "Canada"
 	            }
-                ]
+                ],
 		"stateProvince": [
 	            {
 	                "id": 5,
 	                "code": "NL",
-	                "name": "Newfoundland and Labrador",
+	                "name": "Newfoundland and Labrador"
 	            }
                 ]
 	} 
