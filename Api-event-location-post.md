@@ -69,7 +69,7 @@ This method is for creating an event location for learning network.
 	                "lastname": "creator last name",
 	            }
                 ]
-		"originLearningNetwork": [
+		"learningNetwork": [
 	            {
 	                "id": 2,
 	                "name": "Learning Network A",
