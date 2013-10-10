@@ -41,7 +41,7 @@ This method is for accessing an event location or event location listings within
 		"city": "New York",
 		"deleted": false,
 		"created": "2012-10-26T12:11:45Z",
-		"modified": "2012-12-26T16:11:45Z"
+		"modified": "2012-12-26T16:11:45Z",
 		"creator": [
 	            {
 	                "id": 12,
