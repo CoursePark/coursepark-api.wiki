@@ -41,32 +41,32 @@ This method is for accessing an event location or event location listings within
 		"city": "New York",
 		"deleted": false,
 		"created": "2012-10-26T12:11:45Z",
-		"modified": "2012-12-26T16:11:45Z",
+		"modified": "2012-12-26T16:11:45Z"
 		"creator": [
 	            {
 	                "id": 12,
 	                "firstname": "creator first name",
-	                "lastname": "creator last name",
+	                "lastname": "creator last name"
 	            }
-                ]
+                ],
 		"learningNetwork": [
 	            {
 	                "id": 2,
-	                "name": "Learning Network A",
+	                "name": "Learning Network A"
 	            }
-                ]
+                ],
 		"country": [
 	            {
 	                "id": 39,
 	                "code": "CA",
-	                "name": "Canada",
+	                "name": "Canada"
 	            }
-                ]
+                ],
 		"stateProvince": [
 	            {
 	                "id": 5,
 	                "code": "NL",
-	                "name": "Newfoundland and Labrador",
+	                "name": "Newfoundland and Labrador"
 	            }
                 ]
 	} 
