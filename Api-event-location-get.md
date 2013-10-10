@@ -49,7 +49,7 @@ This method is for accessing an event location or event location listings within
 	                "lastname": "creator last name",
 	            }
                 ]
-		"originLearningNetwork": [
+		"learningNetwork": [
 	            {
 	                "id": 2,
 	                "name": "Learning Network A",
