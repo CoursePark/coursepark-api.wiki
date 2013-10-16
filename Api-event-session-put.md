@@ -18,9 +18,6 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 **endDate** (_Required_, `datetime`)
 > The end date and time for the session in the following format: `ISO-8601`, `Unix Timestamp (seconds)` or `YYYY-MM-DD HH:MM:SS T`.
 
-**timezone** (_Optional_, `text`)
-> The local timezone. For instance, 'America/St_Johns'.
-
 **classroom** (_Optional_, `text`)
 > The classroom for the session.
 
@@ -38,7 +35,6 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 		"id": 1,
 		"startDate": "2012-12-12T08:45:00Z",
 		"endDate": "2012-12-12T09:45:00Z",
-		"timezone": "America/St_Johns",
 		"classroom": "new room",
 		"duration": 3600
 	}
