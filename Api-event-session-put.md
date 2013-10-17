@@ -13,10 +13,10 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 # Arguments
 
 **startDate** (_Required_, `datetime`, )
-> The starting date and time for the session in the following format: `ISO-8601`, `Unix Timestamp (seconds)` or `YYYY-MM-DD HH:MM:SS T`.
+> The starting date and time for the session in the following format: `ISO-8601`, `Unix Timestamp (seconds)`, `YYYY-MM-DD HH:MM:SS T` or `YYYY-MM-DDThh:mm:ssTZD`.
 
 **endDate** (_Required_, `datetime`)
-> The end date and time for the session in the following format: `ISO-8601`, `Unix Timestamp (seconds)` or `YYYY-MM-DD HH:MM:SS T`.
+> The end date and time for the session in the following format: `ISO-8601`, `Unix Timestamp (seconds)`,  `YYYY-MM-DD HH:MM:SS T` or`YYYY-MM-DDThh:mm:ssTZD`.
 
 **classroom** (_Optional_, `text`)
 > The classroom for the session.
