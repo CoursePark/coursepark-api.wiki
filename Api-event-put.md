@@ -13,19 +13,22 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 # Arguments
 
 **name** (_Optional_, `text`)
-> The name for the given group.
+> The name for the given event.
 
 **description** (_Optional_, `text`)
-> The description for the given group.
+> The description for the given event.
 
 **numSeats** (_Optional_, `integer`)
 > The number of seats available.
 
+**price** (_Optional_, `decimal`)
+> The price of the given event. If left `null`, the eventis considered free.
+
 **instructorId** (_Optional_, `integer`)
-> The instructor id for the group.
+> The instructor id for the event.
 
 **locationId** (_Optional_, `integer`)
-> The location id for the group.
+> The location id for the event.
 
 **contacts** (_Optional_, `text`)
 > A list of event admin user IDs in a comma-separated or array format.
@@ -45,6 +48,7 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 		"name": "New updated name",
 		"description": "Updated group description",
 		"numSeats": 5,
+                "price": 19.95,
 		"locationId": 1,
 		"instructorId": 1,
 		"contacts": [
