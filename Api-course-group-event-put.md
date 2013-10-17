@@ -39,6 +39,9 @@ This method is for updating a course (Learning Event) group event.
 **timezone** (_Optional_, `text`)
 > The local timezone. For instance, 'America/St_Johns'.
 
+**instructorId** (_Optional_, `integer`)
+> The instructor id for the event.
+
 # Example Response
 
 ```json
@@ -59,7 +62,8 @@ This method is for updating a course (Learning Event) group event.
 		"room": "updated room",
 		"url": "http://www.google.com/updated",
 		"notes": "updated notes",
-		"institute": "updated institute"
+		"institute": "updated institute",
+                "instructorId": 1
 	}
 }
 ```
