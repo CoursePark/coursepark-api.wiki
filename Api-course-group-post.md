@@ -19,10 +19,13 @@ This method is for creating a group for learning events.
 > The text description for the new group.
 
 **type** (_Required_, default="event",`text`)
-> The type of event this is. Available options are `event`, `classroom_courses`, `webinars`, `conferences` and `other_courses`.
+> The type of group this is. Available options are `event`, `classroom_courses`, `webinars`, `conferences` and `other_courses`.
 
 **numSeats** (_Optional_, `integer`)
-> The number of seats initially available for the event.
+> The number of seats initially available for the group.
+
+**price** (_Optional_, `decimal`)
+> The price of the given group. If left `null`, the group is considered free.
 
 **instructorId** (_Optional_, `integer`)
 > The instructor id for the group.
@@ -46,6 +49,7 @@ This method is for creating a group for learning events.
 		"description": "new group description 2",
 		"type": "webinars",
 		"numSeats": 5,
+                "price": 19.95,
 		"locationId": 1,
 		"instructorId": 1,
 	}
