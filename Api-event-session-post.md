@@ -19,7 +19,7 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 > The end date and time for the session in the following format: `ISO-8601`, `Unix Timestamp (seconds)`,  `YYYY-MM-DD HH:MM:SS T` or`YYYY-MM-DDThh:mm:ssTZD`.
 
 **instructorId** (_Optional_, `integer`)
-> The instructor id for the event.
+> The instructor id for the Seesion.
 
 **classroom** (_Optional_, `text`)
 > The classroom for the session.
