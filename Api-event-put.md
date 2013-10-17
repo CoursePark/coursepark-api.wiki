@@ -22,7 +22,7 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 > The number of seats available.
 
 **price** (_Optional_, `decimal`)
-> The price of the given event. If left `null`, the eventis considered free.
+> The price of the given event. If left `null`, the event is considered free.
 
 **instructorId** (_Optional_, `integer`)
 > The instructor id for the event.
