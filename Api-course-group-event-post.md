@@ -39,6 +39,9 @@ This method is for creating an event for learning events.
 **timezone** (_Optional_, `text`)
 > The local timezone. For instance, 'America/St_Johns'.
 
+**instructorId** (_Optional_, `integer`)
+> The instructor id for the event.
+
 # Example Response
 
 ```json
@@ -59,7 +62,8 @@ This method is for creating an event for learning events.
 		"room": "new room",
 		"url": "http://www.google.com",
 		"notes": "new notes",
-		"institute": "new institute"
+		"institute": "new institute",
+		"instructorId": 1
 	}
 }
 ```
