@@ -24,6 +24,9 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 **numSeats** (_Optional_, `integer`)
 > The number of seats initially available for the event.
 
+**price** (_Optional_, `decimal`)
+> The price of the given event. If left `null`, the event is considered free.
+
 **instructorId** (_Optional_, `integer`)
 > The instructor id for the event.
 
@@ -48,6 +51,7 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 		"name": "new event name 2",
 		"description": "new event description 2",
 		"numSeats": 5,
+                "price": 19.95,
 		"locationId": 1,
 		"instructorId": 1,
 		"contacts": [
