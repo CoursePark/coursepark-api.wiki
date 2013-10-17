@@ -25,7 +25,7 @@ This method is for updating a course (Learning Event) group.
 > The number of seats available.
 
 **price** (_Optional_, `decimal`)
-> The price of the given group. If left `null`, the event is considered free.
+> The price of the given group. If left `null`, the group is considered free.
 
 **instructorId** (_Optional_, `integer`)
 > The instructor id for the group.
