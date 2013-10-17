@@ -24,6 +24,9 @@ This method is for updating a course (Learning Event) group.
 **numSeats** (_Optional_, `integer`)
 > The number of seats available.
 
+**price** (_Optional_, `decimal`)
+> The price of the given group. If left `null`, the event is considered free.
+
 **instructorId** (_Optional_, `integer`)
 > The instructor id for the group.
 
@@ -47,6 +50,7 @@ This method is for updating a course (Learning Event) group.
 		"description": "Updated group description",
 		"type": "webinars",
 		"numSeats": 5,
+                "price": 19.95,
 		"locationId": 1,
 		"instructorId": 1,
 	}
