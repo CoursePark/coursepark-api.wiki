@@ -36,9 +36,9 @@ This method is for accessing an event.
 		    {
                         "id": 2,
 		        "title": "Whitter Hall",
-		        "published": true,
+		        "published": true
                     }
-                ]
+                ],
 		"location": [
 		    {
                         "id": 2,
@@ -64,7 +64,7 @@ This method is for accessing an event.
 	                    }
                         ]
                     }
-                ]
+                ],
                 "contacts": [
 	            {
 	                "id": 1,
