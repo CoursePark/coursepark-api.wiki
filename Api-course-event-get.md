@@ -32,11 +32,11 @@ This method is for accessing an event.
 		"numSeats": 5,
                 "price": 19.95,
 		"deleted": false,
-                "course" : [
+                "course": [
 		    {
                         "id": 2,
 		        "title": "Whitter Hall",
-		        "published": true
+		        "published": true,
                     }
                 ]
 		"location": [
