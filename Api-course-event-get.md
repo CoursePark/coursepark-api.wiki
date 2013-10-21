@@ -1,6 +1,6 @@
 # Description
 
-This method is for accessing an event or a list of events within a course..
+This method is for accessing an event or a list of events within a course.
 
 # Method & URL
 
