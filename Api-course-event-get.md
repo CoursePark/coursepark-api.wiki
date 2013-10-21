@@ -36,7 +36,8 @@ This method is for accessing an event.
 		    {
                         "id": 2,
 		        "title": "Whitter Hall",
-		        "published": true,
+		        "published": true
+                    }
 		"location" : [
 		    {
                         "id": 2,
@@ -51,7 +52,7 @@ This method is for accessing an event.
 	                    {
 	                        "id": 39,
 	                        "code": "CA",
-	                    "name": "Canada"
+	                        "name": "Canada"
 	                    }
                         ],
 		        "stateProvince": [
@@ -67,12 +68,12 @@ This method is for accessing an event.
 	            {
 	                "id": 1,
 	                "firstname": "event admin first name 1",
-	                "lastname": "event admin last name 1",
+	                "lastname": "event admin last name 1"
 	            }
 	            {
 	                "id": 2,
 	                "firstname": "event admin first name 2",
-	                "lastname": "event admin last name 2",
+	                "lastname": "event admin last name 2"
 	            }
                 ]
   	}
