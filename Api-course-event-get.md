@@ -6,13 +6,16 @@ This method is for accessing an event or a list of events within a course.
 
 `GET` `https://www.coursepark.com/api/course/event/:eventId`
 
-`GET` `https://www.coursepark.com/api/course/1/event`
+`GET` `https://www.coursepark.com/api/course/:courseId/event`
 
 # Authentication
 
 **ACCESS_USER_REQUIRED:** Method requires a logged in user.
 
 # Arguments
+
+**courseId** (_Optional_, `integer`)
+> A course ID.
 
 **eventId** (_Optional_, `integer`)
 > An event ID.
