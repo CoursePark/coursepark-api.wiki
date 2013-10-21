@@ -38,7 +38,8 @@ This method is for accessing an event.
 		        "title": "Whitter Hall",
 		        "published": true
                     }
-		"location" : [
+                ]
+		"location": [
 		    {
                         "id": 2,
 		        "name": "Whitter Hall",
