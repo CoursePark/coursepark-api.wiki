@@ -1,10 +1,11 @@
 # Description
 
-This method is for accessing an event.
+This method is for accessing an event or a list of events within a course..
 
 # Method & URL
 
 `GET` `https://www.coursepark.com/api/course/event/:eventId`
+`GET` `https://www.coursepark.com/api/course/1/event`
 
 # Authentication
 
