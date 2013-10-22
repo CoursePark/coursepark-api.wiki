@@ -20,6 +20,9 @@ This method is for accessing an event location or event location listings within
 **learningNetworkId** (_Optional_, `integer`)
 > A Learning Network ID.
 
+**query** (_Optional_, `text`)
+> Provide a search query that will be used to filter location `name`, `room`, `address`, `city`, `postal`, `province`, `country`, `creator`'s name, `learningNetwork`'s name.
+
 # Example Response
 
 ```json
