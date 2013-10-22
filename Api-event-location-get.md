@@ -6,7 +6,7 @@ This method is for accessing an event location or event location listings within
 
 `GET` `https://www.coursepark.com/api/event/location/:locationId`
 
-`GET` `https://www.coursepark.com/api/event/location/?learningNetworkId=1`
+`GET` `https://www.coursepark.com/api/event/location/?learningNetworkId=1&query=new york`
 
 # Authentication
 
