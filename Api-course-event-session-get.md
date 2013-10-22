@@ -18,7 +18,7 @@ This method is for accessing an event session or a list of sessions within an ev
 > An event ID.
 
 **sessionId** (_Optional_, `integer`)
-> A sessionID.
+> A session ID.
 
 # Example Response
 
