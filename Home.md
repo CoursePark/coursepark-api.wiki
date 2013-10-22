@@ -6,6 +6,7 @@
 * API Resources
     * Course ([[GET|Api-course-get]], [[POST|Api-course-post]], [[PUT|Api-course-put]], [[DELETE|Api-course-delete]])
         * Event([[GET|Api-course-event-get]])
+            * Session([[GET|Api-course-event-session-get]])
         * Group ([[POST|Api-course-group-post]], [[PUT|Api-course-group-put]], [[DELETE|Api-course-group-delete]])
             * Event ([[POST|Api-course-group-event-post]], [[PUT|Api-course-group-event-put]])
     * Event ([[POST|Api-event-post]], [[PUT|Api-event-put]], [[DELETE|Api-event-delete]])
