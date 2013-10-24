@@ -21,8 +21,8 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 **instructorId** (_Optional_, `integer`)
 > The instructor id for the Seesion.
 
-**classroom** (_Optional_, `text`)
-> The classroom for the session.
+**room** (_Optional_, `text`)
+> The room for the session.
 
 # Example Response
 
@@ -38,7 +38,7 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 		"id": 1,
 		"startDate": "2012-12-12T08:45:00Z",
 		"endDate": "2012-12-12T09:45:00Z",
-		"classroom": "new room",
+		"room": "new room",
 		"duration": 3600,
 		"instructorId": 1
 	}
