@@ -39,12 +39,6 @@ This method is for updating a course (Learning Event) group event.
 **timezone** (_Optional_, `text`)
 > The local timezone. For instance, 'America/St_Johns'.
 
-**title** (_Optional_, `text`)
-> The title for the event.
-
-**description** (_Optional_, `text`)
-> The description for the event.
-
 **instructorId** (_Optional_, `integer`)
 > The instructor id for the event.
 
@@ -60,8 +54,6 @@ This method is for updating a course (Learning Event) group event.
 	},
 	"data": {
 		"id": 1,
-                "title": "session title",
-		"description": "session description",
 		"groupId": 1,
 		"startDate": "2012-12-12T08:45:00Z",
 		"endDate": "2012-12-12T09:45:00Z",
