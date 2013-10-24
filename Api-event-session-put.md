@@ -12,10 +12,16 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 
 # Arguments
 
-**startDate** (_Required_, `datetime`, )
+**title** (_Optional_, `text`)
+> The title for the Seesion.
+
+**description** (_Optional_, `text`)
+> The description for the Seesion.
+
+**startDate** (_Optional_, `datetime`, )
 > The starting date and time for the session in the following format: `ISO-8601`, `Unix Timestamp (seconds)`, `YYYY-MM-DD HH:MM:SS T` or `YYYY-MM-DDThh:mm:ssTZD`.
 
-**endDate** (_Required_, `datetime`)
+**endDate** (_Optional_, `datetime`)
 > The end date and time for the session in the following format: `ISO-8601`, `Unix Timestamp (seconds)`,  `YYYY-MM-DD HH:MM:SS T` or`YYYY-MM-DDThh:mm:ssTZD`.
 
 **instructorId** (_Optional_, `integer`)
@@ -36,6 +42,8 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 	},
 	"data": {
 		"id": 1,
+		"title": "session title",
+		"description": "session description",
 		"startDate": "2012-12-12T08:45:00Z",
 		"endDate": "2012-12-12T09:45:00Z",
 		"room": "new room",
