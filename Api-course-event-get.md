@@ -8,6 +8,8 @@ This method is for accessing an event or a list of events within a course.
 
 `GET` `https://www.coursepark.com/api/course/:courseId/event`
 
+`GET` `https://www.coursepark.com/api/course/:courseId/event?include=contacts,location,sessions`
+
 # Authentication
 
 **ACCESS_USER_REQUIRED:** Method requires a logged in user.
@@ -19,6 +21,9 @@ This method is for accessing an event or a list of events within a course.
 
 **eventId** (_Optional_, `integer`)
 > An event ID.
+
+**include** (_Optional_, default=null, `text`)
+> To include additional info in the return, in an array or comma-separated-string format. Options are `contacts`, `location` and `sessions`.
 
 # Example Response
 
@@ -37,14 +42,20 @@ This method is for accessing an event or a list of events within a course.
 		"numSeats": 5,
                 "price": 19.95,
 		"deleted": false,
-                "course": [
-		    {
-                        "id": 2,
-		        "title": "Whitter Hall",
-		        "published": true
-                    }
+		"locationId": 2,
+		 "contacts": [
+	            {
+	                "id": 1,
+	                "firstname": "event admin first name 1",
+	                "lastname": "event admin last name 1"
+	            }
+	            {
+	                "id": 2,
+	                "firstname": "event admin first name 2",
+	                "lastname": "event admin last name 2"
+	            }
                 ],
-		"location": [
+                "location": [
 		    {
                         "id": 2,
 		        "name": "Whitter Hall",
@@ -70,18 +81,22 @@ This method is for accessing an event or a list of events within a course.
                         ]
                     }
                 ],
-                "contacts": [
-	            {
-	                "id": 1,
-	                "firstname": "event admin first name 1",
-	                "lastname": "event admin last name 1"
-	            }
-	            {
-	                "id": 2,
-	                "firstname": "event admin first name 2",
-	                "lastname": "event admin last name 2"
-	            }
-                ]
+                "sessions": [
+		    {
+                        "id": 1,
+		        "startDate": "2012-05-08T08:45:00Z",
+		        "endDate": "2012-05-08T09:30:00Z",
+		        "room": "room 1",
+		        "deleted": false,
+                        "instructor": [
+	                    {
+	                        "id": 1,
+	                        "firstname": "event admin first name 1",
+	                        "lastname": "event admin last name 1"
+	                    }
+                        ],
+                    }
+              ]
   	}
 }
 ```
