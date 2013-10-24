@@ -30,6 +30,9 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 **room** (_Optional_, `text`)
 > The room for the session.
 
+**notes** (_Optional_, `text`)
+> Some additional notes for the session.
+
 # Example Response
 
 ```json
@@ -47,6 +50,7 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 		"startDate": "2012-12-12T08:45:00Z",
 		"endDate": "2012-12-12T09:45:00Z",
 		"room": "new room",
+                "notes": "notes 1",
 		"duration": 3600,
 		"instructorId": 1
 	}
