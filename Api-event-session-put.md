@@ -13,10 +13,10 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 # Arguments
 
 **title** (_Optional_, `text`)
-> The title for the Seesion.
+> The title for the Session.
 
 **description** (_Optional_, `text`)
-> The description for the Seesion.
+> The description for the Session.
 
 **startDate** (_Optional_, `datetime`, )
 > The starting date and time for the session in the following format: `ISO-8601`, `Unix Timestamp (seconds)`, `YYYY-MM-DD HH:MM:SS T` or `YYYY-MM-DDThh:mm:ssTZD`.
@@ -25,7 +25,7 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 > The end date and time for the session in the following format: `ISO-8601`, `Unix Timestamp (seconds)`,  `YYYY-MM-DD HH:MM:SS T` or`YYYY-MM-DDThh:mm:ssTZD`.
 
 **instructorId** (_Optional_, `integer`)
-> The instructor id for the Seesion.
+> The instructor id for the Session.
 
 **room** (_Optional_, `text`)
 > The room for the session.
