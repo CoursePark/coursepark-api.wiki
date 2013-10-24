@@ -32,10 +32,11 @@ This method is for accessing an event session or a list of sessions within an ev
 	},
 	"data": {
 		"id": 1,
+		"title": "session title",
+		"description": "session description",
 		"startDate": "2012-05-08T08:45:00Z",
 		"endDate": "2012-05-08T09:30:00Z",
 		"room": "room 1",
-		"deleted": false,
                 "instructor": [
 	            {
 	                "id": 1,
