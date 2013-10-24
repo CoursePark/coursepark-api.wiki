@@ -41,7 +41,6 @@ This method is for accessing an event or a list of events within a course.
 		"description": "event description",
 		"numSeats": 5,
                 "price": 19.95,
-		"deleted": false,
 		"locationId": 2,
 		"contacts": [
 	            {
@@ -64,7 +63,7 @@ This method is for accessing an event or a list of events within a course.
 		        "address2": null,
 		        "postal": "10027",
 		        "city": "New York",
-		        "deleted": false,
+                        "deleted": false,
 		        "country": [
 	                    {
 	                        "id": 39,
