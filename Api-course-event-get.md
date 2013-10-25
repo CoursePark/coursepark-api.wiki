@@ -86,7 +86,7 @@ This method is for accessing an event or a list of events within a course.
 		        "startDate": "2012-05-08T08:45:00Z",
 		        "endDate": "2012-05-08T09:30:00Z",
 		        "room": "room 1",
-		        "deleted": false,
+		        "notes": "notes 1",
                         "instructor": [
 	                    {
 	                        "id": 1,
@@ -99,8 +99,8 @@ This method is for accessing an event or a list of events within a course.
                         "id": 2,
 		        "startDate": "2012-15-08T08:45:00Z",
 		        "endDate": "2012-15-08T09:30:00Z",
-		        "room": "room 1",
-		        "deleted": false,
+		        "room": "room 2",
+		        "notes": "notes 2",
                         "instructor": null,
                     }
               ]
