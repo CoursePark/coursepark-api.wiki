@@ -5,8 +5,8 @@
 * [[Validation]]
 * API Resources
     * Course ([[GET|Api-course-get]], [[POST|Api-course-post]], [[PUT|Api-course-put]], [[DELETE|Api-course-delete]])
-        * Event([[GET|Api-course-event-get]], [[POST|Api-course-event-post]], [[PUT|Api-course-event-put]], [[DELETE|Api-course-event-delete]])
-            * Session([[GET|Api-course-event-session-get]], [[POST|Api-course-event-session-post]], [[PUT|Api-course-event-session-put]], [[DELETE|Api-course-event-session-delete]])
+        * Event ([[GET|Api-course-event-get]], [[POST|Api-course-event-post]], [[PUT|Api-course-event-put]], [[DELETE|Api-course-event-delete]])
+            * Session ([[GET|Api-course-event-session-get]], [[POST|Api-course-event-session-post]], [[PUT|Api-course-event-session-put]], [[DELETE|Api-course-event-session-delete]])
             * Location ([[GET|Api-course-event-location-get]], [[POST|Api-course-event-location-post]], [[DELETE|Api-course-event-location-delete]])
         * Group ([[POST|Api-course-group-post]], [[PUT|Api-course-group-put]], [[DELETE|Api-course-group-delete]])
             * Event ([[POST|Api-course-group-event-post]], [[PUT|Api-course-group-event-put]])
@@ -15,8 +15,8 @@
         * Descendant
             * Course ([[POST|Api-learningnetwork-descendant-course-post]], [[DELETE|Api-learningnetwork-descendant-course-delete]])
         * User ([[GET|Api-learningnetwork-user-get]], [[PUT|Api-learningnetwork-user-put]])
-    * Certification([[GET|Api-certification-get]], [[PUT|Api-certification-put]])
-        * Module([[POST|Api-certification-module-post]], [[DELETE|Api-certification-module-delete]])
+    * Certification ([[GET|Api-certification-get]], [[PUT|Api-certification-put]])
+        * Module ([[POST|Api-certification-module-post]], [[DELETE|Api-certification-module-delete]])
     * Skill
         * Course ([[GET|Api-skill-course-get]])
     * User ([[GET|Api-user-get]], [[PUT|Api-user-put]])
