@@ -5,13 +5,11 @@
 * [[Validation]]
 * API Resources
     * Course ([[GET|Api-course-get]], [[POST|Api-course-post]], [[PUT|Api-course-put]], [[DELETE|Api-course-delete]])
-        * Event([[GET|Api-course-event-get]])
-            * Session([[GET|Api-course-event-session-get]])
+        * Event([[GET|Api-course-event-get]], [[POST|Api-course-event-post]], [[PUT|Api-course-event-put]], [[DELETE|Api-course-event-delete]])
+            * Session([[GET|Api-course-event-session-get]], [[POST|Api-course-event-session-post]], [[PUT|Api-course-event-session-put]], [[DELETE|Api-course-event-session-delete]])
+            * Location ([[GET|Api-course-event-location-get]], [[POST|Api-course-event-location-post]], [[PUT|Api-course-event-location-put]], [[DELETE|Api-course-event-location-delete]])
         * Group ([[POST|Api-course-group-post]], [[PUT|Api-course-group-put]], [[DELETE|Api-course-group-delete]])
             * Event ([[POST|Api-course-group-event-post]], [[PUT|Api-course-group-event-put]])
-    * Event ([[POST|Api-event-post]], [[PUT|Api-event-put]], [[DELETE|Api-event-delete]])
-        * Location ([[GET|Api-event-location-get]], [[POST|Api-event-location-post]], [[PUT|Api-event-location-put]], [[DELETE|Api-event-location-delete]])
-        * Session([[POST|Api-event-session-post]], [[PUT|Api-event-session-put]], [[DELETE|Api-event-session-delete]])
     * LearningNetwork ([[GET|Api-learningnetwork-get]], [[PUT|Api-learningnetwork-put]])
         * Course ([[GET|Api-learningnetwork-course-get]], [[POST|Api-learningnetwork-course-post]], [[DELETE|Api-learningnetwork-course-delete]], [[PUT|Api-learningnetwork-course-put]])
         * Descendant
