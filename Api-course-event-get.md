@@ -47,7 +47,7 @@ This method is for accessing an event or a list of events within a course.
 	                "id": 1,
 	                "firstname": "event admin first name 1",
 	                "lastname": "event admin last name 1"
-	            }
+	            },
 	            {
 	                "id": 2,
 	                "firstname": "event admin first name 2",
@@ -94,7 +94,7 @@ This method is for accessing an event or a list of events within a course.
 	                        "lastname": "event admin last name 1"
 	                    }
                         ],
-                    }
+                    },
                     {
                         "id": 2,
 		        "startDate": "2012-15-08T08:45:00Z",
