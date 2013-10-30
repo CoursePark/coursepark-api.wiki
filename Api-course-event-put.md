@@ -55,12 +55,12 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 	            {
 	                "id": 1,
 	                "firstname": "event admin first name 1",
-	                "lastname": "event admin last name 1",
-	            }
+	                "lastname": "event admin last name 1"
+	            },
 	            {
 	                "id": 2,
 	                "firstname": "event admin first name 2",
-	                "lastname": "event admin last name 2",
+	                "lastname": "event admin last name 2"
 	            }
                 ]
 	}
