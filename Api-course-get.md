@@ -1,6 +1,6 @@
 # Description
 
-This method is for accessing course listings or an individual course. It is currently **under development** and is not available.
+This method is for accessing public course listings or an individual course.
 
 # Method & URL
 
@@ -10,20 +10,79 @@ This method is for accessing course listings or an individual course. It is curr
 
 # Authentication
 
-**ACCESS_DENY:** Method is not available.
+ACCESS_PUBLIC: a public method.
 
 # Arguments
 
-**learningNetwork** (_Optional_, `integer`)
-> A Learning Network ID.
+**id** (_Optional_, `id`)
+> A Course ID.
 
 **source** (_Optional_, `text`)
-> A source to filter by.
+> A course source to filter by.
+
+**type** (_Optional_, default = array('online', 'bundle'), `text`)
+> The type of course to be retrieved in a comma-separated or array format.  Options are `online`, `external`, `quiz`, `subscription` and `bundle`.
+
+**published** (_Optional_, `boolean`)
+> If `true` will only include published courses. `false` will only include courses that are not published. Leave out if you do not want to filter by this.
+
+**thumbSize** (_Optional_, default=null, `integer`)
+> If you want the thumbnail paths returned, you will have to specify the desired size. Accepted sizes are `16`, `32`, `64`, `96`, `100`, `128`, `180`, `200` and `256`.
+
+**page** (_Optional_, default=1, `integer`)
+> The requested page number.
+
+**resultsPerPage** (_Optional_, default=10, max=100, `integer`)
+> The number of results per page.
+
+**sort** (_Optional_, default=created, `string`)
+> Sort the results by either `created`, `modified`, `title` or `type`.
+
+**order** (_Optional_, default=desc, `string`)
+> Order the results in either `asc` or `desc` order.
 
 # Example Response
 
+```json
+{
+	"status": {
+		"code": 200,
+		"message": "Ok",
+		"type": "ok",
+		"details": null
+	},
+	"data": [
+		{
+			"id": 1,
+			"title": "Course Title 1",
+			"description": "Course Description 1",
+			"type": "online",
+			"sourceLearningNetwork": {
+				"id": 1,
+				"title": "LN 001"
+			},
+			"rating": 8,
+			"numRatings": 25,
+			"price": 9.99,
+			"published": false,
+			"thumbFullPath": "http://www.coursepark.com/uploads/images/courses/32/courseImage.jpg"
+		},
+		{
+			"id": 6,
+			"title": "Course Title 6",
+			"description": "Course Description 6",
+			"type": "certification",
+			"sourceLearningNetwork": {
+				"id": 1,
+				"title": "LN 001"
+			},
+			"rating": 10,
+			"numRatings": 125,
+			"price": 0,
+			"published": true,
+			"thumbFullPath": "http://www.coursepark.com/images/standards/courses/32.png"
+		}
+	]
+}
 ```
-To be provided.
-```
-
 # Error Codes
