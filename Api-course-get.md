@@ -8,7 +8,7 @@ This method is for accessing public course listings or an individual course.
 
 `GET` `https://www.coursepark.com/api/course/:courseId`
 
-`GET` `https://www.coursepark.com/api/course?type[]=online&type[]=certification&thumbSize=32&page=2&resultsPerPage=10&sort=title&order=desc`
+`GET` `https://www.coursepark.com/api/course?type[]=online&type[]=certification&thumbSize=32&page=2&resultsPerPage=10&sort=title&order=asc`
 
 # Authentication
 
@@ -22,13 +22,13 @@ ACCESS_PUBLIC: a public method.
 **source** (_Optional_, `text`)
 > A course source to filter by.
 
-**type** (_Optional_, default = array('online', 'bundle'), `text`)
+**type** (_Optional_, `text`)
 > The type of course to be retrieved in a comma-separated or array format.  Options are `online`, `external`, `quiz`, `subscription` and `bundle`.
 
 **published** (_Optional_, `boolean`)
 > If `true` will only include published courses. `false` will only include courses that are not published. Leave out if you do not want to filter by this.
 
-**thumbSize** (_Optional_, default=null, `integer`)
+**thumbSize** (_Optional_,`integer`)
 > If you want the thumbnail paths returned, you will have to specify the desired size. Accepted sizes are `16`, `32`, `64`, `96`, `100`, `128`, `180`, `200` and `256`.
 
 **page** (_Optional_, default=1, `integer`)
