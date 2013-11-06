@@ -8,7 +8,7 @@ This method is for accessing public course listings or an individual course.
 
 `GET` `https://www.coursepark.com/api/course/:courseId`
 
-`GET` `https://www.coursepark.com/api/course?type[]=online&type[]=certification&thumbSize=32&page=2&resultsPerPage=2&sort=title&order=desc`
+`GET` `https://www.coursepark.com/api/course?type[]=online&type[]=certification&thumbSize=32&page=2&resultsPerPage=10&sort=title&order=desc`
 
 # Authentication
 
