@@ -12,8 +12,11 @@ This method is for updating a single user given an id.
 
 # Arguments
 
-**profession** (_Optional_, `text`)
-> User's profession
+**firstname** (_Optional_, `text`)
+> User's first name
+
+**lastname** (_Optional_, `text`)
+> User's last name
 
 **profInterest** (_Optional_, `text`)
 > User's professional interests
@@ -50,6 +53,9 @@ This method is for updating a single user given an id.
 
 **publicProfile** (_Optional_, `boolean`)
 > Set user profile as public or private
+
+**language** (_Optional_, `text`)
+> Accept language id or language shortname
 
 # Example Response
 
