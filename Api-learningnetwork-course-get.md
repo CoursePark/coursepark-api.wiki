@@ -12,7 +12,7 @@ This method is to retrieve a list of courses in a learning network.
 
 `GET` `https://www.coursepark.com/learning-network/:learningnetworkId/course?type=online,quiz,external,subscription&published=1`
 
-`GET` `https://www.coursepark.com/learning-network/:learningnetworkId/course?type=online,quiz,external,subscription&published=1&query=title&page=2&resultsPerPage=10&sort=rating&order=asc`
+`GET` `https://www.coursepark.com/learning-network/:learningnetworkId/course?type=online&query=title&page=2&resultsPerPage=10&sort=rating&order=asc`
 
 # Authentication
 
