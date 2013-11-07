@@ -39,6 +39,21 @@ This method is for accessing a given user's list of enrolled/created/completed c
 **include** (_Optional_, `text`)
 > If you require additional information about each course returned you can request to include `learningNetwork`, `bundledCourses`, `completionDueDate` and `reportRecords`. This can be provided as an array or a simple comma-separated string. Only include this information if it's required as it can considerably slow down the call.
 
+**query** (_Optional_, `text`)
+> Provide a search query that will be used to filter `title`, `publisher`, `sourceLearningNetworkName`.
+
+**page** (_Optional_, default=1, `integer`)
+> The requested page number.
+
+**resultsPerPage** (_Optional_, default=null, max=100, `integer`)
+> The number of results per page.
+
+**sort** (_Optional_, default=created, `string`)
+> Sort the results by either `created`, `modified`, `title`, `type`, `expiryDate`,.
+
+**order** (_Optional_, default=desc, `string`)
+> Order the results in either `asc` or `desc` order.
+
 # Example Response
 
 ```json
