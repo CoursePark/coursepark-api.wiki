@@ -51,7 +51,7 @@ This method is for accessing a given user's list of enrolled/created/completed c
 > The number of results per page.
 
 **sort** (_Optional_, default=created, `string`)
-> Sort the results by either `created`, `modified`, `title`, `type`, `expiryDate`,.
+> Sort the results by either `created`, `modified`, `title`, `type`, `expiryDate`.
 
 **order** (_Optional_, default=desc, `string`)
 > Order the results in either `asc` or `desc` order.
