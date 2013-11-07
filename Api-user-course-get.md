@@ -6,6 +6,8 @@ This method is for accessing a given user's list of enrolled/created/completed c
 
 `GET` `https://www.coursepark.com/api/user/:userId/course`
 
+`GET` `https://www.coursepark.com/api/user/:userId/course?query=title&page=2&resultsPerPage=10&sort=title&order=asc`
+
 # Authentication
 
 **ACCESS_LOGIN_REQUIRED:** Method requires a logged in user.
