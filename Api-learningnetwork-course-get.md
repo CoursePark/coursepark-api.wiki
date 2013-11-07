@@ -12,6 +12,8 @@ This method is to retrieve a list of courses in a learning network.
 
 `GET` `https://www.coursepark.com/learning-network/:learningnetworkId/course?type=online,quiz,external,subscription&published=1`
 
+`GET` `https://www.coursepark.com/learning-network/:learningnetworkId/course?type=online,quiz,external,subscription&published=1&query=title&page=2&resultsPerPage=10&sort=rating&order=asc`
+
 # Authentication
 
 **ACCESS_PUBLIC:** a public method.
@@ -27,6 +29,21 @@ This method is to retrieve a list of courses in a learning network.
 
 **thumbSize** (_Optional_, default=null, `integer`)
 > If you want the thumbnail paths returned, you will have to specify the desired size. Accepted sizes are `16`, `32`, `64`, `96`, `100`, `128`, `180`, `200` and `256`.
+
+**query** (_Optional_, `text`)
+> Provide a search query that will be used to filter `title`, `publisher`, `sourceLearningNetworkName`.
+
+**page** (_Optional_, default=1, `integer`)
+> The requested page number.
+
+**resultsPerPage** (_Optional_, default=null, max=100, `integer`)
+> The number of results per page.
+
+**sort** (_Optional_, default=created, `string`)
+> Sort the results by either `created`, `title`, `rating`, `numRatings`, `published`.
+
+**order** (_Optional_, default=desc, `string`)
+> Order the results in either `asc` or `desc` order.
 
 # Example Response
 
