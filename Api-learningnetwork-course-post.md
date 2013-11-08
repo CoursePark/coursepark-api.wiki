@@ -15,6 +15,9 @@ This method can be used for adding a course to a given Learning Network. If you 
 **originLearningNetwork** (_Optional_, `integer`)
 > The parent Learning Network Id that added the course to the given Learning Network.
 
+**courseOnlyAvailWithinCert ** (_Optional_, `boolean`)
+>  A flag for certifications. If it's set to true, the courses within the certification will not appear on the Learning Network
+
 # Example Response
 
 ```json
