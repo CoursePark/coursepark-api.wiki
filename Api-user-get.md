@@ -17,6 +17,12 @@ This method is for accessing a single user given an id or email address. The inf
 **email** (_Optional_, `text`)
 > Get a user by their email address.
 
+**singleResult ** (_Optional_,  default=true, `boolean`)
+> To return the first matched email result, instead of a set.
+
+**include** (_Optional_, default=null, `text`)
+> To include additional info in the return, in an array or comma-separated-string format. Currently options are `modules`.
+
 # Example Response
 
 If you **DO NOT** have permission to view additional details of the given user:
