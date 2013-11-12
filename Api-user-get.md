@@ -6,7 +6,7 @@ This method is for accessing a single user given an id or email address. The inf
 
 `GET` `https://www.coursepark.com/api/user/:userId`
 
-`GET` `https://www.coursepark.com/api/user?email=user@example.com`
+`GET` `https://www.coursepark.com/api/user?email=user@example.com&include[]=otherLearning`
 
 # Authentication
 
@@ -21,7 +21,7 @@ This method is for accessing a single user given an id or email address. The inf
 > To return the first matched email result, instead of a set.
 
 **include** (_Optional_, default=null, `text`)
-> To include additional info in the return, in an array or comma-separated-string format. Currently options are `modules`.
+> To include additional info in the return, in an array or comma-separated-string format. Currently options are `education` and `otherLearning`.
 
 # Example Response
 
@@ -109,6 +109,36 @@ If you **DO** have permission to view additional details of the given user:
 				"id": 1,
 				"name": "America/St_Johns"
 			}
+			"education": [
+                            {
+				"id": 1,
+				"institution": "Stella Maris Academy",
+				"program": "B.Sc. Computer Science",
+				"major": "CS",
+				"minor": "Math",
+				"year": 2001,
+			    }
+                            {
+				"id": 1,
+				"institution": "Bishop White",
+				"program": "Graphic Printing Technology",
+				"major": "Finance, Sociology",
+				"minor": "Business",
+				"year": 2002,
+			    }
+                        ]
+			"otherLearning": [
+                            {
+				"id": 1,
+				"title": "Edmodocon12",
+				"type": "E-Learning",
+				"completed": "2012-06-01T00:00:00Z",
+				"hours": 36.00,
+				"organization": "P.I.E.C.E.S. Canada",
+				"grade": "Pass",
+				"notes": "Attended Ceric workshop ",
+			    }
+                        ]
 		}
 	]
 }
