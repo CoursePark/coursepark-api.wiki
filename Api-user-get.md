@@ -107,9 +107,9 @@ If you **DO** have permission to view additional details of the given user:
 			},
 			"timezone": {
 				"id": 1,
-				"name": "America/St_Johns"
+				"name": "America/St_Johns",
 			}
-			"education": [
+			"education" : [
                             {
 				"id": 1,
 				"institution": "Stella Maris Academy",
@@ -127,7 +127,7 @@ If you **DO** have permission to view additional details of the given user:
 				"year": 2002,
 			    }
                         ]
-			"otherLearning": [
+			"otherLearning" : [
                             {
 				"id": 1,
 				"title": "Edmodocon12",
