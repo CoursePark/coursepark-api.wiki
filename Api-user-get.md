@@ -108,7 +108,7 @@ If you **DO** have permission to view additional details of the given user:
 			"timezone": {
 				"id": 1,
 				"name": "America/St_Johns",
-			}
+			},
 			"education" : [
                             {
 				"id": 1,
@@ -126,7 +126,7 @@ If you **DO** have permission to view additional details of the given user:
 				"minor": "Business",
 				"year": 2002,
 			    }
-                        ]
+                        ],
 			"otherLearning" : [
                             {
 				"id": 1,
