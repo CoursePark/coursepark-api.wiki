@@ -119,7 +119,7 @@ If you **DO** have permission to view additional details of the given user:
 				"year": 2001,
 			    }
                             {
-				"id": 1,
+				"id": 2,
 				"institution": "Bishop White",
 				"program": "Graphic Printing Technology",
 				"major": "Finance, Sociology",
