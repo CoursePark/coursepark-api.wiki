@@ -59,6 +59,7 @@ This method is to retrieve a list of courses in a learning network.
 		{
 			"id": 1,
 			"title": "Course Title 1",
+			"type": "Online",
 			"description": "Course Description 1",
 			"sourceLearningNetwork": {
 				"id": 1,
@@ -68,12 +69,15 @@ This method is to retrieve a list of courses in a learning network.
 			"numRatings": 25,
 			"price": 9.99,
 			"published": false,
+			"bundledOnly": false,
+			"hasThumb": true,
 			"thumbFullPath": "http://www.coursepark.com/uploads/images/courses/32/courseImage.jpg"
 		},
 		{
 			"id": 6,
 			"title": "Course Title 6",
 			"description": "Course Description 6",
+			"type": "Online",
 			"sourceLearningNetwork": {
 				"id": 1,
 				"title": "LN 001"
@@ -82,6 +86,8 @@ This method is to retrieve a list of courses in a learning network.
 			"numRatings": 125,
 			"price": 0,
 			"published": true,
+			"bundledOnly": true,
+			"hasThumb": false,
 			"thumbFullPath": "http://www.coursepark.com/images/standards/courses/32.png"
 		}
 	]
