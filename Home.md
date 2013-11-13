@@ -5,6 +5,8 @@
 * [[Validation]]
 * API Resources
     * BoardPost ([[GET|Api-boardpost-get]])
+    * Certification ([[GET|Api-certification-get]], [[PUT|Api-certification-put]])
+        * Module ([[POST|Api-certification-module-post]], [[DELETE|Api-certification-module-delete]])
     * Course ([[GET|Api-course-get]], [[POST|Api-course-post]], [[PUT|Api-course-put]], [[DELETE|Api-course-delete]])
         * Event ([[GET|Api-course-event-get]], [[POST|Api-course-event-post]], [[PUT|Api-course-event-put]], [[DELETE|Api-course-event-delete]])
             * Session ([[GET|Api-course-event-session-get]], [[POST|Api-course-event-session-post]], [[PUT|Api-course-event-session-put]], [[DELETE|Api-course-event-session-delete]])
@@ -16,8 +18,7 @@
         * Descendant
             * Course ([[POST|Api-learningnetwork-descendant-course-post]], [[DELETE|Api-learningnetwork-descendant-course-delete]])
         * User ([[GET|Api-learningnetwork-user-get]], [[PUT|Api-learningnetwork-user-put]])
-    * Certification ([[GET|Api-certification-get]], [[PUT|Api-certification-put]])
-        * Module ([[POST|Api-certification-module-post]], [[DELETE|Api-certification-module-delete]])
+    * Login ([[POST|Api-login-post]], [[DELETE|Api-login-delete]])    
     * Skill
         * Course ([[GET|Api-skill-course-get]])
     * User ([[GET|Api-user-get]], [[PUT|Api-user-put]])
