@@ -59,33 +59,55 @@ ACCESS_PUBLIC: a public method.
 	"data": [
 		{
 			"id": 1,
-			"title": "Course Title 1",
-			"description": "Course Description 1",
-			"type": "online",
-			"sourceLearningNetwork": {
+			"userId": 2,
+			"body": "Sample post",
+			"created": "2011-08-08T11:00:00Z",
+			"modified": "2011-08-09T11:00:00Z",
+			"priority": 1,
+			"sticky": true,
+			"embed": {
 				"id": 1,
-				"title": "LN 001"
+				"type": "link",
+				"description": "It's the most exciting release by Microsoft in years.",
+				"providerName": "Techi",
+				"providerUrl": "http://www.techi.com/",
+				"thumbnailUrl": "http://cdn.techi.com/wp-content/uploads/2011/09/Windows-8-at-BUILD.jpg",
+				"thumbnailWidth": 1089,
+				"thumbnailHeight": 678,
+				"width": 0,
+				"height": 0,
+				"url": "http://www.techi.com/2011/09/windows-8-at-build/",
 			},
 			"rating": 8,
 			"numRatings": 25,
 			"price": 9.99,
 			"published": false,
-			"thumbFullPath": "http://www.coursepark.com/uploads/images/courses/32/courseImage.jpg"
+			"thumbFullPath": "http://www.coursepark.com/uploads/images/courses/32/courseImage.jpg",
+                        "comments": null
 		},
 		{
 			"id": 6,
-			"title": "Course Title 6",
-			"description": "Course Description 6",
-			"type": "certification",
-			"sourceLearningNetwork": {
-				"id": 1,
-				"title": "LN 001"
-			},
-			"rating": 10,
-			"numRatings": 125,
-			"price": 0,
-			"published": true,
-			"thumbFullPath": "http://www.coursepark.com/images/standards/courses/32.png"
+			"userId": 1,
+			"body": "Sample post 6",
+			"created": "2011-08-18T11:00:00Z",
+			"modified": "2011-08-19T11:00:00Z",
+			"priority": 1,
+			"sticky": false,
+			"embed": {},
+                        "comments": [
+                            {
+			        "id": 2,
+			        "body": "sample post comment 1",
+			        "userId": 2,
+			        "created": "2011-10-18T11:00:00Z",
+                            }
+                            {
+			        "id": 1,
+			        "body": "sample post comment 2",
+			        "userId": 2,
+			        "created": "2011-09-18T11:00:00Z",
+                            }
+                        ]
 		}
 	]
 }
