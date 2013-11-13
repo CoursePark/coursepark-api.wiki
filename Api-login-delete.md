@@ -28,4 +28,4 @@ No required or optional arguments.
 }
 ```
 
-# Error Codess
+# Error Codes
