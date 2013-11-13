@@ -59,7 +59,7 @@ This method is to retrieve a list of courses in a learning network.
 		{
 			"id": 1,
 			"title": "Course Title 1",
-			"type": "Online",
+			"type": "online",
 			"description": "Course Description 1",
 			"sourceLearningNetwork": {
 				"id": 1,
@@ -77,7 +77,7 @@ This method is to retrieve a list of courses in a learning network.
 			"id": 6,
 			"title": "Course Title 6",
 			"description": "Course Description 6",
-			"type": "Online",
+			"type": "online",
 			"sourceLearningNetwork": {
 				"id": 1,
 				"title": "LN 001"
