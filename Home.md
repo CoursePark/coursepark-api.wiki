@@ -4,6 +4,7 @@
 * [[Authentication]]
 * [[Validation]]
 * API Resources
+    * BoardPost([[GET|Api-boardpost-get]])
     * Course ([[GET|Api-course-get]], [[POST|Api-course-post]], [[PUT|Api-course-put]], [[DELETE|Api-course-delete]])
         * Event ([[GET|Api-course-event-get]], [[POST|Api-course-event-post]], [[PUT|Api-course-event-put]], [[DELETE|Api-course-event-delete]])
             * Session ([[GET|Api-course-event-session-get]], [[POST|Api-course-event-session-post]], [[PUT|Api-course-event-session-put]], [[DELETE|Api-course-event-session-delete]])
