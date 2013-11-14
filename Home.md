@@ -21,7 +21,7 @@
     * Login ([[POST|Api-login-post]], [[DELETE|Api-login-delete]])    
     * Skill
         * Course ([[GET|Api-skill-course-get]])
-    * User ([[GET|Api-user-get]], [[PUT|Api-user-put]])
+    * User ([[GET|Api-user-get]], [[POST|Api-user-post]], [[PUT|Api-user-put]])
         * Activity ([[GET|Api-user-activity-get]])
         * Course ([[GET|Api-user-course-get]])
             * Report ([[GET|Api-user-course-report-get]], [[POST|Api-user-course-report-post]], [[PUT|Api-user-course-report-put]])
