@@ -58,8 +58,6 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 			        "course_id": 4,
                             }
 			],
-			"phrase": "",
-			"link": "",
 			"created": "2011-08-08T11:00:00Z",
 		    }
 	]
