@@ -67,7 +67,6 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 			"details": [
 			    {
 			        "user_id": 1,
-			        "trainingareacourse_id": 3,
 			        "trainingarea_id": 5,
 			        "course_id": 6,
                             }
