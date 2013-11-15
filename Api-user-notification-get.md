@@ -18,7 +18,7 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 > A user id.
 
 **key** (_Optional_, `string`)
-> The The notification key.
+> The notification key.
 
 **type** (_Optional_, `text`)
 > The notification type in an array or comma-separated-string format. Types are `error`, `success`, `post`, and `note`.
