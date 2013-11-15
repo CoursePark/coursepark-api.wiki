@@ -15,7 +15,7 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 # Arguments
 
 **userId** (_Required_, `id`)
-> A user ID.
+> A user id.
 
 **key** (_Optional_, `string`)
 > The The notification key.
