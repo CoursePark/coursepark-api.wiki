@@ -59,6 +59,20 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
                             }
 			],
 			"created": "2011-08-08T11:00:00Z",
+		    },
+		    {
+			"id": 2,
+			"key": "course.unassigned",
+			"type": "error",
+			"details": [
+			    {
+			        "user_id": 1,
+			        "trainingareacourse_id": 3,
+			        "trainingarea_id": 5,
+			        "course_id": 6,
+                            }
+			],
+			"created": "2011-08-07T11:00:00Z",
 		    }
 	]
 }
