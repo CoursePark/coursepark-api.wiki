@@ -52,10 +52,10 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 			"type": "success",
 			"details": [
 			    {
-			        "user_id" => 1,
-			        "trainingareacourse_id" => 3,
-			        "trainingarea_id" => 2,
-			        "course_id" => 4,
+			        "user_id": 1,
+			        "trainingareacourse_id": 3,
+			        "trainingarea_id": 2,
+			        "course_id": 4,
                             }
 			],
 			"phrase": "",
