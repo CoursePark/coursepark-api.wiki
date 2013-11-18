@@ -25,7 +25,7 @@
         * Activity ([[GET|Api-user-activity-get]])
         * Course ([[GET|Api-user-course-get]])
             * Report ([[GET|Api-user-course-report-get]], [[POST|Api-user-course-report-post]], [[PUT|Api-user-course-report-put]])
-        * Email
+        * Email ([[DELETE|Api-user-email-delete]])  
             * Activate([[POST|Api-user-email-activate-post]])
         * LearningNetwork ([[GET|Api-user-learningnetwork-get]])
             * Course ([[POST|Api-user-learningnetwork-course-post]], [[DELETE|Api-user-learningnetwork-course-delete]])
