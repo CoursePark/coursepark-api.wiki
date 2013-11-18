@@ -18,7 +18,6 @@
         * Descendant
             * Course ([[POST|Api-learningnetwork-descendant-course-post]], [[DELETE|Api-learningnetwork-descendant-course-delete]])
         * User ([[GET|Api-learningnetwork-user-get]], [[PUT|Api-learningnetwork-user-put]])
-    * Login ([[POST|Api-login-post]], [[DELETE|Api-login-delete]])    
     * Skill
         * Course ([[GET|Api-skill-course-get]])
     * User ([[GET|Api-user-get]], [[POST|Api-user-post]], [[PUT|Api-user-put]])
@@ -30,6 +29,7 @@
         * LearningNetwork ([[GET|Api-user-learningnetwork-get]])
             * Course ([[POST|Api-user-learningnetwork-course-post]], [[DELETE|Api-user-learningnetwork-course-delete]])
                 * Group ([[DELETE|Api-user-learningnetwork-course-group-delete]])
+        * Login ([[POST|Api-user-login-post]], [[DELETE|Api-user-login-delete]]) 
         * Notification([[GET|Api-user-notification-get]])
         * SingleSignOn ([[POST|Api-user-singlesignon-post]])
     * UserSingleSignOn ([[POST|Api-usersinglesignon-post]]) **DEPRECATED**
