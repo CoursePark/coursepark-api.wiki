@@ -29,7 +29,7 @@
         * LearningNetwork ([[GET|Api-user-learningnetwork-get]])
             * Course ([[POST|Api-user-learningnetwork-course-post]], [[DELETE|Api-user-learningnetwork-course-delete]])
                 * Group ([[DELETE|Api-user-learningnetwork-course-group-delete]])
-        * Login ([[POST|Api-user-login-post]], [[DELETE|Api-user-login-delete]]) 
+        * Login ([[GET|Api-user-login-get]], [[POST|Api-user-login-post]], [[DELETE|Api-user-login-delete]]) 
         * OtherLearning ([[GET|Api-user-otherlearning-get]], [[POST|Api-user-otherlearning-post]], [[PUT|Api-user-otherlearning-put]], [[DELETE|Api-user-otherlearning-delete]]) 
         * Notification([[GET|Api-user-notification-get]])
         * SingleSignOn ([[POST|Api-user-singlesignon-post]])
