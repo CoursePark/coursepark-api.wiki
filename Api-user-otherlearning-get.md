@@ -1,6 +1,6 @@
 # Description
 
-This method is for getting a list of all Other Learning records given a user.
+This method is for getting a list of all Other Learning records given a user or a single record by otherLearningId.
 
 # Method & URL
 
