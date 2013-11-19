@@ -4,7 +4,7 @@
 * [[Authentication]]
 * [[Validation]]
 * API Resources
-    * BoardPost ([[GET|Api-boardpost-get]])
+    * BoardPost ([[GET|Api-boardpost-get]], [[POST|Api-boardpost-post]])
     * Certification ([[GET|Api-certification-get]], [[PUT|Api-certification-put]])
         * Module ([[POST|Api-certification-module-post]], [[DELETE|Api-certification-module-delete]])
     * Course ([[GET|Api-course-get]], [[POST|Api-course-post]], [[PUT|Api-course-put]], [[DELETE|Api-course-delete]])
