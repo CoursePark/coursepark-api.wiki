@@ -17,7 +17,7 @@
         * Course ([[GET|Api-learningnetwork-course-get]], [[POST|Api-learningnetwork-course-post]], [[DELETE|Api-learningnetwork-course-delete]], [[PUT|Api-learningnetwork-course-put]])
         * Descendant
             * Course ([[POST|Api-learningnetwork-descendant-course-post]], [[DELETE|Api-learningnetwork-descendant-course-delete]])
-        * User ([[GET|Api-learningnetwork-user-get]], [[PUT|Api-learningnetwork-user-put]])
+        * User ([[GET|Api-learningnetwork-user-get]], [[PUT|Api-learningnetwork-user-put]], [[DELETE|Api-learningnetwork-user-delete]])
     * Skill
         * Course ([[GET|Api-skill-course-get]])
     * User ([[GET|Api-user-get]], [[POST|Api-user-post]], [[PUT|Api-user-put]])
