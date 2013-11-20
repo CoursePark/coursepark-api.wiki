@@ -16,7 +16,7 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 > A post ID.
 
 **userId** (_required_, `integer`)
-> The user id.
+> The user ID.
 
 **body** (_required_, `text`)
 > A comment.
