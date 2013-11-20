@@ -6,6 +6,8 @@ This method is for accessing a given user's most recent activity feed. It will i
 
 `GET` `https://www.coursepark.com/api/user/:userId/activity`
 
+`GET` `https://www.coursepark.com/api/user/:userId/activity?learningNetworkId=1&happenedSince=2013-01-25&page=2&resultsPerPage=10&sort=priority&order=asc`
+
 # Authentication
 
 **ACCESS_LOGIN_REQUIRED:** Method requires a logged in user or App with authorization to user.
@@ -14,6 +16,27 @@ This method is for accessing a given user's most recent activity feed. It will i
 
 **thumbSize** (_Optional_, `integer`)
 > If you want the thumbnail paths returned, you will have to specify the desired size. Accepted sizes are `16`, `32`, `64`, `96`, `100`, `128`, `180`, `200` and `256`.
+
+**learningNetworkId** (_Optional_, `integer`)
+>  The learning network id associating with the activity
+
+**happenedSince** (_Optional_, `text`)
+>  The date/time that activities happened since
+
+**timezone** (_Optional_, `text`)
+>  The local timezone. For instance, 'America/St_Johns'.
+
+**page** (_Optional_, default=1, `integer`)
+> The requested page number.
+
+**resultsPerPage** (_Optional_, default=10, max=100, `integer`)
+> The number of results per page.
+
+**sort** (_Optional_, default=created, `string`)
+> Sort the results by `created`.
+
+**order** (_Optional_, default=desc, `string`)
+> Order the results in either `asc` or `desc` order.
 
 # Example Response
 
