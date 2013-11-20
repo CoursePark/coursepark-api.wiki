@@ -6,7 +6,7 @@ This method is for accessing a given user's most recent activity feed. It will i
 
 `GET` `https://www.coursepark.com/api/user/:userId/activity`
 
-`GET` `https://www.coursepark.com/api/user/:userId/activity?learningNetworkId=1&happenedSince=2013-01-25&page=2&resultsPerPage=10&sort=priority&order=asc`
+`GET` `https://www.coursepark.com/api/user/:userId/activity?learningNetworkId=1&happenedSince=2013-01-25&page=2&resultsPerPage=10&sort=created&order=asc`
 
 # Authentication
 
