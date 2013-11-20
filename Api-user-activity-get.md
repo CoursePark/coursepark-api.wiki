@@ -1,6 +1,6 @@
 # Description
 
-This method is for accessing a given user's most recent activity feed. It will include information about the activity happening in the user's LNs, people they are following and any activity the user themselves perform. Only the 30 most recent activities are returned.
+This method is for accessing a given user's most recent activity feed. It will include information about the activity happening in the user's LNs, people they are following and any activity the user themselves perform.
 
 # Method & URL
 
