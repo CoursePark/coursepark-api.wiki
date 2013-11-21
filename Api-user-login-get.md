@@ -8,7 +8,7 @@ This API is for getting the user's current session data if it exists.
 
 # Authentication
 
-ACCESS_USER_REQUIRED: Method requires a logged in user.
+ACCESS_PUBLIC: a public method.
 
 # Arguments
 
