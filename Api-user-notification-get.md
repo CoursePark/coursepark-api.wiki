@@ -50,6 +50,11 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 			"id": 1,
 			"key": "course.assigned",
 			"type": "success",
+			"phrase": {
+                              "title": "Course Assignment",
+                              "content": "<strong>%user_name%</strong> has assigned you the course <strong>%trainingareacourse_name%</strong> in Learning Network <strong>%trainingarea_name%</strong>.",
+                              "action": "#learningNetworkCourse"
+                        },		
 			"details": [
 			    {
 			        "user_id": 1,
@@ -64,6 +69,11 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 			"id": 2,
 			"key": "course.unassigned",
 			"type": "error",
+			"phrase": {
+                              "title": "Course Unassignment",
+                              "content": "You are no longer registered in <strong>%trainingareacourse_name%</strong>.",
+                              "action": "#learningNetwork"
+                        },
 			"details": [
 			    {
 			        "user_id": 1,
