@@ -27,9 +27,6 @@ This method is for creating course reports for a given user.
 **bookmarkUrl** (_Optional_, `text`)
 > The bookmark URL for the report.
 
-**courseType** (_Optional_, default="online", `text`)
-> The type of course the report is for. Options are `online`, `quiz` and `external`.
-
 **startDate** (_Optional_, `datetime`)
 > The date the user started the given course. Accepted format is `ISO-8601`, `Unix Timestamp (seconds)` or `YYYY-MM-DD HH:MM:SS T`.
 
