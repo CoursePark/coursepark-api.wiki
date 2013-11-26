@@ -26,9 +26,10 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 		"details": null
 	},
 	"data": {
-                "id": 10002,
+                "id": 2,
 		"userId": 1,
-                "emailId": 2,
+                "email": "user@coursepark.com",
+		"confirmed": false,
 		"primary": false
         }
 }
