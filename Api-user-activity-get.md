@@ -23,9 +23,6 @@ This method is for accessing a given user's most recent activity feed. It will i
 **happenedSince** (_Optional_, `text`)
 >  The date/time that activities happened since
 
-**timezone** (_Optional_, `text`)
->  The local timezone. For instance, 'America/St_Johns'.
-
 **page** (_Optional_, default=1, `integer`)
 > The requested page number.
 
