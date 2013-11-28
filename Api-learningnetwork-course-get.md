@@ -22,7 +22,7 @@ This method is to retrieve a list of courses in a learning network.
 # Arguments
 
 **type** (_Optional_, default = array('online', 'bundle'), `text`)
-> The type of course to be retrieved in a comma-separated or array format.  Options are `online`, `external`, `quiz`, `subscription` and `bundle`.
+> The type of course to be retrieved in a comma-separated or array format.  Options are `online`, `external`, `quiz`, `subscription`, `certification` and `bundle`.
 
 **published** (_Optional_, `boolean`)
 > If `true` will only include published courses. `false` will only include courses that are not published. Leave out if you do not want to filter by this.
