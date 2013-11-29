@@ -40,6 +40,7 @@ If you **DO NOT** have permission to view additional details of the given user:
 			"firstname": "Tim",
 			"lastname": "Cook",
 			"publicProfile": false,
+                        "created": "2011-10-26T12:11:45Z",
 			"profilepic": {
 				"16": "https://secure.gravatar.com/avatar/2e0d5407ce8609047b8255c50405d7b1?s=16&d=https%3A%2F%2Fwww.coursepark.com%2Fimages%2Fstandards%2Fprofile%2F16.png&r=pg",
 				"32": "https://secure.gravatar.com/avatar/2e0d5407ce8609047b8255c50405d7b1?s=32&d=https%3A%2F%2Fwww.coursepark.com%2Fimages%2Fstandards%2Fprofile%2F32.png&r=pg",
@@ -71,6 +72,7 @@ If you **DO** have permission to view additional details of the given user:
 			"firstname": "Tim",
 			"lastname": "Cook",
 			"publicProfile": true,
+			"created": "2011-10-26T12:11:45Z",
 			"email": "user@example.com",
 			"profilepic": {
 				"16": "https://secure.gravatar.com/avatar/2e0d5407ce8609047b8255c50405d7b1?s=16&d=https%3A%2F%2Fwww.coursepark.com%2Fimages%2Fstandards%2Fprofile%2F16.png&r=pg",
@@ -95,6 +97,7 @@ If you **DO** have permission to view additional details of the given user:
 			"numFollowers": 21,
 			"numFollowing": 15,
 			"bio": "I am a retiree taking a part time job in a Theme Park where it is required to have a WHMIS certificate. It is for this reason I am taking this added learning course.",
+			"website": "www.myname.com",
 			"designations": "ACEC, NLACP",
 			"societies": "ACMA",
 			"awards": "5 Consecutive Years of Perfect Attendance at Stella Maris Academy",
@@ -102,7 +105,12 @@ If you **DO** have permission to view additional details of the given user:
 				"country": {
 					"code": "CA",
 					"name": "Canada"
-				}
+				},
+				"stateProvince": {
+					"code": "NL",
+					"name": "Newfoundland"
+				},
+                                "pcode": A1A 2B2",
 			},
 			"timezone": {
 				"id": 1,
