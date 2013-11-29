@@ -67,7 +67,12 @@ ACCESS_PUBLIC: a public method.
 			"numRatings": 25,
 			"price": 9.99,
 			"published": false,
-			"thumbFullPath": "http://www.coursepark.com/uploads/images/courses/32/courseImage.jpg"
+			"thumbFullPath": "http://www.coursepark.com/uploads/images/courses/32/courseImage.jpg",
+			"ceuTime": '100',
+			"licenseDuration": 12,
+			"recommendedBrowsers": null,
+			"requiredPlugins": null,
+			"requiredSettings": null
 		},
 		{
 			"id": 6,
@@ -82,7 +87,12 @@ ACCESS_PUBLIC: a public method.
 			"numRatings": 125,
 			"price": 0,
 			"published": true,
-			"thumbFullPath": "http://www.coursepark.com/images/standards/courses/32.png"
+			"thumbFullPath": "http://www.coursepark.com/images/standards/courses/32.png",
+			"ceuTime": null,
+			"licenseDuration": null,
+			"recommendedBrowsers": null,
+			"requiredPlugins": null,
+			"requiredSettings": null
 		}
 	]
 }
