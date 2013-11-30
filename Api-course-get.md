@@ -69,7 +69,7 @@ ACCESS_PUBLIC: a public method.
 			"published": false,
 			"thumbFullPath": "http://www.coursepark.com/uploads/images/courses/32/courseImage.jpg",
 			"duration": 4,
-			"ceuTime": '100',
+			"ceuTime": "100",
 			"licenseDuration": 12,
 			"recommendedBrowsers": null,
 			"requiredPlugins": null,
