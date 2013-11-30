@@ -98,12 +98,12 @@ ACCESS_PUBLIC: a public method.
 			"requiredSettings": null,
 			"genres": [
 			    {
-			        id: 1,
-			        name: 'Genre Name 1',
+			        "id": 1,
+			        "name": "Genre Name 1",
 			    },
 			    {
-			        id: 1,
-			        name: 'Genre Name 2',
+			        "id": 1,
+			        "name": "Genre Name 2",
 			    },
 			]
 		}
