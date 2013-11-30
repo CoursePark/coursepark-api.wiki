@@ -73,7 +73,8 @@ ACCESS_PUBLIC: a public method.
 			"licenseDuration": 12,
 			"recommendedBrowsers": null,
 			"requiredPlugins": null,
-			"requiredSettings": null
+			"requiredSettings": null,
+                        "genres": null,
 		},
 		{
 			"id": 6,
@@ -94,7 +95,17 @@ ACCESS_PUBLIC: a public method.
 			"licenseDuration": null,
 			"recommendedBrowsers": null,
 			"requiredPlugins": null,
-			"requiredSettings": null
+			"requiredSettings": null,
+			"genres": [
+			    {
+			        id: 1,
+			        name: 'Genre Name 1',
+			    },
+			    {
+			        id: 1,
+			        name: 'Genre Name 2',
+			    },
+			]
 		}
 	]
 }
