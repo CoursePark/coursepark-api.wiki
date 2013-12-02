@@ -84,7 +84,7 @@ ACCESS_PUBLIC: a public method.
 				"thumbnailHeight": 678,
 				"width": 0,
 				"height": 0,
-				"url": "http://www.techi.com/2011/09/windows-8-at-build/",
+				"url": "http://www.techi.com/2011/09/windows-8-at-build/"
 			},
 			"rating": 8,
 			"numRatings": 25,
@@ -99,7 +99,7 @@ ACCESS_PUBLIC: a public method.
                               "id": 10003,
                               "firstname": "Mary",
                               "lastname": "Smithe",
-                              "avatarFullPath": "http://www.coursepark.localhttps://secure.gravatar.com/avatar/ab53a2911ddf9b4817ac01ddcd3d975f?s=200&d=https%3A%2F%2Fdev.coursepark.com%2Fimages%2Fstandards%2Fprofile%2F200.png&r=pg",
+                              "avatarFullPath": "http://www.coursepark.localhttps://secure.gravatar.com/avatar/ab53a2911ddf9b4817ac01ddcd3d975f?s=200&d=https%3A%2F%2Fdev.coursepark.com%2Fimages%2Fstandards%2Fprofile%2F200.png&r=pg"
                         },
 			"body": "Sample post 6",
 			"created": "2011-08-18T11:00:00Z",
@@ -115,10 +115,10 @@ ACCESS_PUBLIC: a public method.
                                     "id": 10003,
                                     "firstname": "Mary",
                                     "lastname": "Smithe",
-                                    "avatarFullPath": "http://www.coursepark.localhttps://secure.gravatar.com/avatar/ab53a2911ddf9b4817ac01ddcd3d975f?s=200&d=https%3A%2F%2Fdev.coursepark.com%2Fimages%2Fstandards%2Fprofile%2F200.png&r=pg",
+                                    "avatarFullPath": "http://www.coursepark.localhttps://secure.gravatar.com/avatar/ab53a2911ddf9b4817ac01ddcd3d975f?s=200&d=https%3A%2F%2Fdev.coursepark.com%2Fimages%2Fstandards%2Fprofile%2F200.png&r=pg"
                                 },
-			        "created": "2011-10-18T11:00:00Z",
-                            }
+			        "created": "2011-10-18T11:00:00Z"
+                            },
                             {
 			        "id": 1,
 			        "body": "sample post comment 2",
@@ -126,9 +126,9 @@ ACCESS_PUBLIC: a public method.
                                     "id": 10003,
                                     "firstname": "Mary",
                                     "lastname": "Smithe",
-                                    "avatarFullPath": "http://www.coursepark.localhttps://secure.gravatar.com/avatar/ab53a2911ddf9b4817ac01ddcd3d975f?s=200&d=https%3A%2F%2Fdev.coursepark.com%2Fimages%2Fstandards%2Fprofile%2F200.png&r=pg",
+                                    "avatarFullPath": "http://www.coursepark.localhttps://secure.gravatar.com/avatar/ab53a2911ddf9b4817ac01ddcd3d975f?s=200&d=https%3A%2F%2Fdev.coursepark.com%2Fimages%2Fstandards%2Fprofile%2F200.png&r=pg"
                                 },
-			        "created": "2011-09-18T11:00:00Z",
+			        "created": "2011-09-18T11:00:00Z"
                             }
                         ]
 		}
