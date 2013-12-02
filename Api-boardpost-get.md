@@ -46,6 +46,9 @@ ACCESS_PUBLIC: a public method.
 **include** (_Optional_, default=null, `text`)
 > To include additional info in the return, in an array or comma-separated-string format. Current option is `comments`.
 
+**avatarSize** (_Optional_, default=null, `integer`)
+> If you want the user avatarSize paths returned, you will have to specify the desired size. Accepted sizes are `16`, `32`, `64`, `96`, `100`, `128`, `180`, `200` and `256`.
+
 # Example Response
 
 ```json
@@ -59,7 +62,12 @@ ACCESS_PUBLIC: a public method.
 	"data": [
 		{
 			"id": 1,
-			"userId": 2,
+			"user": {
+                              "id": 10003,
+                              "firstname": "Mary",
+                              "lastname": "Smithe",
+                              "avatarFullPath": "http://www.coursepark.localhttps://secure.gravatar.com/avatar/ab53a2911ddf9b4817ac01ddcd3d975f?s=200&d=https%3A%2F%2Fdev.coursepark.com%2Fimages%2Fstandards%2Fprofile%2F200.png&r=pg",
+                        },
 			"body": "Sample post",
 			"created": "2011-08-08T11:00:00Z",
 			"modified": "2011-08-09T11:00:00Z",
@@ -87,7 +95,12 @@ ACCESS_PUBLIC: a public method.
 		},
 		{
 			"id": 6,
-			"userId": 1,
+			"user": {
+                              "id": 10003,
+                              "firstname": "Mary",
+                              "lastname": "Smithe",
+                              "avatarFullPath": "http://www.coursepark.localhttps://secure.gravatar.com/avatar/ab53a2911ddf9b4817ac01ddcd3d975f?s=200&d=https%3A%2F%2Fdev.coursepark.com%2Fimages%2Fstandards%2Fprofile%2F200.png&r=pg",
+                        },
 			"body": "Sample post 6",
 			"created": "2011-08-18T11:00:00Z",
 			"modified": "2011-08-19T11:00:00Z",
@@ -98,13 +111,23 @@ ACCESS_PUBLIC: a public method.
                             {
 			        "id": 2,
 			        "body": "sample post comment 1",
-			        "userId": 2,
+			        "user": {
+                                    "id": 10003,
+                                    "firstname": "Mary",
+                                    "lastname": "Smithe",
+                                    "avatarFullPath": "http://www.coursepark.localhttps://secure.gravatar.com/avatar/ab53a2911ddf9b4817ac01ddcd3d975f?s=200&d=https%3A%2F%2Fdev.coursepark.com%2Fimages%2Fstandards%2Fprofile%2F200.png&r=pg",
+                                },
 			        "created": "2011-10-18T11:00:00Z",
                             }
                             {
 			        "id": 1,
 			        "body": "sample post comment 2",
-			        "userId": 2,
+			        "user": {
+                                    "id": 10003,
+                                    "firstname": "Mary",
+                                    "lastname": "Smithe",
+                                    "avatarFullPath": "http://www.coursepark.localhttps://secure.gravatar.com/avatar/ab53a2911ddf9b4817ac01ddcd3d975f?s=200&d=https%3A%2F%2Fdev.coursepark.com%2Fimages%2Fstandards%2Fprofile%2F200.png&r=pg",
+                                },
 			        "created": "2011-09-18T11:00:00Z",
                             }
                         ]
