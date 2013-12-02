@@ -45,6 +45,7 @@ ACCESS_PUBLIC: a public method.
 
 **include** (_Optional_, default=null, `text`)
 > To include additional info in the return, in an array or comma-separated-string format. Current options are `details` and `genres`.
+
 # Example Response
 
 ```json
