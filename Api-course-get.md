@@ -8,7 +8,7 @@ This method is for accessing public course listings or an individual course.
 
 `GET` `https://www.coursepark.com/api/course/:courseId`
 
-`GET` `https://www.coursepark.com/api/course?type[]=online&type[]=certification&thumbSize=32&page=2&resultsPerPage=10&sort=title&order=asc`
+`GET` `https://www.coursepark.com/api/course?type[]=online&type[]=certification&thumbSize=32&page=2&resultsPerPage=10&sort=title&order=asc&include=details,genres`
 
 # Authentication
 
@@ -43,6 +43,8 @@ ACCESS_PUBLIC: a public method.
 **order** (_Optional_, default=desc, `string`)
 > Order the results in either `asc` or `desc` order.
 
+**include** (_Optional_, default=null, `text`)
+> To include additional info in the return, in an array or comma-separated-string format. Current options are `details` and `genres`.
 # Example Response
 
 ```json
