@@ -27,7 +27,7 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 > The number of results per page.
 
 **sort** (_Optional_, default=created, `string`)
-> Sort the results by `created.
+> Sort the results by `created`, `modified`, or `rating`.
 
 **order** (_Optional_, default=desc, `string`)
 > Order the results in either `asc` or `desc` order.
