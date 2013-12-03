@@ -12,7 +12,7 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 
 # Arguments
 
-No arguments.
+No required or optional arguments.
 
 # Example Response
 
