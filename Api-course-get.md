@@ -44,7 +44,7 @@ ACCESS_PUBLIC: a public method.
 > Order the results in either `asc` or `desc` order.
 
 **include** (_Optional_, default=null, `text`)
-> To include additional info in the return, in an array or comma-separated-string format. Current options are `details` and `genres`.
+> To include additional info in the return, in an array or comma-separated-string format. Current options are `details`, `genres`, 'bundle`.
 
 # Example Response
 
