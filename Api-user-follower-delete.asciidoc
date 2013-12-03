@@ -1,3 +1,0 @@
-# Description
-
-This API is used for un-following a user.
