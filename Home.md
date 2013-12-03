@@ -29,6 +29,7 @@
             * Report ([[GET|Api-user-course-report-get]], [[POST|Api-user-course-report-post]], [[PUT|Api-user-course-report-put]])
         * Email ([[PUT|Api-user-email-put]], [[DELETE|Api-user-email-delete]]) 
             * Activate([[POST|Api-user-email-activate-post]])
+        * Follower([[POST|Api-user-follower-post]], [[DELETE|Api-user-follower-delete]])  
         * ForgotPassword ([[POST|Api-user-forgotpassword-post]])  
         * LearningNetwork ([[GET|Api-user-learningnetwork-get]])
             * Course ([[POST|Api-user-learningnetwork-course-post]], [[DELETE|Api-user-learningnetwork-course-delete]])
