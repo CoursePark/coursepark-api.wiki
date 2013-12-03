@@ -4,7 +4,7 @@ This method is used for following a user.
 
 # Method & URL
 
-`POST` `https://www.coursepark.com/api/user/:userId/follow/:followId`
+`POST` `https://www.coursepark.com/api/user/:userId/follower/:followerId`
 
 # Authentication
 
