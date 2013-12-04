@@ -44,7 +44,7 @@ ACCESS_PUBLIC: a public method.
 > Order the results in either `asc` or `desc` order.
 
 **include** (_Optional_, default=null, `text`)
-> To include additional info in the return, in an array or comma-separated-string format. Current option is `comments`.
+> To include additional info in the return, in an array or comma-separated-string format. Current options are `comments` and `tags`.
 
 **avatarSize** (_Optional_, default=null, `integer`)
 > If you want the user avatarSize paths returned, you will have to specify the desired size. Accepted sizes are `16`, `32`, `64`, `96`, `100`, `128`, `180`, `200` and `256`.
@@ -91,7 +91,17 @@ ACCESS_PUBLIC: a public method.
 			"price": 9.99,
 			"published": false,
 			"thumbFullPath": "http://www.coursepark.com/uploads/images/courses/32/courseImage.jpg",
-                        "comments": null
+                        "comments": null,
+			"tags": [
+			    {
+			        "id": 1,
+			        "tag": "tag 1"
+			    },
+			    {
+			        "id": 2,
+			        "tag": "tag 2"
+			    }
+			]
 		},
 		{
 			"id": 6,
@@ -107,6 +117,7 @@ ACCESS_PUBLIC: a public method.
 			"priority": 1,
 			"sticky": false,
 			"embed": {},
+			"tags": {},
                         "comments": [
                             {
 			        "id": 2,
