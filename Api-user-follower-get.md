@@ -49,20 +49,20 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 	},
 	"data": [
 		    {
-		        user: {
+		        "user": {
 			    "id": 10001,
 			    "firstname": "John",
-			    "lastname": "Smithe"
+			    "lastname": "Smithe",
 		        },
-		        "created": "2012-07-01T00:00:00Z"
+		        "created": "2012-07-01T00:00:00Z",
 	            },
 	            {
-		        user: {
+		        "user": {
 			    "id": 10002,
 			    "firstname": "John",
-			    "lastname": "Smithe"
+			    "lastname": "Smithe",
 		        },
-		        "created": "2012-07-01T00:00:00Z"
+		        "created": "2012-07-01T00:00:00Z",
 	            }
                 ]
 }
