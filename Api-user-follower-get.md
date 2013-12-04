@@ -5,7 +5,9 @@ This method is for checking a user/follower relationship or to retrieve a list o
 # Method & URL
 
 `GET` `https://www.coursepark.com/api/user/:userId/follower/:followId` (to get user and follower information)
+
 `GET` `https://www.coursepark.com/api/user/:userId/follower` (to get a list of followers)
+
 `GET` `https://www.coursepark.com/api/user/follower/:followId` (to get a list of followings)
 
 # Authentication
@@ -45,8 +47,7 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 		"type": "ok",
 		"details": null
 	},
-	"data": {
-		[
+	"data": [
 		    {
 		        user: {
 			    "id": 10001,
@@ -64,8 +65,6 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 		        "created": "2012-07-01T00:00:00Z"
 	            }
                 ]
-	}
-]
 }
 ```
 # Error Codes
