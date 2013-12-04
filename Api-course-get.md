@@ -77,7 +77,7 @@ ACCESS_PUBLIC: a public method.
 			"recommendedBrowsers": null,
 			"requiredPlugins": null,
 			"requiredSettings": null,
-                        "genres": null,
+                        "genres": null
 		},
 		{
 			"id": 6,
@@ -102,12 +102,12 @@ ACCESS_PUBLIC: a public method.
 			"genres": [
 			    {
 			        "id": 1,
-			        "name": "Genre Name 1",
+			        "name": "Genre Name 1"
 			    },
 			    {
 			        "id": 1,
-			        "name": "Genre Name 2",
-			    },
+			        "name": "Genre Name 2"
+			    }
 			]
 		}
 	]
