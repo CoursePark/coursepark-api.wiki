@@ -24,7 +24,7 @@ No required or optional arguments.
 		"type": "ok",
 		"details": null
 	},
-	"data": true
+	"data": null
 }
 ```
 
