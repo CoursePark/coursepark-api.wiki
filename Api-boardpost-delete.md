@@ -19,7 +19,7 @@ No required or optional arguments.
 ```json
 {
 	"status": {
-		"code": 200,
+		"code": 204,
 		"message": "Ok",
 		"type": "ok",
 		"details": null
