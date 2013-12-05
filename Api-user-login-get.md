@@ -40,7 +40,7 @@ No required or optional arguments.
                     "180": "http://www.coursepark.localhttps://secure.gravatar.com/avatar/ab53a2911ddf9b4817ac01ddcd3d975f?s=180&d=https%3A%2F%2Fdev.coursepark.com%2Fimages%2Fstandards%2Fprofile%2F180.png&r=pg",
                     "200": "http://www.coursepark.localhttps://secure.gravatar.com/avatar/ab53a2911ddf9b4817ac01ddcd3d975f?s=200&d=https%3A%2F%2Fdev.coursepark.com%2Fimages%2Fstandards%2Fprofile%2F200.png&r=pg",
                     "256": "http://www.coursepark.localhttps://secure.gravatar.com/avatar/ab53a2911ddf9b4817ac01ddcd3d975f?s=256&d=https%3A%2F%2Fdev.coursepark.com%2Fimages%2Fstandards%2Fprofile%2F256.png&r=pg"
-		},
+		}
 	} 
 }
 ```
