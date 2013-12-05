@@ -21,11 +21,14 @@ ACCESS_LOGIN_REQUIRED: Method requires a logged in user.
 **sticky** (_optional_, `boolean`, default=false)
 > To set a post as a resource.
 
+**link** (_optional_, `text`)
+> The link associating with the post.
+
 **tags** (_optional_, `text`)
 > An array of tags.
 
 **fileAttachment** (_optional_, `text`)
-> To file attachment.
+> The file attachment.
 
 **validateOnly** (_optional_, `boolean`, default=false)
 > To verify the transaction without actually make the post to the board.
