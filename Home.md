@@ -5,7 +5,7 @@
 * [[Validation]]
 * API Resources
     * BoardPost ([[GET|Api-boardpost-get]], [[DELETE|Api-boardpost-delete]])
-        * Comment ([[POST|Api-boardpost-comment-post]])
+        * Comment ([[POST|Api-boardpost-comment-post]], [[DELETE|Api-boardpost-comment-delete]])
     * Certification ([[GET|Api-certification-get]], [[PUT|Api-certification-put]])
         * Module ([[POST|Api-certification-module-post]], [[DELETE|Api-certification-module-delete]])
     * Course ([[GET|Api-course-get]], [[POST|Api-course-post]], [[PUT|Api-course-put]], [[DELETE|Api-course-delete]])
