@@ -31,7 +31,7 @@ ACCESS_LOGIN_REQUIRED: Method requires a logged in user.
 > The file attachment.
 
 **validateOnly** (_optional_, `boolean`, default=false)
-> To verify the transaction without actually make the post to the board.
+> To verify the transaction without actually posting the post to the board.
 
 # Example Response
 
