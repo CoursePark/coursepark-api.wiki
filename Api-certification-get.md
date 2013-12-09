@@ -22,6 +22,9 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 **include** (_Optional_, default=null, `text`)
 > To include additional info in the return, in an array or comma-separated-string format. Currently, one option is `modules`.
 
+**thumbSize** (_Optional_,`integer`)
+> If you want the thumbnail paths returned, you will have to specify the desired size. Accepted sizes are `16`, `32`, `64`, `96`, `100`, `128`, `180`, `200` and `256`.
+
 # Example Response
 
 ```json
@@ -36,6 +39,7 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
             "id": 10001,
             "title": "Certification Course Title 10001",
             "description": "Certification Course Description 1",
+            "thumbFullPath": "http://www.coursepark.com/uploads/images/certification/32/courseImage.jpg",
             "published": true,
             "price": 9.99,
 	    "expiryEntrance": "2012-11-21T12:30:28Z",
