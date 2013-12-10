@@ -37,7 +37,7 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 			"boardPostId": 2,
 			"userId": 2,
 			"body": "Sample comment",
-			"created": "2013-12-06T01:55:00Z",
+			"created": "2013-12-06T01:55:00Z"
 		}
 	]
 }
