@@ -64,7 +64,7 @@ ACCESS_LOGIN_REQUIRED: Method requires a logged in user.
 				"height": 0,
 				"url": "http://www.techi.com/2011/09/windows-8-at-build/"
 			},
-			"file": {},
+			"file": {}
 	}
 }
 ```
