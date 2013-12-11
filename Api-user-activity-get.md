@@ -49,6 +49,7 @@ This method is for accessing a given user's most recent activity feed. It will i
         {
             "id": 10,
             "phrase": "[[#followerUser|%followerUserName%]] is now following [[#followingUser|%followingUserName%]].",
+            "htmlPhrase": "<a class="usePopupMedium" href="https://www.coursepark.local/mycoursepark/mylearningprofile/index/userId/1">John Smith</a>",
             "created": "2012-08-29T09:14:40Z",
             "detail": {
                 "followerUserName": "Brad Purchase",
@@ -71,6 +72,7 @@ This method is for accessing a given user's most recent activity feed. It will i
         {
             "id": 15,
             "phrase": "[[#followerUser|%followerUserName%]] is now following [[#followingUser|%followingUserName%]].",
+            "htmlPhrase": "<a class="usePopupMedium" href="https://www.coursepark.local/mycoursepark/mylearningprofile/index/userId/1">John Smith</a>",
             "created": "2012-08-29T09:14:15Z",
             "detail": {
                 "followingUserName": "Amanda William",
@@ -93,6 +95,7 @@ This method is for accessing a given user's most recent activity feed. It will i
         {
             "id": 20,
             "phrase": "[[#user|%userName%]] posted on [[#post|the Board]].",
+            "htmlPhrase": "<a class='usePopupMedium' href='http://www.coursepark.com/mycoursepark/mylearningprofile/index/userId/1'>MyFirst1 MyLast1</a> posted on <a class='' href='http://www.coursepark.com/learningnetwork/board/show/id/1/postId/1'>the Board</a>.",
             "created": "2012-06-20T13:53:57Z",
             "detail": {
                 "learningNetworkName": "CakePHP Sample Learning Network",
