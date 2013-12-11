@@ -71,7 +71,7 @@ This method is to retrieve a list of courses in a learning network.
 			"published": false,
 			"bundledOnly": false,
 			"hasThumb": true,
-			"thumbFullPath": "http://www.coursepark.com/uploads/images/courses/32/courseImage.jpg"
+			"thumbFullPath": "https://www.coursepark.com/uploads/images/courses/32/courseImage.jpg"
 		},
 		{
 			"id": 6,
@@ -88,7 +88,7 @@ This method is to retrieve a list of courses in a learning network.
 			"published": true,
 			"bundledOnly": true,
 			"hasThumb": false,
-			"thumbFullPath": "http://www.coursepark.com/images/standards/courses/32.png"
+			"thumbFullPath": "https://www.coursepark.com/images/standards/courses/32.png"
 		}
 	]
 }
