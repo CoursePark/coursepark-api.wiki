@@ -117,7 +117,7 @@ ACCESS_PUBLIC: a public method.
 			"priority": 1,
 			"sticky": false,
 			"embed": {},
-			"tags": {},
+			"tags": [],
                         "comments": [
                             {
 			        "id": 2,
