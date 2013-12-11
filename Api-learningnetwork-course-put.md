@@ -21,6 +21,9 @@ This method is to update learning network course price. If you are an Admin of a
 **price** (_Optional_, `float`)
 > The price for the learning network course
 
+**courseOnlyAvailWithinCert** (_Optional_, `boolean`)
+>  A flag for certifications. If it's set to true, the courses within the certification will not appear on the Learning Network
+
 # Example Response
 
 ```json
