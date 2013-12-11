@@ -39,7 +39,7 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
             "id": 10001,
             "title": "Certification Course Title 10001",
             "description": "Certification Course Description 1",
-            "thumbFullPath": "http://www.coursepark.com/uploads/images/certification/32/courseImage.jpg",
+            "thumbFullPath": "https://www.coursepark.com/uploads/images/certification/32/courseImage.jpg",
             "published": true,
             "price": 9.99,
 	    "expiryEntrance": "2012-11-21T12:30:28Z",
