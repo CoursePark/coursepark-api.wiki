@@ -110,7 +110,7 @@ This method is for accessing a given user's most recent activity feed. It will i
             "learningNetwork": {
                 "id": 35,
                 "name": "CakePHP Sample Learning Network",
-                "thumbFullPath": "http://coursepark.com/images/standards/trainingarea/32.png"
+                "thumbFullPath": "https://coursepark.com/images/standards/trainingarea/32.png"
             }
         }
     ]
