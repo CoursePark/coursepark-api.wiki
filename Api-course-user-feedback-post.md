@@ -34,7 +34,7 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 		    "body": "A great course",
 		    "userId": 10001,
 		    "created": "2011-08-08T11:00:00Z",
-		    "modified": "2011-09-08T11:00:00Z",
+		    "modified": "2011-09-08T11:00:00Z"
 	}
 }
 ```
