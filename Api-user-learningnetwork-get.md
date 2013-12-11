@@ -55,7 +55,7 @@ This method is to retrieve a list of Learning Networks the user is in.
 			"welcomeMsg": "Learning Network welcome message 1",
 			"identifier": "Learning Network identifier abc1",
 			"visibility": "public",
-			"thumbFullPath": "http://www.coursepark.com/images/standards/trainingarea/32.png"
+			"thumbFullPath": "https://www.coursepark.com/images/standards/trainingarea/32.png"
 		},
 		{
 			"id": 2,
@@ -65,7 +65,7 @@ This method is to retrieve a list of Learning Networks the user is in.
 			"welcomeMsg": "Learning Network welcome message 2",
 			"identifier": "Learning Network identifier abc2",
 			"visibility": "private",
-			"thumbFullPath": "http://www.coursepark.com/uploads/images/trainingarea/32/trainingareaImage.png"
+			"thumbFullPath": "https://www.coursepark.com/uploads/images/trainingarea/32/trainingareaImage.png"
 		}		
 	]
 }
