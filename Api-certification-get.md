@@ -49,7 +49,7 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
                 {
                     "id": 30001,
                     "name": "Certification Module A",
-                    "description": "Certification Module A Desc",
+                    "description": "Certification Module A Desc"
                 }
                 {
                     "id": 30002,
@@ -62,11 +62,11 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 		            "courses" : [
 	                        {
 		                    "id": 111,
-		                    "title": "course title 111",
+		                    "title": "course title 111"
 	                        }
 	                        {
 		                    "id": 222,
-		                    "title": "course title 222",
+		                    "title": "course title 222"
 	                        }
                            ]
                         }
@@ -76,7 +76,7 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 		            "courses" : [
 	                        {
 		                    "id": 333,
-		                    "title": "course title 333",
+		                    "title": "course title 333"
 	                        }
 	                    ]
                         }
