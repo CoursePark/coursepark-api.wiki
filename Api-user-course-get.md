@@ -82,8 +82,7 @@ This method is for accessing a given user's list of enrolled/created/completed c
 			"defaultSubscription": null, 
 			"role": "assignee",
 			"bundledOnly": 1,
-			"thumbBasePath": "http://www.coursepark.com",
-			"thumbFullPath": "/uploads/images/courses/32/thumb_31.jpg",
+			"thumbFullPath": "//www.coursepark.com/uploads/images/courses/32/thumb_31.jpg",
 			"learningNetworkCourseBundledOnly": 1,
 			"expired": 1,
 			"expiryDate": "2012-01-16T06:00:00Z"
@@ -103,8 +102,7 @@ This method is for accessing a given user's list of enrolled/created/completed c
 			"defaultSubscription": 1,
 			"role": "assignee",
 			"bundledOnly": null,
-			"thumbBasePath": "http://www.coursepark.com",
-			"thumbFullPath": "/uploads/images/courses/32/thumb_3.jpg",
+			"thumbFullPath": "//www.coursepark.com/uploads/images/courses/32/thumb_3.jpg",
 			"learningNetworkCourseBundledOnly": 1,
 			"expired": 0,
 			"expiryDate": null
@@ -124,8 +122,7 @@ This method is for accessing a given user's list of enrolled/created/completed c
 			"defaultSubscription": 1,
 			"role": "creator",
 			"bundledOnly": null, 
-			"thumbBasePath": "http://www.coursepark.com",
-			"thumbFullPath": "/images/standards/courses/32.png",
+			"thumbFullPath": "//www.coursepark.com/images/standards/courses/32.png",
 			"learningNetworkCourseBundledOnly": 1,
 			"expired": 0,
 			"expiryDate": "2911-01-14T06:00:00Z"
