@@ -50,11 +50,9 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 			"id": 1,
 			"key": "course.assigned",
 			"type": "success",
-			"phrase": {
-                              "title": "Course Assignment",
-                              "content": "<strong>%user_name%</strong> has assigned you the course <strong>%trainingareacourse_name%</strong> in Learning Network <strong>%trainingarea_name%</strong>.",
-                              "action": "#learningNetworkCourse"
-                        },		
+			"title": "Course Assignment",
+			"phrase": "<strong>MyFirst1 MyLast1</strong> has assigned you the course <strong>Test Course</strong> in Learning Network <strong>My LN</strong>.",
+			"link": "http://www.coursepark.com/course/index/show/id/1/learningNetworkId/1/referrerLnId/1",
 			"details": [
 			    {
 			        "user_id": 1,
@@ -69,11 +67,9 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 			"id": 2,
 			"key": "course.unassigned",
 			"type": "error",
-			"phrase": {
-                              "title": "Course Unassignment",
-                              "content": "You are no longer registered in <strong>%trainingareacourse_name%</strong>.",
-                              "action": "#learningNetwork"
-                        },
+			"title": "Course Unassignment",
+			"phrase": "You are no longer registered in <strong>Test Course%</strong>.",
+			"link": "https://www.coursepark.local/learningnetwork/courses/index/id/1",
 			"details": [
 			    {
 			        "user_id": 1,
