@@ -4,7 +4,7 @@ This method is to retrieve a list of courses in a learning network.
 
 # Method & URL
 
-`GET` `https://www.coursepark.com/learning-network/:learningnetworkId/course`
+`GET` `https://www.coursepark.com/learning-network/:learningnetworkId/course/:courseId`
 
 `GET` `https://www.coursepark.com/learning-network/:learningnetworkId/course?type=external&thumbSize=32`
 
@@ -68,6 +68,7 @@ This method is to retrieve a list of courses in a learning network.
 			"rating": 2.5,
 			"numRatings": 25,
 			"price": 9.99,
+			"numSeats": 10,
 			"published": false,
 			"bundledOnly": false,
 			"hasThumb": true,
@@ -85,6 +86,7 @@ This method is to retrieve a list of courses in a learning network.
 			"rating": 5.0,
 			"numRatings": 125,
 			"price": 0,
+			"numSeats": null,
 			"published": true,
 			"bundledOnly": true,
 			"hasThumb": false,
