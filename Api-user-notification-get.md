@@ -68,7 +68,7 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 			"key": "course.unassigned",
 			"type": "error",
 			"title": "Course Unassignment",
-			"phrase": "You are no longer registered in <strong>Test Course%</strong>.",
+			"phrase": "You are no longer registered in <strong>Test Course</strong>.",
 			"link": "https://www.coursepark.local/learningnetwork/courses/index/id/1",
 			"details": [
 			    {
