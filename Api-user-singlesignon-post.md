@@ -4,7 +4,7 @@ This method provides authorized third-party applications with single sign on.
 
 # Method & URL
 
-`POST` `https://www.coursepark.com/api/user/single-sign-on`
+`POST` `https://www.coursepark.com/api/1.1/user/single-sign-on`
 
 # Authentication
 
@@ -103,7 +103,7 @@ If an existing CP user, they will first have to authorize the third-party applic
 
 ```php
 <?php
-$request = curl_init('https://www.coursepark.com/api/user/single-sign-on');
+$request = curl_init('https://www.coursepark.com/api/1.1/user/single-sign-on');
 
 $username = '7608bff3edfbdd4be1598e5221beb425'; // must be your App Key
 $password = '8d362cba7dc87dd2b576be5e28859dac'; // must be your App Secret
