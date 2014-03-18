@@ -47,42 +47,39 @@ This method provides authorized third-party applications with single sign on.
 If the user has already authorized the provided App (or is a non-existing CP user), you will get a response with a `onetimeLoginUrl` that you should redirected the user to.
 ```json
 {
-	{
-		"userId": 1,
-		"email": "newguy@example.com",
-		"firstname": "Gary",
-		"lastname": "Guy",
-		"app": "b55cc41f98689f80fa6f87a3207b2689",
-		"interopId": 1235,
-		"status": "authorized",
-		"onetimeLoginCode": "1a79a4d60de6718e8e5b326e338ae533",
-		"onetimeLoginUrl": "https://www.coursepark.com/user/auth/login/onetimeLoginCode/1a79a4d60de6718e8e5b326e338ae533",
-		"flagUserCreated": true,
-		"flagUserActivated": true,
-		"language": {
-			"shortname": "en",
-			"name": "English"
-		}
+	"userId": 1,
+	"email": "newguy@example.com",
+	"firstname": "Gary",
+	"lastname": "Guy",
+	"app": "b55cc41f98689f80fa6f87a3207b2689",
+	"interopId": 1235,
+	"status": "authorized",
+	"onetimeLoginCode": "1a79a4d60de6718e8e5b326e338ae533",
+	"onetimeLoginUrl": "https://www.coursepark.com/user/auth/login/onetimeLoginCode/1a79a4d60de6718e8e5b326e338ae533",
+	"flagUserCreated": true,
+	"flagUserActivated": true,
+	"language": {
+		"shortname": "en",
+		"name": "English"
 	}
 }
 ```
 
 If an existing CP user and they have NOT authorized the provided App yet, the response will have an `authorizationUrl` that you should redirect the user to. The user will then be given an opportunity to authorize the provided App.
 ```json
+
 {
-	{
-		"userId": 2,
-		"email": "existingguy@example.com",
-		"app": "b55cc41f98689f80fa6f87a3207b2689",
-		"interopId": 2225,
-		"status": "none",
-		"flagUserCreated": true,
-		"flagUserActivated": true,
-		"authorizationUrl": "https://www.coursepark.com/app/auth/request/key/b55cc41f98689f80fa6f87a3207b2689/email/existingguy%40example.com/interopId/2225/sig/e0801973336990ba6224b4daddf34360",
-		"language": {
-			"shortname": "fr",
-			"name": "French"
-		}
+	"userId": 2,
+	"email": "existingguy@example.com",
+	"app": "b55cc41f98689f80fa6f87a3207b2689",
+	"interopId": 2225,
+	"status": "none",
+	"flagUserCreated": true,
+	"flagUserActivated": true,
+	"authorizationUrl": "https://www.coursepark.com/app/auth/request/key/b55cc41f98689f80fa6f87a3207b2689/email/existingguy%40example.com/interopId/2225/sig/e0801973336990ba6224b4daddf34360",
+	"language": {
+		"shortname": "fr",
+		"name": "French"
 	}
 }
 ```
