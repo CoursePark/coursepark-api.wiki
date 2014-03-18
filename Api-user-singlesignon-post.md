@@ -65,7 +65,7 @@ If the user has already authorized the provided App (or is a non-existing CP use
 }
 ```
 
-If an existing CP user and they have NOT authorized the provided App yet, the response will have an `authorizationUrl` that you should redirect the user to. The user will then be given an opportunity to authorize the provided App.
+If the user is an existing CP user and they have NOT authorized the provided App yet, the response will have an `authorizationUrl` that you should redirect the user to. The user will then be given an opportunity to authorize the provided App.
 ```json
 
 {
