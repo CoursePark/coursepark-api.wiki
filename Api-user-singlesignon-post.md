@@ -44,7 +44,7 @@ This method provides authorized third-party applications with single sign on.
 
 # Example Responses
 
-If user has already authorized the App (or is a non-existing CP user), they will get a onetimeLoginUrl that they should be redirected to.
+If the user has already authorized the provided App (or is a non-existing CP user), you will get a response with a `onetimeLoginUrl` that you should redirected the user to.
 ```json
 {
 	"status": {
@@ -73,7 +73,7 @@ If user has already authorized the App (or is a non-existing CP user), they will
 }
 ```
 
-If an existing CP user, they will first have to authorize the third-party application.
+If an existing CP user and they have NOT authorized the provided App yet, the response will have an `authorizationUrl` that you should redirect the user to. The user will then be given an opportunity to authorize the provided App.
 ```json
 {
 	"status": {
