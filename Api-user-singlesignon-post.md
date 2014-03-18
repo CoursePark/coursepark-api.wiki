@@ -47,13 +47,7 @@ This method provides authorized third-party applications with single sign on.
 If the user has already authorized the provided App (or is a non-existing CP user), you will get a response with a `onetimeLoginUrl` that you should redirected the user to.
 ```json
 {
-	"status": {
-		"code": 200,
-		"message": "Ok",
-		"type": "ok",
-		"details": null
-	},
-	"data": {
+	{
 		"userId": 1,
 		"email": "newguy@example.com",
 		"firstname": "Gary",
@@ -76,13 +70,7 @@ If the user has already authorized the provided App (or is a non-existing CP use
 If an existing CP user and they have NOT authorized the provided App yet, the response will have an `authorizationUrl` that you should redirect the user to. The user will then be given an opportunity to authorize the provided App.
 ```json
 {
-	"status": {
-		"code": 200,
-		"message": "Ok",
-		"type": "ok",
-		"details": null
-	},
-	"data": {
+	{
 		"userId": 2,
 		"email": "existingguy@example.com",
 		"app": "b55cc41f98689f80fa6f87a3207b2689",
