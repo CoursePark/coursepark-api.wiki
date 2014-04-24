@@ -82,11 +82,11 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 			        "confirmed": true,
 			        "email": "user@coursepark.com"
 			    },
-                            "course": {
+			    "course": {
 			        "id": 1,
 			        "title": "Course Title",
 			        "type": "online"
-                            }
+			    }
                         }
 			
 		},
