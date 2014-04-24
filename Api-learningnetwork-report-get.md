@@ -1,6 +1,6 @@
 # Description
 
-This method is to generate Member/Course report for a learning network.
+This method is to generate the member or course report for a learning network.
 
 # Method & URL
 
@@ -15,9 +15,9 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 # Arguments
 
 **userId** (_Optional_, default = null, `text`)
-> A list of members to be included in the report in a comma-separated or array format.
+> A list of users to be included in the report in a comma-separated or array format.
 
-**courseId ** (_Optional_, default = null, `text`)
+**courseId** (_Optional_, default = null, `text`)
 > A list of courses to be included in the report in a comma-separated or array format.
 
 **role** (_Optional_, default=null, `text`)
