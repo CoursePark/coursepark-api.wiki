@@ -87,8 +87,7 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 			        "title": "Course Title",
 			        "type": "online"
 			    }
-                        }
-			
+			}	
 		},
 	]
 }
