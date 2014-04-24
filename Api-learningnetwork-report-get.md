@@ -14,28 +14,43 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 
 # Arguments
 
-**type** (_Optional_, default = array('online', 'bundle'), `text`)
-> The type of course to be retrieved in a comma-separated or array format.  Options are `online`, `external`, `quiz`, `subscription`, `certification` and `bundle`.
+**userId** (_Optional_, default = null, `text`)
+> A list of members to be included in the report in a comma-separated or array format.
 
-**published** (_Optional_, `boolean`)
-> If `true` will only include published courses. `false` will only include courses that are not published. Leave out if you do not want to filter by this.
+**courseId ** (_Optional_, default = null, `text`)
+> A list of courses to be included in the report in a comma-separated or array format.
 
-**thumbSize** (_Optional_, default=null, `integer`)
-> If you want the thumbnail paths returned, you will have to specify the desired size. Accepted sizes are `16`, `32`, `64`, `96`, `100`, `128`, `180`, `200` and `256`.
+**role** (_Optional_, default=null, `text`)
+> A filter to filter by a user learning network role in a comma-separated or array format. Accepted roles are `admin`, `member`, `invitee`.
 
-**query** (_Optional_, `text`)
-> Provide a search query that will be used to filter `title`, `publisher`, `sourceLearningNetworkName`.
+**status** (_Optional_, default=null, `text`)
+> A filter to filter by course completion status. Accepted statuses are `Not Attempted`, `Completed`, `Started`, `Aborted`, `Not Passed`
+
+**type** (_Optional_, default=null, `text`)
+> A filter to filter by course type. Accepted types are `online`, `external`, `quiz`, `subscription`, `bundle`, `certification`
+
+**startDate** (_Optional_, default = null, `text`)
+> A filter for the start date range.
+
+**endDate** (_Optional_, default = null, `text`)
+> A filter for the end date range.
+
+**gradeFrom** (_Optional_, default = null, `text`)
+> A filter to filter by the grade.
+
+**gradeTo** (_Optional_, default = null, `text`)
+> A filter to filter by the grade.
 
 **page** (_Optional_, default=1, `integer`)
 > The requested page number.
 
-**resultsPerPage** (_Optional_, default=null, max=100, `integer`)
+**resultsPerPage** (_Optional_, default=10, max=100, `integer`)
 > The number of results per page.
 
-**sort** (_Optional_, default=created, `string`)
-> Sort the results by either `created`, `title`, `rating`, `numRatings`, `published`.
+**sort** (_Optional_, default=lastname, `string`)
+> Sort the results by either `firstname`, `lastname`, `title`, `attempt`.
 
-**order** (_Optional_, default=desc, `string`)
+**order** (_Optional_, default=asc, `string`)
 > Order the results in either `asc` or `desc` order.
 
 # Example Response
@@ -50,41 +65,31 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 	},
 	"data": [
 		{
-			"id": 1,
-			"title": "Course Title 1",
-			"type": "online",
-			"description": "Course Description 1",
-			"sourceLearningNetwork": {
-				"id": 1,
-				"title": "LN 001"
-			},
-			"rating": 2.5,
-			"numRatings": 25,
-			"price": 9.99,
-			"numSeats": 10,
-			"published": false,
-			"bundledOnly": false,
-			"hasThumb": true,
-			"thumbFullPath": "https://www.coursepark.com/uploads/images/courses/32/courseImage.jpg"
+			"interopId": "10001",
+			"report": {
+			    "id": 1,
+			    "status": "Completed",
+			    "score": 90,
+			    "startDate": "2014-03-20T16:31:49Z",
+			    "endDate": "2014-03-20T18:31:49Z",
+			    "totalTime": "02:00",
+			    "attempt": 1,
+			    "registrationId": "aaa-bbb1",
+                            "user": {
+			        "id": 1,
+			        "firstname": "Tom",
+			        "lastname": "Smithe",
+			        "confirmed": true,
+			        "email": "user@coursepark.com"
+                            },
+                            "course": {
+			        "id": 1,
+			        "title": "Course Title",
+			        "type": "online"
+                            }
+                        }
+			
 		},
-		{
-			"id": 6,
-			"title": "Course Title 6",
-			"description": "Course Description 6",
-			"type": "online",
-			"sourceLearningNetwork": {
-				"id": 1,
-				"title": "LN 001"
-			},
-			"rating": 5.0,
-			"numRatings": 125,
-			"price": 0,
-			"numSeats": null,
-			"published": true,
-			"bundledOnly": true,
-			"hasThumb": false,
-			"thumbFullPath": "https://www.coursepark.com/images/standards/courses/32.png"
-		}
 	]
 }
 ```
