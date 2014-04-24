@@ -75,13 +75,13 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 			    "totalTime": "02:00",
 			    "attempt": 1,
 			    "registrationId": "aaa-bbb1",
-                            "user": {
+			    "user": {
 			        "id": 1,
 			        "firstname": "Tom",
 			        "lastname": "Smithe",
 			        "confirmed": true,
 			        "email": "user@coursepark.com"
-                            },
+			    },
                             "course": {
 			        "id": 1,
 			        "title": "Course Title",
