@@ -110,7 +110,7 @@ If you **DO** have permission to view additional details of the given user:
 					"code": "NL",
 					"name": "Newfoundland"
 				},
-                                "pcode": "A1A 2B2",
+				"pcode": "A1A 2B2",
 			},
 			"timezone": {
 				"id": 1,
