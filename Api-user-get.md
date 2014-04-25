@@ -117,35 +117,35 @@ If you **DO** have permission to view additional details of the given user:
 				"name": "America/St_Johns",
 			},
 			"education" : [
-                            {
-				"id": 1,
-				"institution": "Stella Maris Academy",
-				"program": "B.Sc. Computer Science",
-				"major": "CS",
-				"minor": "Math",
-				"year": 2001,
-			    }
-                            {
-				"id": 2,
-				"institution": "Bishop White",
-				"program": "Graphic Printing Technology",
-				"major": "Finance, Sociology",
-				"minor": "Business",
-				"year": 2002,
-			    }
+				{
+					"id": 1,
+					"institution": "Stella Maris Academy",
+					"program": "B.Sc. Computer Science",
+					"major": "CS",
+					"minor": "Math",
+					"year": 2001,
+				}
+				{
+					"id": 2,
+					"institution": "Bishop White",
+					"program": "Graphic Printing Technology",
+					"major": "Finance, Sociology",
+					"minor": "Business",
+					"year": 2002,
+				}
                         ],
 			"otherLearning" : [
-                            {
-				"id": 1,
-				"title": "Edmodocon12",
-				"type": "E-Learning",
-				"completed": "2012-06-01T00:00:00Z",
-				"hours": 36.00,
-				"organization": "P.I.E.C.E.S. Canada",
-				"grade": "Pass",
-				"notes": "Attended Ceric workshop ",
-			    }
-                        ]
+				{
+					"id": 1,
+					"title": "Edmodocon12",
+					"type": "E-Learning",
+					"completed": "2012-06-01T00:00:00Z",
+					"hours": 36.00,
+					"organization": "P.I.E.C.E.S. Canada",
+					"grade": "Pass",
+					"notes": "Attended Ceric workshop ",
+				}
+			]
 		}
 	]
 }
