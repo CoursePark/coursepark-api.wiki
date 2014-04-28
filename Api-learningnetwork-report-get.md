@@ -35,6 +35,12 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 **endDate** (_Optional_, default = null, `text`)
 > A filter for the end date range.
 
+**joinDateFrom** (_Optional_, default = null, `text`)
+> A filter to filter member join the LN date
+
+**joinDateTo** (_Optional_, default = null, `text`)
+> A filter to filter member join the LN date.
+
 **gradeFrom** (_Optional_, default = null, `text`)
 > A filter to filter by the grade.
 
