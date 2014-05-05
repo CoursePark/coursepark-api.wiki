@@ -50,7 +50,7 @@ ACCESS_USER_REQUIRED: Method requires a logged in user.
 **page** (_Optional_, default=1, `integer`)
 > The requested page number.
 
-**resultsPerPage** (_Optional_, default=10, max=100, `integer`)
+**resultsPerPage** (_Optional_, default=null, max=100, `integer`)
 > The number of results per page.
 
 **sort** (_Optional_, default=lastname, `string`)
