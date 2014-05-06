@@ -4,9 +4,9 @@ This method is to generate the member or course report for a learning network.
 
 # Method & URL
 
-`GET` `https://www.coursepark.com/learning-network/:learningnetworkId/report?userId=1&startDate=2005-04-20&role[]=member&role[]=admin`
+`GET` `https://www.coursepark.com/api/1.1/learning-network/:learningnetworkId/report?userId=1&startDate=2005-04-20&role[]=member&role[]=admin`
 
-`GET` `https://www.coursepark.com/learning-network/:learningnetworkId/report?courseId=1,2&status=Completed&type=online&gradeFrom=70&gradeTo=90`
+`GET` `https://www.coursepark.com/api/1.1/learning-network/:learningnetworkId/report?courseId=1,2&status=Completed&type=online&gradeFrom=70&gradeTo=90`
 
 # Authentication
 
