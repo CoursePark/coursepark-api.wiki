@@ -60,10 +60,10 @@ This method is for accessing learning network listings by either learning networ
 			"description": "Private Learning Network Description",
 			"numMembers": 25,
 			"numCourses": 10,
-			"plan": : {
+			"plan": {
                 		"key": "free_corporate",
                 		"name": "Free Corporate"
-           		 }
+			}
 		},
 		{
 			"id": 2,
@@ -75,10 +75,10 @@ This method is for accessing learning network listings by either learning networ
 			"description": "Public Learning Network Description",
 			"numMembers": 5,
 			"numCourses": 1,
-			"plan": : {
+			"plan": {
                 		"key": "free_courseprovider",
                 		"name": "Free CourseProvider"
-           		 }
+			}
 		}
 	]
 }
