@@ -10,7 +10,7 @@ This method is to generate the member or course report for a learning network.
 
 # Authentication
 
-ACCESS_USER_REQUIRED: Method requires a logged in user.
+ACCESS_LOGIN_REQUIRED: Method requires a logged in user or app.
 
 # Arguments
 
