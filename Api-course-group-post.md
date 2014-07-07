@@ -49,7 +49,7 @@ This method is for creating a group for learning events.
 		"description": "new group description 2",
 		"type": "webinars",
 		"numSeats": 5,
-                "price": 19.95,
+		"price": 19.95,
 		"locationId": 1,
 		"instructorId": 1,
 	}
