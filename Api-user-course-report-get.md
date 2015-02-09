@@ -39,7 +39,7 @@ This method is to retrieve user report records.
 		{
 			"id": 5,
 			"courseId": 9,
-			"attempt": 1,
+			"attempt": 2,
 			"status": "Completed",
 			"score": 95,
 			"startDate": "2011-01-16T06:00:00Z",
