@@ -19,10 +19,10 @@ This method provides authorized third-party applications with single sign on.
 > The unique identifying ID for the given user in the third-part application. Accepts either an integer or text value (such as GUIDs).
 
 **firstname** (_Optional_, `text`)
-> The first name for the given user. Required if user is not already in CoursePark.
+> The first name for the given user. Required if user is not already in CoursePark. This parameter will be ignored if resubmitted.
 
 **lastname** (_Optional_, `text`)
-> The last name for the given user. Required if user is not already in CoursePark.
+> The last name for the given user. Required if user is not already in CoursePark. This parameter will be ignored if resubmitted.
 
 **learningNetworkId** (_Optional_, `text`)
 > The learning network ID or a list of learning network IDs in a comma-separated or array format that the user will be added to during the single sign on process.
