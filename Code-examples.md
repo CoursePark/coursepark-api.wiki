@@ -83,7 +83,7 @@ $arrayResponse = json_decode($jsonResponse, true);
 curl_close($request);
 ```
 
-### SSO example - create a new user and get a url to redirect them to that will log them in immediately
+### SSO example - Request a one time url that that will automatically log in a given user. It will create a new user with the provided firstname and lastname if a user with that email and interopId doesn't already exist. Forwards the user to the Learning Network as provided by the redirectUrl.
 ```php
 <?php
 
