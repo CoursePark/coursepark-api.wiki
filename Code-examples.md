@@ -82,3 +82,36 @@ $arrayResponse = json_decode($jsonResponse, true);
 
 curl_close($request);
 ```
+
+### SSO example - create a new user and get a url to redirect them to that will log them in immediately
+```php
+<?php
+
+$apiUrl = 'http://www.coursepark.com/api/1.1/user/single-sign-on';
+$username = '7608bff3edfbdd4be1598e5221beb425'; // must be your App Key
+$password = '8d362cba7dc87dd2b576be5e28859dac'; // must be your App Secret
+$param = array(
+    'email' => 'your_user@example.com',
+    'interopId' => 'your_user_username',
+    'learningNetworkId' => 24678,
+    'source' => 'your_domain.com',
+    'firstname' => 'User First',
+    'lastname' => 'Last Name',
+    'redirectUrl' => 'https://www.coursepark.com/learningnetwork/courses/index/id/24678',
+);
+
+$request = curl_init($apiUrl);
+curl_setopt($request, CURLOPT_HTTPAUTH, CURLAUTH_BASIC);
+curl_setopt($request, CURLOPT_USERPWD, $username . ':' . $password);
+curl_setopt($request, CURLOPT_POST, 1);
+curl_setopt($request, CURLOPT_POSTFIELDS, $param);
+curl_setopt($request, CURLOPT_TIMEOUT, 5);
+curl_setopt($request, CURLOPT_RETURNTRANSFER, true);
+
+$jsonResponse = curl_exec($request);
+curl_close($request);
+
+$response = json_decode($jsonResponse);
+error_log(json_encode($response, JSON_PRETTY_PRINT));
+error_log($response->onetimeLoginUrl);
+```
